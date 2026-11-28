@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T18:15:13.483Z",
+ "generated_utc": "2026-11-28T18:35:03.870Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-f5m4ep",
+   "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
+   "title_fa": null,
+   "summary": "The Northrop Grumman Cygnus XL spacecraft and SpaceX Falcon 9 rocket arrived at the launch pad on Saturday in preparation for the next cargo resupply flight for NASA to the International Space Station.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/KSC-20260411-PH-FMX01_0002/KSC-20260411-PH-FMX01_0002~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-28T18:16:03.000Z"
+  },
+  {
    "slug": "science-u3ppk9",
    "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
    "title_fa": "APOD: 28 نوامبر 2026 – آناگلیف سایت VIP آپولو 17",
@@ -3304,18 +3316,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-23T21:05:34.000Z"
-  },
-  {
-   "slug": "nasa-19wem7t",
-   "title": "Advanced Biomedical Research Tops Crew Schedule Aboard Station",
-   "title_fa": "پژوهش‌های زیستی پیشرو در اولویت کاروانده ایستگاه فضایی",
-   "summary": "Sequencing microbe DNA, producing stem cells, and testing blood samples in microgravity were the main research priorities aboard the International Space Station on Monday. The Expedition 75 crew members also explored exercising in weightlessness, studied virtual reality, and photographed Earth landmarks at the beginning of the week.",
-   "summary_fa": "فعالیت‌های تحقیقاتی بیولوژیکی و پزشکی از جمله توالی‌یابی DNA میکروب‌ها، تولید سلول‌های بنیادی و آزمایش نمونه‌های خون در شرایط بی‌وزنی، روز دوشنبه در ایستگاه فضایی بین‌المللی در اولویت قرار داشت. خدمه مأموریت اکسپدیشن ۷۵ همچنین به تمرین ورزش در بی‌وزنی، مطالعه واقعیت مجازی و عکاسی از آثار تاریخی زمین پرداختند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-23T18:18:17.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
