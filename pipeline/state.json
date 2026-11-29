@@ -27419,7 +27419,7 @@
   },
   "jw12299001001_03105_00001_nrcblong_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "score": 38.15,
    "analyzed_utc": "2026-11-14T01:49:00.415880+00:00",
    "analysis": "analyses/2026/11/14/jw12299001001_03105_00001_nrcblong_i2d.fits.json",
@@ -27439,7 +27439,61 @@
    "combo": "|NIRCAM|F444W",
    "sha256": "57fe13a1d009c0c60ac28dd26a0527b3a8b22756b241e96f0f901793e07cfdec",
    "bytes": 120257280,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6067,
+      "brightness": 0.5193,
+      "range": 1.0,
+      "roi": 0.3815,
+      "score": 75.65
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 10338,
+      "brightest_quadrant_percent": 33.517,
+      "width": 2075,
+      "height": 2068,
+      "sample_stride": 3,
+      "sample_count": 464223,
+      "finite_fraction": 0.972235,
+      "median": 0.4185527563095093,
+      "robust_scatter": 0.02541750960946083,
+      "above_5scatter_percent": 2.2269,
+      "p99_above_median_scatter": 11.404,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6067,
+      "brightness": 0.5193,
+      "range": 1.0,
+      "roi": 0.3815,
+      "score": 75.65
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 10338,
+      "brightest_quadrant_percent": 33.517,
+      "width": 2075,
+      "height": 2068,
+      "sample_stride": 3,
+      "sample_count": 464223,
+      "finite_fraction": 0.972235,
+      "median": 0.4185527563095093,
+      "robust_scatter": 0.02541750960946083,
+      "above_5scatter_percent": 2.2269,
+      "p99_above_median_scatter": 11.404,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-11-29T02:35:25.380569+00:00"
   },
   "jw12299001001_03105_00002_nrcblong_i2d.fits": {
    "channels": {},
@@ -144394,7 +144448,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-11-29T02:16:07.527513+00:00",
+ "paired_prepare_attempt_utc": "2026-11-29T02:31:07.766256+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
