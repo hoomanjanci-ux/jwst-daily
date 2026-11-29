@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T17:13:28.470Z",
+ "generated_utc": "2026-11-29T17:20:16.385Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,18 +3102,6 @@
  ],
  "news": [
   {
-   "slug": "nasa-1k9nsra",
-   "title": "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
-   "title_fa": "موشک Cygnus XL Cargo Craft از بالای موشک فالکون 9 برای تامین مجدد خدمه پرتاب شد",
-   "summary": "At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman's Cygnus XL spacecraft for the company's Commercial Resupply Services-25 mission, or Northrop Grumman CRS-25.",
-   "summary_fa": "ساعت 10:47 صبح به وقت استاندارد شرقی، تقریباً 11,000 پوند تجهیزات تحقیقات علمی و محموله با فضاپیمای Cygnus XL شرکت نورثروپ گرومن در مأموریت خدمات تأمین مجدد تجاری-25 این شرکت یا نورثروپ گرومن CRS-25 به ایستگاه فضایی بین‌المللی پرتاب شد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-29T16:19:16.000Z"
-  },
-  {
    "slug": "nasa-1cgmbut",
    "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket",
    "title_fa": "Craft Cargo Cygnus XL برای پرتاب موشک فالکون 9 معکوس شمارش می کند",
@@ -3316,6 +3304,18 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-24T10:34:45.000Z"
+  },
+  {
+   "slug": "nasa-eah6p7",
+   "title": "Progress Cargo Craft Counts Down to Launch from Kazakhstan",
+   "title_fa": "تحریره باربری پیشگام برای پرتاب آماده می‌شود",
+   "summary": "NASA will provide live coverage of the launch and docking of a Roscosmos cargo spacecraft carrying about three tons of food, fuel, and supplies for the crew aboard the International Space Station.",
+   "summary_fa": "ناسا پوشش زنده پرتاب و لنگراندازی یک شناور باریروسکاسموس را ارائه خواهد داد. این سفینه حاوی حدود سه تن غذا، سوخت و ملزومات است که برای خدمه ایستگاه فضایی بین‌المللی ارسال می‌شود. این مأموریت از پایگاه فضایی بایکونور در قزاقستان پرتاب خواهد شد.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/blog-p96-launch-091626.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-24T09:41:47.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
