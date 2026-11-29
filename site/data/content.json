@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T15:21:03.842Z",
+ "generated_utc": "2026-11-29T15:45:13.293Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1cgmbut",
+   "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket",
+   "title_fa": null,
+   "summary": "Northrop Grumman's Cygnus XL spacecraft is scheduled to launch at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/09/northrop-grumman-crs-23-launch.png?w=1890",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-29T15:29:48.000Z"
+  },
+  {
    "slug": "science-x25rfa",
    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
    "title_fa": "APOD: 29 نوامبر 2026 - بارنارد 68: ابر مولکولی تاریک",
@@ -3304,18 +3316,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-24T09:41:47.000Z"
-  },
-  {
-   "slug": "nasa-1qr8jau",
-   "title": "NASA Officially Takes Ownership of X-59 Supersonic Aircraft",
-   "title_fa": "ناسا مالکیت هواپیمای سوپرسونیک ایکس-۵۹ را رسمی کرد",
-   "summary": "NASA’s X-59 reached a new milestone Nov. 18, when the agency officially took ownership of the quiet supersonic research aircraft from contractor Lockheed Martin Skunk Works. NASA selected Lockheed Martin to collaborate on the design of the X-59 and lead on vehicle building and testing for the agency’s Quesst mission. The aircraft is designed to […]",
-   "summary_fa": "ناسا روز ۱۸ نوامبر مالکیت هواپیمای پژوهشی بی‌صدای سوپرسونیک ایکس-۵۹ را از شرکت لاکهید مارتین اسکات وورکس رسماً بر عهده گرفت. ناسا لاکهید مارتین را برای همکاری در طراحی و رهبری ساخت و آزمایش این هواپیما برای مأموریت کوئست انتخاب کرده بود. این هواپیما برای [...]",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/afrc2026-0209-2-web2.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-23T21:05:34.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
