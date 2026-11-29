@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T05:30:10.370Z",
+ "generated_utc": "2026-11-29T05:55:09.796Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw12299001001-03105-00001-nrcblong-i2d",
+   "product": "jw12299001001_03105_00001_nrcblong_i2d.fits",
+   "published_utc": "2026-11-29T05:30:36.874Z",
+   "target": null,
+   "instrument": "NIRCAM",
+   "detector": "NRCBLONG",
+   "filter": "F444W",
+   "obs_date": "2026-09-28",
+   "proposal": "12299",
+   "score": 38.15,
+   "quality_score": 75.65,
+   "image": "/img/jw12299001001-03105-00001-nrcblong-i2d.jpg",
+   "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «JWST field»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 2075 × 2068 پیکسل دارد. در نمونهٔ منظم 464,223 پیکسل معتبر، حدود 2.2269 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F444W نزدیک طول موج 4.44 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 33.517 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F444W · تاریخ رصد: 2026-09-28\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/12299\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
+   "text_en": null,
+   "is_mock": false
+  },
   {
    "slug": "jw12539001013-02101-00002-nrca2-i2d",
    "product": "jw12539001013_02101_00002_nrca2_i2d.fits",
@@ -1156,23 +1173,6 @@
    "proposal": "12299",
    "score": 37.03,
    "quality_score": 74.75,
-   "image": null,
-   "text_fa": null,
-   "text_en": null,
-   "is_mock": true
-  },
-  {
-   "slug": "jw12299001001-03105-00001-nrcblong-i2d",
-   "product": "jw12299001001_03105_00001_nrcblong_i2d.fits",
-   "published_utc": "2026-11-14T01:49:00.283436+00:00",
-   "target": null,
-   "instrument": "NIRCAM",
-   "detector": "NRCBLONG",
-   "filter": "F444W",
-   "obs_date": "2026-09-28",
-   "proposal": "12299",
-   "score": 38.15,
-   "quality_score": 75.65,
    "image": null,
    "text_fa": null,
    "text_en": null,
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "science-x25rfa",
+   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-11-29T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-f5m4ep",
    "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
    "title_fa": "ناسا با رسیدن به سکوی پرتاب، به سمت پرتاب Northrop Grumman CRS-25 حرکت می‌کند",
@@ -3232,18 +3244,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-11-25T17:53:42.000Z"
-  },
-  {
-   "slug": "nasa-441ygr",
-   "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-   "title_fa": "روابط خانوادگی و حرفهای در ناسا گِد با هم آمیخت",
-   "summary": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office. “I remember a poignant dialogue we had after the space shuttle Challenger disaster,” […]",
-   "summary_fa": "اشلی نایت، تحلیلگر بودجه مرکز پروازهای فضایی گِد ناسا، فرزند والدینی است که هر دو در این مرکز کار میکردند. او در محیطی بزرگ شد که گفتوگو درباره ناسا بخش عادی زندگی روزمره‌اش بود. حتی پس از سانحه چلنجر نیز گفتوگوهایی معنادار درباره این اتفاق در خانواده‌شان شکل گرفت.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ashley-knight-and-parents.jpg?w=1504",
-   "link": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-11-25T16:47:29.000Z"
   },
   {
    "slug": "nasa-1fopbfw",
