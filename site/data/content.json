@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T17:00:08.199Z",
+ "generated_utc": "2026-11-30T17:20:18.229Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-196hxq4",
+   "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
+   "title_fa": null,
+   "summary": "Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in full swing aboard the International Space Station as the orbital residents studied human research and microbiology at the beginning of the week.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-30T16:41:50.000Z"
+  },
+  {
    "slug": "nasa-142azy1",
    "title": "Hubble Studies Galaxy Similar to Milky Way",
    "title_fa": null,
@@ -3304,18 +3316,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-25T16:00:28.000Z"
-  },
-  {
-   "slug": "nasa-cnila0",
-   "title": "Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch",
-   "title_fa": "رسانهٔبار برسی روسیه به ایستگاه فضایی نزدیک شد",
-   "summary": "A Progress 97 cargo spacecraft from Roscosmos is orbiting Earth and on its way to resupply the Expedition 75 crew aboard the International Space Station after launching at 5:17 a.m. EST today from Kazakhstan. Filled with about three tons of food, fuel, and supplies, the Progress 97 is scheduled to automatically dock to the orbital outpost’s Rassvet module at 7:11 a.m. on Thanksgiving Day.",
-   "summary_fa": "مأموریت پیشگام۹۷ از آژانس فضایی روسیه، حامل حدود سه تن غذا، سوخت و ملزومات، پس از پرتاب امروز از قزاقستان به مدار زمین رسیده است. این شناور باربری قرار است صبح روز چهارشنبه، مصادف با ده روز تشکر، به طور خودکار به ماژول راسوِیت در ایستگاه فضایی بین‌المللی متصل شود.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0120834/iss075e0120834~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-24T15:05:29.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
