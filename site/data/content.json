@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T05:35:20.614Z",
+ "generated_utc": "2026-11-30T06:00:04.319Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw10678080001-02101-00001-nrcb3-i2d",
+   "product": "jw10678080001_02101_00001_nrcb3_i2d.fits",
+   "published_utc": "2026-11-30T05:35:35.376Z",
+   "target": null,
+   "instrument": "NIRCAM",
+   "detector": "NRCB3",
+   "filter": "F212N",
+   "obs_date": "2026-09-20",
+   "proposal": "10678",
+   "score": 59.92,
+   "quality_score": 88.66,
+   "image": "/img/jw10678080001-02101-00001-nrcb3-i2d.jpg",
+   "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «JWST field»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 2058 × 2058 پیکسل دارد. در نمونهٔ منظم 463,071 پیکسل معتبر، حدود 7.5902 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F212N نزدیک طول موج 2.12 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 29.908 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F212N · تاریخ رصد: 2026-09-20\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/10678\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
+   "text_en": null,
+   "is_mock": false
+  },
   {
    "slug": "jw12782001001-02101-00002-nrcb4-i2d",
    "product": "jw12782001001_02101_00002_nrcb4_i2d.fits",
@@ -2369,23 +2386,6 @@
    "is_mock": false
   },
   {
-   "slug": "jw10678080001-02101-00001-nrcb3-i2d",
-   "product": "jw10678080001_02101_00001_nrcb3_i2d.fits",
-   "published_utc": "2026-10-30T14:33:12.366413+00:00",
-   "target": null,
-   "instrument": "NIRCAM",
-   "detector": "NRCB3",
-   "filter": "F212N",
-   "obs_date": "2026-09-20",
-   "proposal": "10678",
-   "score": 59.92,
-   "quality_score": 88.66,
-   "image": null,
-   "text_fa": null,
-   "text_en": null,
-   "is_mock": true
-  },
-  {
    "slug": "jw10790001001-02201-00004-nrca2-i2d",
    "product": "jw10790001001_02201_00004_nrca2_i2d.fits",
    "published_utc": "2026-10-30T14:30:35.509Z",
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "science-c203mn",
+   "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-11-30T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-14n3znf",
    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
    "title_fa": "علوم ناسا، پرتاب محموله با فضاپیمای Northrop Grumman CRS-25",
@@ -3268,18 +3280,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-11-26T05:05:00.000Z"
-  },
-  {
-   "slug": "nasa-hjdwew",
-   "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-   "title_fa": "ناسا برنامه تأمین‌کنندگان را ارتقا داد و تفاهم‌نامه راهنمایی–آموزش اعلام کرد",
-   "summary": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE […]",
-   "summary_fa": "ناسا به منظور تقویت پایهٔ صنعت هوافضای داخلی، برنامه «توسعهٔ تأمین‌کنندگان کسب‌وکارهای کوچک» خود را که اخیراً بازنامگذاری شده است، تقویت می‌کند. این برنامه بر حمایت از مأموریت‌های اکتشافی آیندهٔ ناسا متمرکز است. بر همین اساس، ناسا جدیدترین تفاهم‌نامهٔ راهنمایی–آموزش خود میان شرکت بوئینگ و مؤسسه GRACE را اعلام کرد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/lrs00622.jpg?w=2048",
-   "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-11-25T19:06:56.000Z"
   },
   {
    "slug": "nasa-1fopbfw",
