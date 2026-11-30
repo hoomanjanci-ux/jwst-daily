@@ -133901,33 +133901,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-11-29T17:35:56.802373+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-11-30T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-11-29T17:40:02.025915+00:00"
-  },
-  {
    "started_utc": "2026-11-29T17:55:58.153392+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135279,6 +135252,41 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-11-30T07:40:09.473770+00:00"
+  },
+  {
+   "started_utc": "2026-11-30T07:42:52.083540+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-11-30T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {}
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-11-30T07:43:05.279506+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136291,9 +136299,22 @@
   "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/": {
    "fa": "2026-11-29T21:51:18.323467+00:00",
    "en": "2026-11-29T21:51:18.323467+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/": {
+   "fa": "2026-11-30T07:42:56.610962+00:00",
+   "en": "2026-11-30T07:42:56.610962+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/": {
+   "title": "APOD: 30 نوامبر 2026 - ابرماه در برابر خوشه ستاره‌ای",
+   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت‌انگیز ما به همراه یک توضیح مختصر نوشته‌شده توسط یک منجم حرفه‌ای ارائه می‌شود. ابرماه قبل از ستاره",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-11-30T05:05:00+00:00",
+   "ts": "2026-11-30T07:42:56.610962+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/": {
    "title": "علوم ناسا، پرتاب محموله با فضاپیمای Northrop Grumman CRS-25",
    "summary": "ناسا در پی پرتاب موفقیت‌آمیز مأموریت 25 خدمات بازرگانی Northrop Grumman یا Northrop Grumman CRS-25، تحقیقات علمی، نمایش‌های فناوری و تدارکات خدمه بیشتری را به ایستگاه فضایی بین‌المللی ارسال می‌کند. فضاپیمای Cygnus XL این شرکت با حمل حدود 11000 پوند محموله به آزمایشگاه مدار، در ساعت 10:47 صبح یکشنبه به وقت شرق به فضا پرتاب شد.",
@@ -137634,15 +137655,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-03T18:22:21+00:00",
    "ts": "2026-11-03T19:46:11.084316+00:00"
-  },
-  "https://www.nasa.gov/image-article/astronaut-and-earth/": {
-   "title": "فضانورد و زمین",
-   "summary": "جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) در طول راهپیمایی فضایی 29 اکتبر 2026 به تصویر کشیده شده است. در زمان ثبت این عکس، ایستگاه فضایی بین‌المللی در ارتفاع 267 مایلی از اقیانوس اطلس جنوبی بالا می‌رفت. Kutryk و فضانورد ناسا آنیل منون یک آرایه خورشیدی جدید در ایستگاه فضایی نصب کردند و چند کار پیشرو انجام دادند.",
-   "link": "https://www.nasa.gov/image-article/astronaut-and-earth/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-03T16:37:42+00:00",
-   "ts": "2026-11-03T17:40:14.727438+00:00"
   }
  },
  "news_title_fp": {
@@ -138598,6 +138610,10 @@
   "61da3ede54976331": {
    "fa": "2026-11-29",
    "en": "2026-11-29"
+  },
+  "ddb39281686329a6": {
+   "fa": "2026-11-30",
+   "en": "2026-11-30"
   }
  },
  "news_title_recent": [
@@ -139556,6 +139572,10 @@
   [
    "61da3ede54976331",
    "cygnus xl deploys solar arrays and orbits earth toward station"
+  ],
+  [
+   "ddb39281686329a6",
+   "apod 2026 november 30 supermoon before star cluster"
   ]
  ],
  "combo_seen": {
