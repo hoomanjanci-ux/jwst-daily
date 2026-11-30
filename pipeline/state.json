@@ -133900,33 +133900,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-11-30T06:35:55.346282+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-11-30T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-11-30T06:40:00.466981+00:00"
-  },
-  {
    "started_utc": "2026-11-30T06:55:55.003709+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135264,6 +135237,43 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-11-30T21:05:07.045864+00:00"
+  },
+  {
+   "started_utc": "2026-11-30T21:06:27.587735+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-01T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+     "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+     "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {}
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-11-30T21:06:41.320168+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136280,9 +136290,35 @@
   "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/": {
    "fa": "2026-11-30T07:42:56.610962+00:00",
    "en": "2026-11-30T07:42:56.610962+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/": {
+   "fa": "2026-11-30T21:06:31.431427+00:00",
+   "en": "2026-11-30T21:06:31.431427+00:00"
+  },
+  "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/": {
+   "fa": "2026-11-30T21:06:31.431427+00:00",
+   "en": "2026-11-30T21:06:31.431427+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/": {
+   "title": "خدمه منتظر رسیدن ماموریت محموله هستند، بررسی های بهداشتی پیشرفته را انجام می دهند",
+   "summary": "اکسپدیشن ۷۵ در حال آماده‌سازی نهایی است و منتظر ورود فضاپیمای باری Cygnus XL نورثروپ گرومن است که برای اوایل سه‌شنبه برنامه‌ریزی شده است. تحقیقات در ایستگاه فضایی بین‌المللی همچنان ادامه داشت، زیرا ساکنان مدار در آغاز هفته تحقیقات انسانی و میکروبیولوژیکی را مورد مطالعه قرار دادند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-11-30T16:41:50+00:00",
+   "ts": "2026-11-30T21:06:31.431427+00:00"
+  },
+  "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/": {
+   "title": "هابل کهکشان مشابه کهکشان راه شیری را مطالعه می کند",
+   "summary": "در این تصویر تلسکوپ فضایی هابل ناسا/ESA که در 24 نوامبر 2026 منتشر شد، یک کهکشان درخشان با یک نوار کهکشانی متمایز به نام NGC 4394 در مرکز صحنه قرار گرفته است.",
+   "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-11-30T16:16:57+00:00",
+   "ts": "2026-11-30T21:06:31.431427+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/": {
    "title": "APOD: 30 نوامبر 2026 - ابرماه در برابر خوشه ستاره‌ای",
    "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت‌انگیز ما به همراه یک توضیح مختصر نوشته‌شده توسط یک منجم حرفه‌ای ارائه می‌شود. ابرماه قبل از ستاره",
@@ -137614,24 +137650,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-04T05:05:00+00:00",
    "ts": "2026-11-04T06:42:49.580383+00:00"
-  },
-  "https://www.nasa.gov/blogs/smallsatellites/2026/11/03/nasa-funded-sspicy-mission-experiences-communications-loss/": {
-   "title": "از دست دادن تجارب ارتباطی ماموریت SSPICY با بودجه ناسا",
-   "summary": "یک ماهواره کوچک با پشتیبانی ناسا که در ماه اکتبر به عنوان یک نمایش فناوری به فضا پرتاب شد، ارتباط خود را با مالک و اپراتور خود، Starfish Space از دست داد. ناسا و ستاره‌فیش به این نتیجه رسیده‌اند که این فضاپیما به دلیل مشکلی که از ارتباطات بین SmallSat و اپراتورهای زمینی جلوگیری می‌کند قابل بازیابی نیست. به رهبری Starfish Space، قابلیت پیشران و بازرسی فضاپیمای کوچک ناسا (SSPICY)",
-   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/11/03/nasa-funded-sspicy-mission-experiences-communications-loss/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-03T22:18:25+00:00",
-   "ts": "2026-11-03T23:08:57.310569+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/03/crew-keeps-up-spacewalk-preps-research-and-cargo-operations/": {
-   "title": "خدمه آماده سازی، تحقیقات و عملیات باربری راهپیمایی فضایی را ادامه می دهند",
-   "summary": "اکسپدیشن 75 به آماده سازی برای دومین و آخرین راهپیمایی فضایی در یک سری دو تایی برای ارتقای سیستم تولید برق ایستگاه فضایی بین المللی ادامه می دهد. ساکنان مدار همچنین در حال انجام تحقیقات میکروگرانشی و انتقال محموله به داخل و خارج از یک فضاپیمای باری ایالات متحده هستند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/03/crew-keeps-up-spacewalk-preps-research-and-cargo-operations/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-03T18:22:21+00:00",
-   "ts": "2026-11-03T19:46:11.084316+00:00"
   }
  },
  "news_title_fp": {
@@ -138589,6 +138607,14 @@
    "en": "2026-11-29"
   },
   "ddb39281686329a6": {
+   "fa": "2026-11-30",
+   "en": "2026-11-30"
+  },
+  "8bb2efeb8e037ae4": {
+   "fa": "2026-11-30",
+   "en": "2026-11-30"
+  },
+  "e127329db6f6040d": {
    "fa": "2026-11-30",
    "en": "2026-11-30"
   }
@@ -139553,6 +139579,14 @@
   [
    "ddb39281686329a6",
    "apod 2026 november 30 supermoon before star cluster"
+  ],
+  [
+   "8bb2efeb8e037ae4",
+   "crew awaits cargo mission arrival conducts advanced health checks"
+  ],
+  [
+   "e127329db6f6040d",
+   "hubble studies galaxy similar to milky way"
   ]
  ],
  "combo_seen": {
