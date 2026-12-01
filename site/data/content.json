@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T08:40:22.522Z",
+ "generated_utc": "2026-12-01T09:05:17.292Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw12525108001-02104-00005-nrcblong-i2d",
+   "product": "jw12525108001_02104_00005_nrcblong_i2d.fits",
+   "published_utc": "2026-12-01T08:40:36.990Z",
+   "target": "BD+60 1753",
+   "instrument": "NIRCAM",
+   "detector": "NRCBLONG",
+   "filter": "F444W",
+   "obs_date": "2026-09-22",
+   "proposal": "12525",
+   "score": 37.14,
+   "quality_score": 78.42,
+   "image": "/img/jw12525108001-02104-00005-nrcblong-i2d.jpg",
+   "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «BD+60 1753»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 160 × 161 پیکسل دارد. در نمونهٔ منظم 24,619 پیکسل معتبر، حدود 0.5077 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F444W نزدیک طول موج 4.44 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 57.6 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F444W · تاریخ رصد: 2026-09-22\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/12525\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
+   "text_en": null,
+   "is_mock": false
+  },
   {
    "slug": "jw10678075001-02101-00001-nrcalong-i2d",
    "product": "jw10678075001_02101_00001_nrcalong_i2d.fits",
@@ -2199,23 +2216,6 @@
    "is_mock": false
   },
   {
-   "slug": "jw12525108001-02104-00005-nrcblong-i2d",
-   "product": "jw12525108001_02104_00005_nrcblong_i2d.fits",
-   "published_utc": "2026-11-01T14:32:47.547130+00:00",
-   "target": "BD+60 1753",
-   "instrument": "NIRCAM",
-   "detector": "NRCBLONG",
-   "filter": "F444W",
-   "obs_date": "2026-09-22",
-   "proposal": "12525",
-   "score": 37.14,
-   "quality_score": 78.42,
-   "image": null,
-   "text_fa": null,
-   "text_en": null,
-   "is_mock": true
-  },
-  {
    "slug": "jw10678080001-02101-00001-nrcb4-i2d",
    "product": "jw10678080001_02101_00001_nrcb4_i2d.fits",
    "published_utc": "2026-11-01T14:30:39.945Z",
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1qjl6n8",
+   "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
+   "title_fa": null,
+   "summary": "At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with assistance from NASA astronaut Luke Delaney, captured Northrop Grumman's Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-cygusxl-ng25-capture-120126.jpg?w=1798",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T08:04:49.000Z"
+  },
+  {
    "slug": "nasa-9gi9dl",
    "title": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
    "title_fa": null,
@@ -3304,18 +3316,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-26T11:32:37.000Z"
-  },
-  {
-   "slug": "nasa-1fopbfw",
-   "title": "Crew Works Biomedical Research Day Before Thanksgiving Space Delivery",
-   "title_fa": "فضانوردان پیش از محموله تشکرگان، پژوهش زیست‌پزشکی انجام دادند",
-   "summary": "Advanced biomedical research with ultrasound scans and blood pressure checks topped the research schedule aboard the International Space Station on Wednesday. Expedition 75 is also preparing for a cargo mission arriving on Thanksgiving Day and another scheduled for delivery early next week.",
-   "summary_fa": "تحقیقات پیشرفته زیست‌پزشکی از جمله اسکن اولتراسونوگرافی و اندازه‌گیری فشار خون، روز چهارشنبه مهم‌ترین بخش برنامه تحقیقاتی ایستگاه فضایی بین‌المللی را به خود اختصاص داد. فرماندهی سفر هفتاد و پنجم نیز برای دریافت مأموریت باردری در روز تشکرگان و تحویل دیگری اوایل هفته آینده آماده می‌شود.",
-   "image": "https://images-assets.nasa.gov/image/iss074e0395778/iss074e0395778~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/25/crew-works-biomedical-research-day-before-thanksgiving-space-delivery/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-25T16:17:32.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
