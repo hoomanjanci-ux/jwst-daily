@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T21:45:14.473Z",
+ "generated_utc": "2026-12-01T22:05:03.980Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3138,6 +3138,42 @@
    "date_utc": "2026-12-01T16:13:32.000Z"
   },
   {
+   "slug": "nasa-er2sqa",
+   "title": "Cygnus XL Installed on Station for Cargo Operations",
+   "title_fa": "Cygnus XL در ایستگاه برای عملیات باری نصب شده است",
+   "summary": "Northrop Grumman's Cygnus XL cargo spacecraft was installed on the Earth-facing port of the Unity module at 5:37 a.m. EST today completing its two-day journey to the International Space Station. The Cygnus XL was captured with Canadarm2 robotic arm operated by NASA astronauts Jessica Watkins and Luke Delaney at 2:54 a.m. today. Watkins and Delaney will conduct leak checks before opening the hatches between the orbita",
+   "summary_fa": "فضاپیمای باری Cygnus XL نورث روپ گرومن در ساعت 5:37 صبح امروز به وقت شرق شرقی در بندر رو به زمین ماژول یونیتی نصب شد و سفر دو روزه خود به ایستگاه فضایی بین‌المللی را تکمیل کرد. Cygnus XL با بازوی رباتیک Canadarm2 که توسط فضانوردان ناسا جسیکا واتکینز و لوک دیلینی در ساعت 2:54 بامداد امروز اداره می‌شود، ضبط شد. Watkins و Delaney قبل از باز کردن دریچه‌های بین پست مداری و Cygnus اواخر امروز صبح، بررسی نشت را انجام خواهند داد تا تخلیه محموله‌های آن را آغاز کنند.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-12-01-26.png?w=1280",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T10:51:23.000Z"
+  },
+  {
+   "slug": "nasa-1qjl6n8",
+   "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
+   "title_fa": "فضاپیمای باری Cygnus XL با بازوی رباتیک گرفته شد",
+   "summary": "At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with assistance from NASA astronaut Luke Delaney, captured Northrop Grumman's Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
+   "summary_fa": "در ساعت 2:54 بامداد به وقت شرق آمریکا، جسیکا واتکینز، فضانورد ناسا، با کمک لوک دلانی، فضانورد ناسا، فضاپیمای Cygnus XL نورث روپ گرومن را با استفاده از بازوی روباتیک Canadarm2 ایستگاه فضایی بین‌المللی به تصویر کشید.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-cygusxl-ng25-capture-120126.jpg?w=1798",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T08:04:49.000Z"
+  },
+  {
+   "slug": "nasa-9gi9dl",
+   "title": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
+   "title_fa": "نزدیک شدن به ایستگاه حمل و نقل محموله Cygnus XL برای ضبط رباتیک",
+   "summary": "At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
+   "summary_fa": "تقریباً در ساعت 2:35 بامداد به وقت شرقی، فضانوردان ناسا، جسیکا واتکینز و لوک دلانی، فضاپیمای Cygnus XL را با استفاده از بازوی رباتیک ایستگاه فضایی بین‌المللی Canadarm2 به تصویر می‌کشند.",
+   "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T06:11:41.000Z"
+  },
+  {
    "slug": "science-givt54",
    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
    "title_fa": null,
@@ -3148,6 +3184,18 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-01T05:05:00.000Z"
+  },
+  {
+   "slug": "nasa-196hxq4",
+   "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
+   "title_fa": "خدمه منتظر رسیدن ماموریت محموله هستند، بررسی های بهداشتی پیشرفته را انجام می دهند",
+   "summary": "Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in full swing aboard the International Space Station as the orbital residents studied human research and microbiology at the beginning of the week.",
+   "summary_fa": "اکسپدیشن ۷۵ در حال آماده‌سازی نهایی است و منتظر ورود فضاپیمای باری Cygnus XL نورثروپ گرومن است که برای اوایل سه‌شنبه برنامه‌ریزی شده است. تحقیقات در ایستگاه فضایی بین‌المللی همچنان ادامه داشت، زیرا ساکنان مدار در آغاز هفته تحقیقات انسانی و میکروبیولوژیکی را مورد مطالعه قرار دادند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-30T16:41:50.000Z"
   },
   {
    "slug": "nasa-142azy1",
@@ -3186,6 +3234,42 @@
    "date_utc": "2026-11-29T20:17:39.000Z"
   },
   {
+   "slug": "nasa-bozpb9",
+   "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+   "title_fa": "Cygnus XL آرایه های خورشیدی را مستقر می کند و زمین را به سمت ایستگاه می چرخاند",
+   "summary": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+   "summary_fa": "فضاپیمای Cygnus XL نورث روپ گرومن دو آرایه خورشیدی خود را پس از پرتاب در ساعت 10:47 صبح به وقت شرقی بر روی موشک فالکون 9 اسپیس ایکس از مجتمع پرتاب فضایی 40 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا مستقر کرد.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg?w=1041",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-29T20:16:31.000Z"
+  },
+  {
+   "slug": "nasa-1k9nsra",
+   "title": "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+   "title_fa": "موشک Cygnus XL Cargo Craft از بالای موشک فالکون 9 برای تامین مجدد خدمه پرتاب شد",
+   "summary": "At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman's Cygnus XL spacecraft for the company's Commercial Resupply Services-25 mission, or Northrop Grumman CRS-25.",
+   "summary_fa": "ساعت 10:47 صبح به وقت استاندارد شرقی، تقریباً 11,000 پوند تجهیزات تحقیقات علمی و محموله با فضاپیمای Cygnus XL شرکت نورثروپ گرومن در مأموریت خدمات تأمین مجدد تجاری-25 این شرکت یا نورثروپ گرومن CRS-25 به ایستگاه فضایی بین‌المللی پرتاب شد.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-29T16:19:16.000Z"
+  },
+  {
+   "slug": "nasa-1cgmbut",
+   "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket",
+   "title_fa": "Craft Cargo Cygnus XL برای پرتاب موشک فالکون 9 معکوس شمارش می کند",
+   "summary": "Northrop Grumman's Cygnus XL spacecraft is scheduled to launch at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+   "summary_fa": "فضاپیمای Cygnus XL نورث روپ گرومن قرار است در ساعت 10:47 صبح به وقت شرقی با موشک فالکون 9 اسپیس ایکس از مجتمع پرتاب فضایی 40 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا پرتاب شود.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/09/northrop-grumman-crs-23-launch.png?w=1890",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-29T15:29:48.000Z"
+  },
+  {
    "slug": "science-x25rfa",
    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
    "title_fa": "APOD: 29 نوامبر 2026 - بارنارد 68: ابر مولکولی تاریک",
@@ -3196,6 +3280,30 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-11-29T05:05:00.000Z"
+  },
+  {
+   "slug": "nasa-f5m4ep",
+   "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
+   "title_fa": "ناسا با رسیدن به سکوی پرتاب، به سمت پرتاب Northrop Grumman CRS-25 حرکت می‌کند",
+   "summary": "The Northrop Grumman Cygnus XL spacecraft and SpaceX Falcon 9 rocket arrived at the launch pad on Saturday in preparation for the next cargo resupply flight for NASA to the International Space Station.",
+   "summary_fa": "فضاپیمای Cygnus XL شرکت نورثروپ گرومن و موشک فالکون 9 شرکت اسپیس‌اکس روز شنبه به سکوی پرتاب رسیدند تا برای پرواز بعدی تأمین مجدد محموله ناسا به ایستگاه فضایی بین‌المللی آماده شوند.",
+   "image": "https://images-assets.nasa.gov/image/KSC-20260411-PH-FMX01_0002/KSC-20260411-PH-FMX01_0002~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-28T18:16:03.000Z"
+  },
+  {
+   "slug": "nasa-s8u9vd",
+   "title": "NASA, Partners’ Preps on Track for Sunday Space Station Cargo Launch",
+   "title_fa": "ناسا، آماده‌سازی شرکا برای پرتاب باری ایستگاه فضایی یکشنبه",
+   "summary": "NASA, Northrop Grumman, and SpaceX continue to work toward the launch of Northrop Grumman’s next commercial resupply services mission to the International Space Station for the agency. The International Space Station Mission Management Team polled go Friday to continue launch preparations after reviewing the weather forecast and forward work. Carrying approximately 11,000 pounds of cargo, […]",
+   "summary_fa": "ناسا، نورث روپ گرومن و اسپیس ایکس به کار خود برای راه اندازی ماموریت خدمات تامین تجاری بعدی نورتروپ گرومن به ایستگاه فضایی بین المللی برای آژانس ادامه می دهند. تیم مدیریت ماموریت ایستگاه فضایی بین‌المللی روز جمعه برای ادامه آماده‌سازی پرتاب پس از بررسی پیش‌بینی آب‌وهوا و کار رو به جلو، رفت. حمل تقریباً 11000 پوند محموله،",
+   "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-27T18:04:14.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
