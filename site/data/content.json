@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T06:05:04.359Z",
+ "generated_utc": "2026-12-01T06:20:59.396Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-9gi9dl",
+   "title": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
+   "title_fa": null,
+   "summary": "At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T06:11:41.000Z"
+  },
+  {
    "slug": "science-givt54",
    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
    "title_fa": null,
@@ -3304,18 +3316,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-25T16:17:32.000Z"
-  },
-  {
-   "slug": "science-vexozn",
-   "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon",
-   "title_fa": "پیمایشگر اروپای ناسا از کنار زمین می‌گذرد",
-   "summary": "Lee esta historia en español aquí. NASA’s Europa Clipper will soon swing past Earth before making a yearslong beeline for Jupiter, where the orbiter will probe whether the ocean beneath its moon Europa’s icy shell has the ingredients for life. The flyby will offer a propellant-saving boost and an opportunity to prepare for the science-gathering […]",
-   "summary_fa": "مأموریت اروپا کلیپر ناسا پیش از حرکت به سوی مشتری، مسیری کوتاه را از کنار زمین طی خواهد کرد. این عبور برای بهره‌برداری گرانشی و صرفه‌جویی در سوخت فضاپیما انجام می‌شود و فرصتی برای آماده‌سازی仪器های علمی پیش از رسیدن به قمر یخی مشتری فراهم می‌کند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=2048&h=1636&fit=clip",
-   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-25T16:00:28.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
