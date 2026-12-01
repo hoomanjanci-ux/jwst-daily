@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T11:05:04.413Z",
+ "generated_utc": "2026-12-01T11:25:05.900Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-er2sqa",
+   "title": "Cygnus XL Installed on Station for Cargo Operations",
+   "title_fa": null,
+   "summary": "Northrop Grumman named the Cygnus XL spacecraft the S.S. James “Jim” A. Lovell in honor of the late NASA astronaut. Lovell flew four missions, including Gemini VII, Gemini XII, Apollo 8, and the Apollo 13 mission around the Moon.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-12-01-26.png?w=1280",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T10:51:23.000Z"
+  },
+  {
    "slug": "nasa-1qjl6n8",
    "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
    "title_fa": "فضاپیمای باری Cygnus XL با بازوی رباتیک گرفته شد",
@@ -3304,18 +3316,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-26T12:19:44.000Z"
-  },
-  {
-   "slug": "nasa-sa4fne",
-   "title": "Progress Cargo Craft Approaching Station With Space Delivery",
-   "title_fa": "پگرس ۹۷ در حال نزدیک شدن به ایستگاه فضایی",
-   "summary": "NASA is streaming live rendezvous and docking coverage as the Roscosmos Progress 97 cargo spacecraft makes its way to the International Space Station. Watch online at: https://www.nasa.gov/live The unpiloted spacecraft remains on track to dock autonomously to the Rassvet module’s Earth-facing port at approximately 7:11 a.m. EST. It launched at 5:17 a.m. EST (3:17 p.m. […]",
-   "summary_fa": "ناسا زنده از حضور فضاپیمای بارگیر پگرس ۹۷ شرکت روسکاس در مسیر ایستگاه فضایی بین‌المللی پخش می‌کند. این فضاپیمای بی‌سرنشین طبق برنامه، حدود ۷:۱۱ صبح به وقت شرقی، خودکار به پورت رو به زمین ماژول راسوِت متصل خواهد شد. پگرس ۹۷ ساعت ۵:۱۷ صبح به وقت شرقی از سطح زمین پرتاب شده است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/03/progress-94-approaches-station.jpg?w=1402",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-26T11:32:37.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
