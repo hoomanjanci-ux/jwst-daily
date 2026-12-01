@@ -133900,6 +133900,33 @@
  },
  "runs": [
   {
+   "started_utc": "2026-11-30T15:56:10.572712+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-01T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-11-30T16:00:15.867357+00:00"
+  },
+  {
    "started_utc": "2026-11-30T16:15:56.934362+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135232,43 +135259,6 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-01T07:05:04.046871+00:00"
-  },
-  {
-   "started_utc": "2026-12-01T07:20:42.743468+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-01T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-     "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
-    ],
-    "en": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-     "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
-    ],
-    "mode": "fresh (2 unseen)",
-    "errors": {}
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-01T07:20:51.653875+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136293,35 +136283,9 @@
   "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/": {
    "fa": "2026-11-30T21:06:31.431427+00:00",
    "en": "2026-11-30T21:06:31.431427+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/": {
-   "fa": "2026-12-01T07:20:46.525315+00:00",
-   "en": "2026-12-01T07:20:46.525315+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/": {
-   "fa": "2026-12-01T07:20:46.525315+00:00",
-   "en": "2026-12-01T07:20:46.525315+00:00"
   }
  },
  "news_archive": {
-  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/": {
-   "title": "نزدیک شدن به ایستگاه حمل و نقل محموله Cygnus XL برای ضبط رباتیک",
-   "summary": "تقریباً در ساعت 2:35 بامداد به وقت شرقی، فضانوردان ناسا، جسیکا واتکینز و لوک دلانی، فضاپیمای Cygnus XL را با استفاده از بازوی رباتیک ایستگاه فضایی بین‌المللی Canadarm2 به تصویر می‌کشند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-01T06:11:41+00:00",
-   "ts": "2026-12-01T07:20:46.525315+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/": {
-   "title": "APOD: 1 دسامبر 2026 - سیارک های دیدیموس و دیمورفوس پس از برخورد",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. سیارک‌های مشروح اصلی Didymos",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-01T05:05:00+00:00",
-   "ts": "2026-12-01T07:20:46.525315+00:00"
-  },
   "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/": {
    "title": "خدمه منتظر رسیدن ماموریت محموله هستند، بررسی های بهداشتی پیشرفته را انجام می دهند",
    "summary": "اکسپدیشن ۷۵ در حال آماده‌سازی نهایی است و منتظر ورود فضاپیمای باری Cygnus XL نورثروپ گرومن است که برای اوایل سه‌شنبه برنامه‌ریزی شده است. تحقیقات در ایستگاه فضایی بین‌المللی همچنان ادامه داشت، زیرا ساکنان مدار در آغاز هفته تحقیقات انسانی و میکروبیولوژیکی را مورد مطالعه قرار دادند.",
@@ -137653,6 +137617,24 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-04T15:05:17+00:00",
    "ts": "2026-11-04T16:37:56.103385+00:00"
+  },
+  "https://www.nasa.gov/image-article/hubble-reveals-cosmic-mystery/": {
+   "title": "هابل راز کیهانی را آشکار می‌کند",
+   "summary": "این عکس که در ۲ نوامبر ۲۰۲۶ منتشر شد، NGC 4449، یک کهکشان کوتوله نامنظم را نشان می‌دهد. محققان با استفاده از تلسکوپ فضایی هابل ناسا، ۳۷ کهکشان کوتوله نزدیک - کهکشان‌های کوچکی که حاوی چند هزار تا صدها میلیون ستاره هستند - از جمله NGC 4449 را بررسی کردند و دریافتند که بخش زیادی از اکسیژنی که انتظار داشتند ببینند، وجود ندارد. ادامه مطلب",
+   "link": "https://www.nasa.gov/image-article/hubble-reveals-cosmic-mystery/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-11-04T15:59:36+00:00",
+   "ts": "2026-11-04T16:31:55.720388+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/": {
+   "title": "APOD: 4 نوامبر 2026 - کهکشان نه چندان پنهان، IC 342",
+   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. نه چندان پنهان",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-11-04T05:05:00+00:00",
+   "ts": "2026-11-04T06:42:49.580383+00:00"
   }
  },
  "news_title_fp": {
@@ -138620,14 +138602,6 @@
   "e127329db6f6040d": {
    "fa": "2026-11-30",
    "en": "2026-11-30"
-  },
-  "80b435eba40ceed6": {
-   "fa": "2026-12-01",
-   "en": "2026-12-01"
-  },
-  "beef4da95d5bb015": {
-   "fa": "2026-12-01",
-   "en": "2026-12-01"
   }
  },
  "news_title_recent": [
@@ -139598,14 +139572,6 @@
   [
    "e127329db6f6040d",
    "hubble studies galaxy similar to milky way"
-  ],
-  [
-   "80b435eba40ceed6",
-   "cygnus xl cargo craft approaching station for robotic capture"
-  ],
-  [
-   "beef4da95d5bb015",
-   "apod 2026 december 1 asteroids didymos and dimorphos after impact"
   ]
  ],
  "combo_seen": {
