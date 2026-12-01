@@ -133899,33 +133899,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-01T01:01:00.765145+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-01T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-01T01:05:06.546054+00:00"
-  },
-  {
    "started_utc": "2026-12-01T01:20:57.753755+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135255,6 +135228,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-01T16:25:02.290910+00:00"
+  },
+  {
+   "started_utc": "2026-12-01T16:33:55.057478+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-02T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {
+     "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars:fa": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-01T16:34:09.610075+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136287,9 +136298,25 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/": {
    "fa": "2026-12-01T09:53:26.061715+00:00",
    "en": "2026-12-01T09:53:26.061715+00:00"
+  },
+  "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/": {
+   "en": "2026-12-01T16:33:58.786112+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/": {
+   "fa": "2026-12-01T16:33:58.786112+00:00",
+   "en": "2026-12-01T16:33:58.786112+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/": {
+   "title": "Cygnus XL در ایستگاه برای عملیات باری نصب شده است",
+   "summary": "فضاپیمای باری Cygnus XL نورث روپ گرومن در ساعت 5:37 صبح امروز به وقت شرق شرقی در بندر رو به زمین ماژول یونیتی نصب شد و سفر دو روزه خود به ایستگاه فضایی بین‌المللی را تکمیل کرد. Cygnus XL با بازوی رباتیک Canadarm2 که توسط فضانوردان ناسا جسیکا واتکینز و لوک دیلینی در ساعت 2:54 بامداد امروز اداره می‌شود، ضبط شد. Watkins و Delaney قبل از باز کردن دریچه‌های بین پست مداری و Cygnus اواخر امروز صبح، بررسی نشت را انجام خواهند داد تا تخلیه محموله‌های آن را آغاز کنند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-01T10:51:23+00:00",
+   "ts": "2026-12-01T16:33:58.786112+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/": {
    "title": "فضاپیمای باری Cygnus XL با بازوی رباتیک گرفته شد",
    "summary": "در ساعت 2:54 بامداد به وقت شرق آمریکا، جسیکا واتکینز، فضانورد ناسا، با کمک لوک دلانی، فضانورد ناسا، فضاپیمای Cygnus XL نورث روپ گرومن را با استفاده از بازوی روباتیک Canadarm2 ایستگاه فضایی بین‌المللی به تصویر کشید.",
@@ -137630,15 +137657,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-04T16:16:41+00:00",
    "ts": "2026-11-04T16:37:56.103385+00:00"
-  },
-  "https://science.nasa.gov/blogs/science-news/2026/11/04/solar-flare-alert-system-helps-nasa-rocket-team-decide-when-to-launch/": {
-   "title": "سیستم هشدار شراره‌های خورشیدی به تیم موشکی ناسا کمک می‌کند تا زمان پرتاب را تعیین کنند",
-   "summary": "برای اولین بار، دانشمندان به لطف یک سیستم هشدار شعله جدید که به تیم زمان پرتاب را اطلاع می‌داد، از موشک‌های کاوشی ناسا برای مطالعه یک شعله خورشیدی در حال وقوع استفاده کردند. شعله‌های خورشیدی ذرات را شتاب می‌دهند و انرژی را در منظومه شمسی آزاد می‌کنند که می‌تواند بر زمین و فناوری‌های آن تأثیر بگذارد. موشک‌های کاوشی نسبتاً سریع هستند.",
-   "link": "https://science.nasa.gov/blogs/science-news/2026/11/04/solar-flare-alert-system-helps-nasa-rocket-team-decide-when-to-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-04T15:05:17+00:00",
-   "ts": "2026-11-04T16:37:56.103385+00:00"
   }
  },
  "news_title_fp": {
@@ -138612,6 +138630,13 @@
    "en": "2026-12-01"
   },
   "80b435eba40ceed6": {
+   "fa": "2026-12-01",
+   "en": "2026-12-01"
+  },
+  "90de430fc747861f": {
+   "en": "2026-12-01"
+  },
+  "6cc2ebba376f4f63": {
    "fa": "2026-12-01",
    "en": "2026-12-01"
   }
@@ -139592,6 +139617,14 @@
   [
    "80b435eba40ceed6",
    "cygnus xl cargo craft approaching station for robotic capture"
+  ],
+  [
+   "90de430fc747861f",
+   "hubble spots sea of stars"
+  ],
+  [
+   "6cc2ebba376f4f63",
+   "cygnus xl installed on station for cargo operations"
   ]
  ],
  "combo_seen": {
