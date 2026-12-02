@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T18:00:05.034Z",
+ "generated_utc": "2026-12-02T18:20:15.365Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "science-1h9sfts",
+   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+   "title_fa": null,
+   "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Wea",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/content/dam/science/astro/programs/cosmic-origins/images/misc/NASA-Meatball-Feature5.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+   "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-02T17:04:56.000Z"
+  },
+  {
    "slug": "nasa-2h18ez",
    "title": "NASA Wallops to Support December Sounding Rocket Launch",
    "title_fa": null,
@@ -3244,18 +3256,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-11-30T16:16:57.000Z"
-  },
-  {
-   "slug": "science-c203mn",
-   "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-   "title_fa": "APOD: 30 نوامبر 2026 - ابرماه در برابر خوشه ستاره‌ای",
-   "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
-   "summary_fa": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت‌انگیز ما به همراه یک توضیح مختصر نوشته‌شده توسط یک منجم حرفه‌ای ارائه می‌شود. ابرماه قبل از ستاره",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-11-30T05:05:00.000Z"
   },
   {
    "slug": "nasa-bozpb9",
