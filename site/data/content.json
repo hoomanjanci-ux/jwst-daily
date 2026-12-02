@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T20:20:07.283Z",
+ "generated_utc": "2026-12-02T20:40:14.853Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3101,6 +3101,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "nasa-u6lkla",
+   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+   "title_fa": null,
+   "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?w=1536",
+   "link": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-02T20:22:56.000Z"
+  },
   {
    "slug": "nasa-1es6ady",
    "title": "Approach Above Africa",
