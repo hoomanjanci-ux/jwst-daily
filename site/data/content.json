@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T16:05:07.993Z",
+ "generated_utc": "2026-12-02T16:25:20.842Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-2h18ez",
+   "title": "NASA Wallops to Support December Sounding Rocket Launch",
+   "title_fa": null,
+   "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or livestream will be available.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-02T15:45:00.000Z"
+  },
+  {
    "slug": "science-1nn23q6",
    "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
    "title_fa": "APOD: 2 دسامبر 2026 - مورد عجیب آبل 35",
@@ -3280,18 +3292,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-29T15:29:48.000Z"
-  },
-  {
-   "slug": "nasa-f5m4ep",
-   "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
-   "title_fa": "ناسا با رسیدن به سکوی پرتاب، به سمت پرتاب Northrop Grumman CRS-25 حرکت می‌کند",
-   "summary": "The Northrop Grumman Cygnus XL spacecraft and SpaceX Falcon 9 rocket arrived at the launch pad on Saturday in preparation for the next cargo resupply flight for NASA to the International Space Station.",
-   "summary_fa": "فضاپیمای Cygnus XL شرکت نورثروپ گرومن و موشک فالکون 9 شرکت اسپیس‌اکس روز شنبه به سکوی پرتاب رسیدند تا برای پرواز بعدی تأمین مجدد محموله ناسا به ایستگاه فضایی بین‌المللی آماده شوند.",
-   "image": "https://images-assets.nasa.gov/image/KSC-20260411-PH-FMX01_0002/KSC-20260411-PH-FMX01_0002~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-28T18:16:03.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
