@@ -144754,7 +144754,7 @@
    "end": "2026-12-02T09:30:00.000Z",
    "status": "waiting",
    "product": null,
-   "note": null,
+   "note": "no approved paired reserve",
    "sender": "cloudflare"
   },
   "2026-12-02/09": {
@@ -144774,7 +144774,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-02T08:15:58.492375+00:00",
+ "paired_prepare_attempt_utc": "2026-12-02T08:35:59.588846+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
