@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T00:45:05.785Z",
+ "generated_utc": "2026-12-02T01:05:06.601Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3102,6 +3102,18 @@
  ],
  "news": [
   {
+   "slug": "science-1na9eb5",
+   "title": "NASA’s Eyes software: November release notes",
+   "title_fa": null,
+   "summary": "A new version of Eyes on the Solar System was released on November 11, 2026, containing two new features and three new spacecraft. The biggest event was the celebration of Voyager 1 reaching a distance milestone of one light-day away from Earth, which means that even if you could travel at the speed of light, […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/eyes/common/promotion/eyes-blog-posts/november-2026-blog/Voyager1_lightday_ad2.jpg?w=687&h=714&fit=clip",
+   "link": "https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-02T00:20:03.000Z"
+  },
+  {
    "slug": "science-mk75c6",
    "title": "NASA Launches Foundation Model to Support Medical Research",
    "title_fa": null,
@@ -3292,18 +3304,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-28T18:16:03.000Z"
-  },
-  {
-   "slug": "nasa-s8u9vd",
-   "title": "NASA, Partners’ Preps on Track for Sunday Space Station Cargo Launch",
-   "title_fa": "ناسا، آماده‌سازی شرکا برای پرتاب باری ایستگاه فضایی یکشنبه",
-   "summary": "NASA, Northrop Grumman, and SpaceX continue to work toward the launch of Northrop Grumman’s next commercial resupply services mission to the International Space Station for the agency. The International Space Station Mission Management Team polled go Friday to continue launch preparations after reviewing the weather forecast and forward work. Carrying approximately 11,000 pounds of cargo, […]",
-   "summary_fa": "ناسا، نورث روپ گرومن و اسپیس ایکس به کار خود برای راه اندازی ماموریت خدمات تامین تجاری بعدی نورتروپ گرومن به ایستگاه فضایی بین المللی برای آژانس ادامه می دهند. تیم مدیریت ماموریت ایستگاه فضایی بین‌المللی روز جمعه برای ادامه آماده‌سازی پرتاب پس از بررسی پیش‌بینی آب‌وهوا و کار رو به جلو، رفت. حمل تقریباً 11000 پوند محموله،",
-   "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-27T18:04:14.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
