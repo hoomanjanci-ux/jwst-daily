@@ -120,7 +120,7 @@ def _usable_summary(item):
     body = item.get('summary') or ''
     if len(body.strip()) < 45: return False
     if re.search(r'Discover the cosmos!|Each day a different image',body,re.I): return False
-    if re.search(r'\b(?:AM|PM)[A-Z]|\bMC\d|\d{1,2}:\d{2}.*\d{1,2}:\d{2}',body): return False
+    if re.search(r'\b(?:AM|PM)[A-Z]|\bMC\d',body): return False
     return True
 
 

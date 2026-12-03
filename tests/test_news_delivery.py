@@ -57,6 +57,8 @@ class DeliveryTests(unittest.TestCase):
   self.assertNotIn('Discover',value);self.assertIn('Actual science',value)
  def test_garbled_schedule_is_held(self):
   self.assertFalse(n._usable_summary({'summary':'NASA program Monday 11:45 AMOpening Meeting 12:15 PMNext activity mixed together'*2}))
+ def test_prose_with_two_event_times_is_not_a_schedule(self):
+  self.assertTrue(n._usable_summary({'summary':'Cygnus was installed at 5:37 a.m. after capture at 2:54 a.m. using the robotic arm.'}))
  def test_robotic_capture_not_photography(self):
   self.assertEqual(n._scientific_terms('They will capture Cygnus with the Canadarm2 robotic arm.','فضاپیما را به تصویر می‌کشند'),'فضاپیما را می‌گیرند')
   self.assertEqual(n._scientific_terms('The camera captured a photo.','به تصویر کشید'),'به تصویر کشید')
