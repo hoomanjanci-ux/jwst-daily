@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T07:55:07.772Z",
+ "generated_utc": "2026-12-03T08:15:16.279Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "science-19pexwd",
+   "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+   "title_fa": null,
+   "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&h=896&fit=clip",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-03T07:12:31.000Z"
+  },
+  {
    "slug": "science-1njmlkc",
    "title": "APOD: 2026 December 3 – The Dragon’s Egg",
    "title_fa": null,
@@ -3259,18 +3271,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-01T20:00:48.000Z"
-  },
-  {
-   "slug": "science-k2n929",
-   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-   "title_fa": null,
-   "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=2048&h=1636&fit=clip",
-   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-01T17:00:05.000Z"
   },
   {
    "slug": "nasa-er2sqa",
