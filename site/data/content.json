@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T18:15:08.205Z",
+ "generated_utc": "2026-12-03T18:35:06.916Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1hg8zxf",
+   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "title_fa": null,
+   "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
+   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-03T18:00:00.000Z"
+  },
+  {
    "slug": "nasa-kwpf6q",
    "title": "I Am Artemis: Patricia Ortiz",
    "title_fa": null,
@@ -3247,18 +3259,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-02T18:18:09.000Z"
-  },
-  {
-   "slug": "science-1h9sfts",
-   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-   "title_fa": "برنامه تالار شهر ناسا در نشست پاییز AGU",
-   "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Isaacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Wea",
-   "summary_fa": "اتحادیه ژئوفیزیک آمریکا (AGU) 2026 دوشنبه، 7 دسامبر، ساعت 11:45 AMO افتتاحیه عمومی: از زمین تا فضا: مشاهدات اولین نگاه تلسکوپ علمی و رومی ناسا، مدیر ناسا جارد ایساکمن [NASA HQ] 158 – South MC12:15 PMMeeting Generation Next Landsat Magazines ابتکار انتقال نینا پهلوان [سازمان ناساس] کریستوفر نای [GSFC] 2007 – غرب MC6:00 PMNASA هوای فضایی",
-   "image": "https://assets.science.nasa.gov/content/dam/science/astro/programs/cosmic-origins/images/misc/NASA-Meatball-Feature5.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
-   "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-02T17:04:56.000Z"
   },
   {
    "slug": "nasa-2h18ez",
