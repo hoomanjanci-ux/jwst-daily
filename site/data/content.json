@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T18:55:22.602Z",
+ "generated_utc": "2026-12-03T19:15:02.399Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1uwlvti",
+   "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
+   "title_fa": null,
+   "summary": "The Expedition 75 crew members have begun new medicine experiments recently delivered aboard a U.S. cargo spacecraft to advance human health. Meanwhile, the International Space Station residents are also keeping up Earth observations, maintaining electronics systems, and continuing more cargo transfers. Muscle health, pharmaceuticals, and cancer research filled the science schedule aboard the orbital outpost […]",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0278147/iss075e0278147~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-03T19:00:01.000Z"
+  },
+  {
    "slug": "nasa-1hg8zxf",
    "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
    "title_fa": null,
@@ -3331,18 +3343,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-11-30T16:41:50.000Z"
-  },
-  {
-   "slug": "nasa-bozpb9",
-   "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
-   "title_fa": "Cygnus XL آرایه های خورشیدی را مستقر می کند و زمین را به سمت ایستگاه می چرخاند",
-   "summary": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
-   "summary_fa": "فضاپیمای Cygnus XL نورث روپ گرومن دو آرایه خورشیدی خود را پس از پرتاب در ساعت 10:47 صبح به وقت شرقی بر روی موشک فالکون 9 اسپیس ایکس از مجتمع پرتاب فضایی 40 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا مستقر کرد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg?w=1041",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-29T20:16:31.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
