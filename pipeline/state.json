@@ -133956,33 +133956,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-02T18:16:05.444686+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-03T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-02T18:20:12.152213+00:00"
-  },
-  {
    "started_utc": "2026-12-02T18:36:02.962415+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135332,6 +135305,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-03T09:55:03.024230+00:00"
+  },
+  {
+   "started_utc": "2026-12-03T10:05:13.940640+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-03T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+    ],
+    "mode": "fresh (4 unseen)",
+    "errors": {
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-:fa": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-03T10:05:26.113630+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136400,9 +136411,25 @@
   "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/": {
    "fa": "2026-12-03T05:40:48.156987+00:00",
    "en": "2026-12-03T05:40:48.156987+00:00"
+  },
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/": {
+   "en": "2026-12-03T10:05:17.267429+00:00"
+  },
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/": {
+   "fa": "2026-12-03T10:05:17.267429+00:00",
+   "en": "2026-12-03T10:05:17.267429+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/": {
+   "title": "وبلاگ کنجکاوی، Sols 5077-5083: بررسی لایه ها",
+   "summary": "نوشته شده توسط آملی رابرتز، دانشمند پژوهشی در دانشگاه جان هاپکینز تاریخ برنامه ریزی زمین: جمعه، 19 نوامبر 2026 این هفته، کنجکاوی بخش بزرگی از زمان اختصاصی علمی خود را به تصویربرداری از این لبه های راه راه زیبا در ارتفاع صدها متری مریخ نورد اختصاص داد. مشاهدات ما شامل یک پانورامای Mastcam 360 درجه بود که زمینه وسیع‌تری از ته‌ها را فراهم می‌کرد.",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-03T07:12:31+00:00",
+   "ts": "2026-12-03T10:05:17.267429+00:00"
+  },
   "https://www.nasa.gov/image-article/approach-above-africa/": {
    "title": "رویکرد فراتر از آفریقا",
    "summary": "در این تصویر 26 نوامبر 2026، یک فضاپیمای باری Progress 97، حامل حدود سه تن غذا، سوخت و آذوقه، به ایستگاه فضایی بین‌المللی بر فراز تپه‌های ماسه‌ای، فلات‌های صخره‌ای و تپه‌های سنگی جدا شده دره صائورا الجزایر نزدیک می‌شود. این فضاپیما در ساعت 7:08 صبح پنجشنبه به وقت شرق به طور مستقل پهلو گرفت. دریافت به روز رسانی در مورد فعالیت ایستگاه فضایی، از جمله",
@@ -137743,15 +137770,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-06T05:05:00+00:00",
    "ts": "2026-11-06T06:07:37.647654+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/05/spacewalk-begins-to-install-last-roll-out-solar-array/": {
-   "title": "راهپیمایی فضایی برای نصب آخرین آرایه خورشیدی آغاز شد",
-   "summary": "جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) و آنیل منون، فضانورد ناسا، در ساعت 8:36 صبح به وقت شرق به بیرون از ایستگاه فضایی بین‌المللی راهپیمایی فضایی را آغاز کردند تا هشتمین و آخرین IROSA را در کانال 3B ایستگاه فضایی نصب و استقرار دهند و ارتقای افزایش نیرو را تکمیل کردند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/05/spacewalk-begins-to-install-last-roll-out-solar-array/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-05T13:44:35+00:00",
-   "ts": "2026-11-05T19:04:39.349590+00:00"
   }
  },
  "news_title_fp": {
@@ -138761,6 +138779,13 @@
    "en": "2026-12-03"
   },
   "2e91b76478ba4542": {
+   "fa": "2026-12-03",
+   "en": "2026-12-03"
+  },
+  "8c4e04249bc0ac49": {
+   "en": "2026-12-03"
+  },
+  "b22c1ebcafd297ce": {
    "fa": "2026-12-03",
    "en": "2026-12-03"
   }
@@ -139777,6 +139802,14 @@
   [
    "2e91b76478ba4542",
    "nasa town hall schedule at agu fall meeting"
+  ],
+  [
+   "8c4e04249bc0ac49",
+   "curiosity blog sols 5084 5090 a thanksgiving plan overflowing with great science"
+  ],
+  [
+   "b22c1ebcafd297ce",
+   "curiosity blog sols 5077 5083 investigating the layers"
   ]
  ],
  "combo_seen": {
