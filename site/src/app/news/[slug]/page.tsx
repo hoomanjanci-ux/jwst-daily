@@ -112,7 +112,7 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
           {n.date_utc && <span className="num-fa">{faDateTime(n.date_utc)}</span>}
           {/* owner 2026-10-24: the promise in parentheses */}
           <span className="rounded-full bg-gold/10 px-3 py-1 text-gold/90">
-            (توضیحات فارسی کامل داخل همین پست)
+            {n.summary_fa ? "(خلاصهٔ فارسی داخل همین پست)" : "(خلاصهٔ فارسی در حال آماده‌سازی)"}
           </span>
         </div>
 
@@ -121,7 +121,7 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={n.image} alt={n.title_fa || n.title} className="news-hero-img" loading="eager" />
             <figcaption className="bg-panel/60 px-4 py-2 text-center text-[11px] text-muted">
-              تصویر: {n.source} (اعتبار: NASA)
+              تصویر همراه خبر؛ منبع: {n.source} — اعتبار دقیق در صفحهٔ منبع
             </figcaption>
           </figure>
         )}
@@ -139,7 +139,7 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
         {/* Persian translation — below the English (owner directive) */}
         <section className="mb-10" aria-label="ترجمهٔ فارسی">
           <h2 className="sec-title mb-4 text-xl">
-            ترجمهٔ فارسی<span className="bar" />
+            خلاصهٔ فارسی<span className="bar" />
           </h2>
           {n.summary_fa ? (
             <article className="article-body card-cosmic p-5 sm:p-7">
@@ -148,8 +148,7 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
             </article>
           ) : (
             <p className="card-cosmic p-5 text-sm leading-8 text-muted">
-              ترجمهٔ فارسی این خبر به‌زودی به همین صفحه اضافه می‌شود؛ نسخهٔ فارسی آن هم‌اکنون در
-              کانال تلگرام «نبض کیهان» منتشر شده است.
+              خلاصهٔ فارسی این خبر هنوز در سایت آماده نیست. متن اصلی و لینک منبع رسمی در همین صفحه در دسترس است.
             </p>
           )}
         </section>

@@ -35,6 +35,7 @@ from email.utils import parsedate_to_datetime
 
 import requests
 
+import news_delivery
 import ai_message
 import telegram_publish
 
@@ -106,12 +107,21 @@ _JUNK_PATTERNS = [  # honest cleaning only - removes site chrome, never edits co
 def _clean_summary(raw: str) -> str:
     s = _strip_html(raw)
     m = re.search(r"Discover the cosmos!", s)
-    if m:  # APOD items: drop the site-navigation preamble, keep the real text
-        s = s[m.start():]
+    if m:  # Remove APOD boilerplate rather than keeping it as the "summary".
+        s = s[:m.start()] + re.sub(r"(?is)^Discover the cosmos!.*?professional astronomer\.\s*", "", s[m.start():])
     for p in _JUNK_PATTERNS:
         s = re.sub(p, "", s)
+    s = re.sub(r"(?is)\bGet updates on space station activity.*$", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     return s.replace("[…]", "…").strip(" …-–")
+
+
+def _usable_summary(item):
+    body = item.get('summary') or ''
+    if len(body.strip()) < 45: return False
+    if re.search(r'Discover the cosmos!|Each day a different image',body,re.I): return False
+    if re.search(r'\b(?:AM|PM)[A-Z]|\bMC\d|\d{1,2}:\d{2}.*\d{1,2}:\d{2}',body): return False
+    return True
 
 
 def _log(msg):
@@ -202,6 +212,11 @@ def _scientific_terms(source: str, translated: str) -> str:
         translated=translated.replace('نیروی گرانشی','مانور کمک گرانشی')
     if re.search(r'\btwin voyagers\b',source,re.I):
         translated=translated.replace('مسافران دوقلو','وویجرهای دوقلو')
+    # Disambiguate mechanical capture only with explicit robotic-arm context.
+    if re.search(r'\bcaptur(?:e|ed|ing)\b',source,re.I) and re.search(r'robotic arm|Canadarm',source,re.I):
+        translated=translated.replace('به تصویر می‌کشند','می‌گیرند').replace('به تصویر می کشند','می‌گیرند').replace('به تصویر کشید','گرفت').replace('ضبط رباتیک','گرفتن با بازوی رباتیک').replace('ضبط شد','گرفته شد')
+    if re.search(r'Approach Above Africa',source,re.I):
+        translated=translated.replace('رویکرد فراتر از آفریقا','نزدیک‌شدن فضاپیما بر فراز آفریقا')
     return translated
 
 
@@ -308,12 +323,12 @@ def _post_text(item: dict, lang: str, archive: bool, fa_rw: dict | None = None) 
     return txt + "\n\n" + footer
 
 
-def publish(state: dict, token: str, targets: list[tuple[str, str, str]]) -> dict:
+def publish(state: dict, token: str, targets: list[tuple[str, str, str]], checkpoint=None) -> dict:
     """Fetch feeds, dedupe, build FA/EN posts, deliver to the official news targets.
     Official news NEVER goes to the AI-analysis channels (owner rule 2026-10-24).
     Never raises (all failures are recorded); marks seen ONLY after a real send."""
     out = {"feeds_checked": len(FEEDS), "feed_errors": {}, "fa": [], "en": [],
-           "mode": None, "errors": {}}
+           "mode": None, "errors": {}, "quality_held": []}
     max_per_run = int(os.environ.get("NEWS_MAX_PER_RUN", "2"))
     official = {k: (c, l) for k, c, l in targets if k.endswith("official")}
     if not token or not official:
@@ -330,12 +345,13 @@ def publish(state: dict, token: str, targets: list[tuple[str, str, str]]) -> dic
     pool = [it for it in pool if it.get("id") and it.get("dt") and it.get("title")]
     _log(f"feeds done: pool={len(pool)} items, feed_errors={len(out['feed_errors'])}")
 
+    ledger = news_delivery.load()
     seen = state.setdefault("news_seen", {})
     tfp = state.setdefault("news_title_fp", {})        # L5 exact-title layer
     recent = state.setdefault("news_title_recent", [])  # L5 fuzzy-title layer
 
     def eligible(it: dict, lang: str) -> bool:
-        return not (seen.get(it["id"]) or {}).get(lang)
+        return not (seen.get(it["id"]) or {}).get(lang) and not news_delivery.blocked(ledger,it["link"],lang)
 
     def _exact_langs(it: dict) -> set:
         return set((tfp.get(_title_fp(it.get("title") or "")) or {}).keys())
@@ -357,6 +373,9 @@ def publish(state: dict, token: str, targets: list[tuple[str, str, str]]) -> dic
     candidates = []
     for it in pool:
         if not on_topic(it):
+            continue
+        if not _usable_summary(it):
+            out["quality_held"].append(it["link"])
             continue
         if not any(eligible(it, l) and l not in _exact_langs(it)
                    for l in ("fa", "en")):
@@ -396,7 +415,7 @@ def publish(state: dict, token: str, targets: list[tuple[str, str, str]]) -> dic
                 key = "fa_official" if lang == "fa" else "en_official"
                 if key in official:
                     chat, _l = official[key]
-                    telegram_publish.send_message(token, chat, text)
+                    news_delivery.deliver(ledger,it["link"],lang,text,token,chat,checkpoint,telegram_publish.send_message_once)
                     _log(f"SENT {lang} -> {key} | {(it.get('title') or '')[:50]}")
                     seen.setdefault(it["id"], {})[lang] = now.isoformat()
                     tfp.setdefault(fp, {})[lang] = now.isoformat()[:10]  # L5 mark

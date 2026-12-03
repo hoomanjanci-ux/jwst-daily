@@ -32,6 +32,9 @@ jobs:
     timeout-minutes: 200     # 2026-10-23: batch hit 120-min cap when MAST was slow (run 39966020689 cancelled)
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
 
       - uses: actions/setup-python@v5
         with:

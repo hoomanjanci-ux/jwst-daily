@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
 import Link from "next/link";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { analysisPlainText } from "@/lib/analysis-text";
 import { analyses, news, faAgo, instrumentFa, type Analysis, type NewsItem } from "@/lib/content";
 
 type Tab = "all" | "analysis" | "news";
@@ -40,7 +42,7 @@ function Thumb({ image, alt, code, kind }: { image: string | null; alt: string; 
 
 function AnalysisCard({ a }: { a: Analysis }) {
   const title =
-    plainText(a.text_fa?.split("\n").find((l) => l.trim() && !l.trim().startsWith("🌐") && !l.trim().startsWith("—"))?.trim() || "").slice(0, 80) ||
+    plainText(analysisPlainText(a.text_fa || "").split("\n").find((l) => l.trim() && !l.trim().startsWith("🌐") && !l.trim().startsWith("—"))?.trim() || "").slice(0, 80) ||
     (a.target ? `تحلیل دادهٔ ${a.target}` : `تحلیل دادهٔ جیمز وب — ${a.product.slice(0, 18)}`);
   return (
     <Link
@@ -81,7 +83,7 @@ function NewsCard({ n }: { n: NewsItem }) {
           <span>{n.source_fa}</span>
           {n.date_utc && <span className="num-fa">{faAgo(n.date_utc)}</span>}
           {/* owner 2026-10-24: the parenthesis promise — full Persian explanation inside */}
-          <span className="w-full text-gold/90">(توضیحات فارسی کامل داخل خود پست)</span>
+          <span className="w-full text-gold/90">{n.summary_fa ? "(خلاصهٔ فارسی داخل خود پست)" : "(خلاصهٔ فارسی در حال آماده‌سازی)"}</span>
         </div>
       </div>
     </Link>
@@ -89,28 +91,15 @@ function NewsCard({ n }: { n: NewsItem }) {
 }
 
 export default function Feed() {
-  const [tab, setTab] = useState<Tab>("all");
-
-  // deep-linkable tabs: /?tab=analysis#tazeha (mobile drawer links to these)
-  useEffect(() => {
-    const apply = () => {
-      const t = new URLSearchParams(window.location.search).get("tab");
-      if (t === "analysis" || t === "news" || t === "all") setTab(t);
-    };
-    apply();
-    window.addEventListener("hashchange", apply);
-    window.addEventListener("popstate", apply);
-    return () => {
-      window.removeEventListener("hashchange", apply);
-      window.removeEventListener("popstate", apply);
-    };
-  }, []);
-
+  const searchParams = useSearchParams();
+  const pathname = usePathname();
+  const router = useRouter();
+  const value = searchParams.get("tab");
+  const tab: Tab = value === "news" || value === "analysis" ? value : "all";
   const selectTab = (next: Tab) => {
-    setTab(next);
-    const url = new URL(window.location.href);
-    url.searchParams.set("tab", next);
-    window.history.replaceState({}, "", `${url.pathname}?${url.searchParams.toString()}${url.hash || "#tazeha"}`);
+    const params = new URLSearchParams(searchParams.toString());
+    params.set("tab", next);
+    router.push(`${pathname}?${params}#tazeha`, { scroll: false });
   };
 
   const { aList, nList } = useMemo(() => ({ aList: analyses, nList: news }), []);

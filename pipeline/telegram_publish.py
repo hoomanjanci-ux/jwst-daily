@@ -151,3 +151,15 @@ def publish_to_all(token, png_path, caption_fa, caption_en, analysis_fa, analysi
             send_message(token, chat_id, txt)
         report[key] = "sent"
     return report
+
+
+def send_message_once(token, chat_id, text):
+    """News only: one request and a validated receipt; never chunk or hidden-retry."""
+    if not text or len(text)>TEXT_LIMIT:
+        raise ValueError('News must fit one Telegram message')
+    response=_post(token,'sendMessage',chat_id=chat_id,text=text,parse_mode='HTML')
+    response.raise_for_status()
+    result=response.json()
+    if not result.get('ok') or not (result.get('result') or {}).get('message_id'):
+        raise RuntimeError('Telegram news receipt missing')
+    return result

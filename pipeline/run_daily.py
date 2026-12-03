@@ -493,7 +493,7 @@ def run(max_bytes=1_100_000_000, max_products=6, publish_count=2, batch_gap_hour
             if os.environ.get("ANALYSIS_ONLY") == "1":
                 summary["news"] = {"note": "not invoked by analysis-only worker"}
             else:
-                summary["news"] = news_rss.publish(state, token, targets)
+                summary["news"] = news_rss.publish(state, token, targets, checkpoint=lambda: analysis_worker.checkpoint(sys.modules[__name__],state))
         except Exception as e:  # noqa: BLE001
             summary["news"] = {"error": f"{type(e).__name__}: {str(e)[:120]}"}
         summary["cloudflare"] = "configured" if cloudflare.configured() else "off (waiting owner token)"

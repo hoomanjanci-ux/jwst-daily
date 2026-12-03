@@ -1,4 +1,4 @@
-import sys,unittest
+import sys,unittest,tempfile
 from pathlib import Path
 from unittest.mock import patch,Mock
 from datetime import datetime,timezone
@@ -7,6 +7,10 @@ import news_rss as n
 ITEM={'id':'https://nasa.gov/test-webb','link':'https://nasa.gov/test-webb','title':'NASA Webb telescope observes a distant galaxy','summary':'The space telescope captured a new image of a galaxy.','source':'NASA','source_fa':'ناسا','date':datetime.now(timezone.utc).isoformat(),'dt':datetime.now(timezone.utc)}
 FA={'title':'تلسکوپ وب کهکشانی دوردست را رصد کرد','body':'تلسکوپ فضایی جیمز وب تصویری تازه از یک کهکشان ثبت کرده است.'}
 class PersianNewsTests(unittest.TestCase):
+ def setUp(self):
+  t=tempfile.TemporaryDirectory();self.addCleanup(t.cleanup)
+  p=patch.object(n.news_delivery,'PATH',Path(t.name)/'receipts.json');p.start();self.addCleanup(p.stop)
+
  def test_good_persian_retains_format_and_source(self):
   text=n._post_text(ITEM,'fa',False,FA)
   self.assertIn(FA['title'],text);self.assertIn(FA['body'],text)
@@ -27,15 +31,15 @@ class PersianNewsTests(unittest.TestCase):
    self.assertIsNone(n._fa_rewrite(ITEM))
  def test_fa_failure_does_not_block_english_or_mark_fa_seen(self):
   state={}
-  with patch.object(n,'fetch_feed',return_value=[dict(ITEM)]),patch.object(n,'_fa_rewrite',return_value=None),patch.object(n.telegram_publish,'send_message') as send:
-   out=n.publish(state,'dummy',[('fa_official','@NabzeKeyhan1','fa'),('en_official','@CosmicNewsJWST','en')])
+  with patch.object(n,'fetch_feed',return_value=[dict(ITEM)]),patch.object(n,'_fa_rewrite',return_value=None),patch.object(n.telegram_publish,'send_message_once',return_value={'ok':True,'result':{'message_id':1}}) as send:
+   out=n.publish(state,'dummy',[('fa_official','@NabzeKeyhan1','fa'),('en_official','@CosmicNewsJWST','en')],checkpoint=lambda:None)
   self.assertEqual(send.call_count,1);self.assertEqual(send.call_args.args[1],'@CosmicNewsJWST')
   self.assertNotIn('fa',state['news_seen'][ITEM['id']]);self.assertIn('en',state['news_seen'][ITEM['id']])
   self.assertFalse(state.get('news_archive'));self.assertTrue(out['errors'])
  def test_retry_fa_does_not_resend_english(self):
   state={'news_seen':{ITEM['id']:{'en':'already'}}}
-  with patch.object(n,'fetch_feed',return_value=[dict(ITEM)]),patch.object(n,'_fa_rewrite',return_value=FA),patch.object(n.telegram_publish,'send_message') as send:
-   n.publish(state,'dummy',[('fa_official','@NabzeKeyhan1','fa'),('en_official','@CosmicNewsJWST','en')])
+  with patch.object(n,'fetch_feed',return_value=[dict(ITEM)]),patch.object(n,'_fa_rewrite',return_value=FA),patch.object(n.telegram_publish,'send_message_once',return_value={'ok':True,'result':{'message_id':1}}) as send:
+   n.publish(state,'dummy',[('fa_official','@NabzeKeyhan1','fa'),('en_official','@CosmicNewsJWST','en')],checkpoint=lambda:None)
   self.assertEqual(send.call_count,1);self.assertEqual(send.call_args.args[1],'@NabzeKeyhan1')
   self.assertEqual(state['news_archive'][ITEM['id']]['summary'],FA['body'])
  def test_independent_backup_when_google_is_blocked(self):

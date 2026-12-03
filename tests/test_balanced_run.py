@@ -32,7 +32,9 @@ class WorkerIsolationTests(unittest.TestCase):
         return state,news,targets,worker
     def test_default_worker_preserves_official_news_targets(self):
         state,news,targets,worker=self.run_real()
-        news.assert_called_once_with(state,'dummy',targets)
+        news.assert_called_once()
+        self.assertEqual(news.call_args.args,(state,'dummy',targets))
+        self.assertTrue(callable(news.call_args.kwargs['checkpoint']))
         worker.cycle.assert_called_once()
     def test_dedicated_analysis_worker_never_invokes_news(self):
         state,news,_,_=self.run_real(True)

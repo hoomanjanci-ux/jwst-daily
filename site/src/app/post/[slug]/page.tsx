@@ -4,7 +4,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import TelegramFab from "@/components/TelegramFab";
-import TelegramRichText from "@/components/TelegramRichText";
+import { analysisHtml, analysisPlainText } from "@/lib/analysis-format";
 import {
   analyses,
   faDateTime,
@@ -17,7 +17,6 @@ import {
 
 export const dynamicParams = false;
 
-const plainText = (value: string) => value.replace(/<[^>]*>/g, "").replace(/&(?:lt|gt|amp);/g, (x) => ({ "&lt;": "<", "&gt;": ">", "&amp;": "&" }[x] || x));
 
 // output:export forbids an empty params array — when no public analyses exist
 // yet, we generate one placeholder page that renders a friendly empty state.
@@ -68,7 +67,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     ? `تحلیل دادهٔ JWST — ${a.target}`
     : `تحلیل دادهٔ جیمز وب — ${a.product}`;
   const desc =
-    plainText(a.text_fa || "").slice(0, 155) ||
+    analysisPlainText(a.text_fa || "").slice(0, 155) ||
     `تحلیل هوش مصنوعی راز کیهان از دادهٔ خام ${a.product} رصدشده با دوربین ${instrumentFa(a.instrument)} تلسکوپ جیمز وب.`;
   return {
     title,
@@ -154,11 +153,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         )}
 
         {body ? (
-          <article className="article-body mb-10">
-            {bodyFa.split(/\n{2,}|\n/).map((p, i) =>
-              p.trim() ? <p key={i}><TelegramRichText text={p} /></p> : null
-            )}
-          </article>
+          <article className="article-body mb-10" dangerouslySetInnerHTML={{ __html: analysisHtml(bodyFa) }} />
         ) : (
           <p className="card-cosmic mb-10 p-5 text-sm leading-8 text-muted">
             متن کامل این تحلیل به‌زودی در سایت منتشر می‌شود؛ نسخهٔ کامل آن هم‌اکنون در کانال

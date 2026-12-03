@@ -361,3 +361,15 @@ h1 { letter-spacing: -0.015em; }
     max-width: 100%;
   }
 }
+
+/* Keyboard-only indicators; preserve pointer UI. */
+:where(a, button, [tabindex]):focus-visible { outline: 2px solid #6fb7ff; outline-offset: 4px; }
+.article-body :is(h2, h3, h4) { font-weight: 700; margin-block: 1rem .5rem; }
+.article-body a { color: #6fb7ff; text-decoration: underline; }
+.article-body :is(ul, ol) { padding-inline-start: 1.5rem; margin-block: 1rem; }
+.article-body ul { list-style-type: disc; }
+.article-body ol { list-style-type: decimal; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-bounce { animation: none !important; }
+}

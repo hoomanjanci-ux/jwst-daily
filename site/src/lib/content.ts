@@ -93,16 +93,8 @@ export function faDateTime(iso: string | null | undefined): string {
   return `${faDateFmt.format(d)}، ${faTimeFmt.format(d)}`;
 }
 
-/** Relative Persian time — «۳ ساعت پیش» */
+/** Stable publication date: identical in static HTML and browser hydration. */
 export function faAgo(iso: string | null | undefined): string {
-  if (!iso) return "";
-  const t = new Date(iso).getTime();
-  if (isNaN(t)) return "";
-  const s = Math.max(0, (Date.now() - t) / 1000);
-  const rtf = new Intl.RelativeTimeFormat("fa-IR", { numeric: "auto" });
-  if (s < 3600) return rtf.format(-Math.round(s / 60), "minute");
-  if (s < 86400) return rtf.format(-Math.round(s / 3600), "hour");
-  if (s < 86400 * 30) return rtf.format(-Math.round(s / 86400), "day");
   return faDate(iso);
 }
 

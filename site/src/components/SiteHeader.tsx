@@ -36,8 +36,8 @@ export default function SiteHeader() {
       const focusable = drawerRef.current.querySelectorAll<HTMLElement>('a[href],button:not([disabled])');
       if (!focusable.length) return;
       const first = focusable[0], last = focusable[focusable.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      if (e.shiftKey && (document.activeElement === first || !drawerRef.current.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && (document.activeElement === last || !drawerRef.current.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
     };
     window.addEventListener("keydown", onKey);
     requestAnimationFrame(() => drawerRef.current?.querySelector<HTMLElement>('button, a[href]')?.focus());
@@ -47,6 +47,13 @@ export default function SiteHeader() {
   useEffect(() => {
     if (!open) { priorFocus.current?.focus(); }
   }, [open]);
+
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 768px)");
+    const resize = () => { if (media.matches) setOpen(false); };
+    media.addEventListener("change", resize);
+    return () => media.removeEventListener("change", resize);
+  }, []);
 
   const close = () => setOpen(false);
 
@@ -89,6 +96,7 @@ export default function SiteHeader() {
               onClick={openMenu}
               aria-label="باز کردن منو"
               aria-expanded={open}
+              aria-controls="mobile-navigation"
               className="grid size-10 place-items-center rounded-xl border border-line/80 bg-panel/50 text-ink transition-colors hover:border-star/50 md:hidden"
             >
               <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -107,6 +115,9 @@ export default function SiteHeader() {
         aria-hidden="true"
       />
       <aside
+        id="mobile-navigation"
+        inert={!open}
+        aria-hidden={!open}
         ref={drawerRef}
         className="drawer-panel md:hidden"
         data-open={open}

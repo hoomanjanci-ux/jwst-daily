@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -74,7 +75,7 @@ export default function HomePage() {
             </p>
           </Reveal>
           <Reveal>
-            <Feed />
+            <Suspense fallback={<div aria-busy="true" className="min-h-64" />}><Feed /></Suspense>
           </Reveal>
         </section>
 

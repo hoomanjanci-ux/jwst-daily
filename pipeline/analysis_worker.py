@@ -32,7 +32,7 @@ def checkpoint(engine, state):
     for args in [
         ['git','config','user.name','jwst-pipeline-bot'],
         ['git','config','user.email','bot@users.noreply.github.com'],
-        ['git','add','pipeline/state.json','pipeline/analysis_ready/','analyses/','pipeline/site_sync.json'],
+        ['git','add','pipeline/state.json','pipeline/analysis_ready/','analyses/','pipeline/site_sync.json','pipeline/news_receipts.json'],
     ]:subprocess.run(args,cwd=root,check=True,capture_output=True)
     diff=subprocess.run(['git','diff','--cached','--quiet'],cwd=root)
     if diff.returncode==1:
