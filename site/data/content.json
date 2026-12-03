@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T05:55:09.356Z",
+ "generated_utc": "2026-12-03T06:11:04.657Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "science-1njmlkc",
+   "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-03T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-1g9nbce",
    "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
    "title_fa": "تن ها علم و لوازم جدید بسته بندی و فعال شده در ایستگاه",
@@ -3261,18 +3273,6 @@
    "date_utc": "2026-12-01T17:00:05.000Z"
   },
   {
-   "slug": "nasa-qyi4p3",
-   "title": "Hubble Spots Sea of Stars",
-   "title_fa": "هابل دریای ستارگان را می بیند",
-   "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-   "summary_fa": "در این تصویر 25 نوامبر 2026 که از تلسکوپ فضایی هابل ناسا گرفته شده، وسعتی از ستاره ها در رنگین کمانی از رنگ ها می درخشد. این تصویر، همراه با دو تصویر دیگر، بر ناحیه ای از آسمان به سمت برآمدگی کهکشانی متمرکز شده است، ناحیه ای کروی و متراکم از ستاره ها که مرکز قرص کهکشان را احاطه کرده است. این مشاهدات هابل",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-01T16:13:32.000Z"
-  },
-  {
    "slug": "nasa-er2sqa",
    "title": "Cygnus XL Installed on Station for Cargo Operations",
    "title_fa": "Cygnus XL در ایستگاه برای عملیات باری نصب شده است",
@@ -3307,18 +3307,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-01T06:11:41.000Z"
-  },
-  {
-   "slug": "science-givt54",
-   "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-   "title_fa": "APOD: 1 دسامبر 2026 - سیارک های دیدیموس و دیمورفوس پس از برخورد",
-   "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
-   "summary_fa": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. سیارک های مشروح اصلی Didymos",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-01T05:05:00.000Z"
   },
   {
    "slug": "nasa-196hxq4",
