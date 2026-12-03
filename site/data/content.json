@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T16:55:36.544Z",
+ "generated_utc": "2026-12-03T17:15:08.573Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-kwpf6q",
+   "title": "I Am Artemis: Patricia Ortiz",
+   "title_fa": null,
+   "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?w=1536",
+   "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-03T17:00:00.000Z"
+  },
+  {
    "slug": "nasa-1q3bvvk",
    "title": "Astronaut Installs IROSA",
    "title_fa": "فضانورد IROSA را نصب می کند",
@@ -3259,18 +3271,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-02T15:45:00.000Z"
-  },
-  {
-   "slug": "science-1nn23q6",
-   "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-   "title_fa": "APOD: 2 دسامبر 2026 - مورد عجیب آبل 35",
-   "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
-   "summary_fa": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. کنجکاو",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-02T05:05:00.000Z"
   },
   {
    "slug": "science-1na9eb5",
