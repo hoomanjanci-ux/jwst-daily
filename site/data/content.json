@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T06:55:14.308Z",
+ "generated_utc": "2026-12-03T07:15:16.792Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3165,6 +3165,18 @@
    "date_utc": "2026-12-03T05:05:00.000Z"
   },
   {
+   "slug": "nasa-1g9nbce",
+   "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
+   "title_fa": "تن ها علم و لوازم جدید بسته بندی و فعال شده در ایستگاه",
+   "summary": "Two new cargo spacecraft arrived at the International Space Station within one week of each other replenishing the Expedition 75 crew with nearly nine tons of science and supplies. The seven orbital residents have been busy since Thanksgiving Day unpacking fresh cargo and activating new science experiments.",
+   "summary_fa": "دو فضاپیمای باری جدید در عرض یک هفته از یکدیگر به ایستگاه فضایی بین‌المللی رسیدند و خدمه Expedition 75 را با نزدیک به 9 تن علم و تجهیزات تکمیل کردند. هفت ساکن مدار از روز شکرگزاری مشغول باز کردن محموله‌های تازه و فعال کردن آزمایش‌های علمی جدید بوده‌اند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0281302/iss075e0281302~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-02T20:39:32.000Z"
+  },
+  {
    "slug": "nasa-ku6zc6",
    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
    "title_fa": "خدمه اکسپدیشن 74 در مورد ماموریت فکر می کنند، به تیم های روی زمین افتخار می کند",
@@ -3201,6 +3213,18 @@
    "date_utc": "2026-12-02T17:04:56.000Z"
   },
   {
+   "slug": "nasa-2h18ez",
+   "title": "NASA Wallops to Support December Sounding Rocket Launch",
+   "title_fa": null,
+   "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or livestream will be available.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-02T15:45:00.000Z"
+  },
+  {
    "slug": "science-1nn23q6",
    "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
    "title_fa": "APOD: 2 دسامبر 2026 - مورد عجیب آبل 35",
@@ -3211,6 +3235,18 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-02T05:05:00.000Z"
+  },
+  {
+   "slug": "science-1na9eb5",
+   "title": "NASA’s Eyes software: November release notes",
+   "title_fa": null,
+   "summary": "A new version of Eyes on the Solar System was released on November 11, 2026, containing two new features and three new spacecraft. The biggest event was the celebration of Voyager 1 reaching a distance milestone of one light-day away from Earth, which means that even if you could travel at the speed of light, […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/eyes/common/promotion/eyes-blog-posts/november-2026-blog/Voyager1_lightday_ad2.jpg?w=687&h=714&fit=clip",
+   "link": "https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-02T00:20:03.000Z"
   },
   {
    "slug": "science-mk75c6",
@@ -3235,6 +3271,66 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-01T17:00:05.000Z"
+  },
+  {
+   "slug": "nasa-er2sqa",
+   "title": "Cygnus XL Installed on Station for Cargo Operations",
+   "title_fa": "Cygnus XL در ایستگاه برای عملیات باری نصب شده است",
+   "summary": "Northrop Grumman's Cygnus XL cargo spacecraft was installed on the Earth-facing port of the Unity module at 5:37 a.m. EST today completing its two-day journey to the International Space Station. The Cygnus XL was captured with Canadarm2 robotic arm operated by NASA astronauts Jessica Watkins and Luke Delaney at 2:54 a.m. today. Watkins and Delaney will conduct leak checks before opening the hatches between the orbita",
+   "summary_fa": "فضاپیمای باری Cygnus XL نورث روپ گرومن در ساعت 5:37 صبح امروز به وقت شرق شرقی در بندر رو به زمین ماژول یونیتی نصب شد و سفر دو روزه خود به ایستگاه فضایی بین‌المللی را تکمیل کرد. Cygnus XL با بازوی رباتیک Canadarm2 که توسط فضانوردان ناسا جسیکا واتکینز و لوک دیلینی در ساعت 2:54 بامداد امروز اداره می‌شود، ضبط شد. Watkins و Delaney قبل از باز کردن دریچه‌های بین پست مداری و Cygnus اواخر امروز صبح، بررسی نشت را انجام خواهند داد تا تخلیه محموله‌های آن را آغاز کنند.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-12-01-26.png?w=1280",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T10:51:23.000Z"
+  },
+  {
+   "slug": "nasa-1qjl6n8",
+   "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
+   "title_fa": "فضاپیمای باری Cygnus XL با بازوی رباتیک گرفته شد",
+   "summary": "At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with assistance from NASA astronaut Luke Delaney, captured Northrop Grumman's Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
+   "summary_fa": "در ساعت 2:54 بامداد به وقت شرق آمریکا، جسیکا واتکینز، فضانورد ناسا، با کمک لوک دلانی، فضانورد ناسا، فضاپیمای Cygnus XL نورث روپ گرومن را با استفاده از بازوی روباتیک Canadarm2 ایستگاه فضایی بین‌المللی به تصویر کشید.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-cygusxl-ng25-capture-120126.jpg?w=1798",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T08:04:49.000Z"
+  },
+  {
+   "slug": "nasa-9gi9dl",
+   "title": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
+   "title_fa": "نزدیک شدن به ایستگاه حمل و نقل محموله Cygnus XL برای ضبط رباتیک",
+   "summary": "At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
+   "summary_fa": "تقریباً در ساعت 2:35 بامداد به وقت شرقی، فضانوردان ناسا، جسیکا واتکینز و لوک دلانی، فضاپیمای Cygnus XL را با استفاده از بازوی رباتیک ایستگاه فضایی بین‌المللی Canadarm2 به تصویر می‌کشند.",
+   "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-01T06:11:41.000Z"
+  },
+  {
+   "slug": "nasa-196hxq4",
+   "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
+   "title_fa": "خدمه منتظر رسیدن ماموریت محموله هستند، بررسی های بهداشتی پیشرفته را انجام می دهند",
+   "summary": "Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in full swing aboard the International Space Station as the orbital residents studied human research and microbiology at the beginning of the week.",
+   "summary_fa": "اکسپدیشن ۷۵ در حال آماده‌سازی نهایی است و منتظر ورود فضاپیمای باری Cygnus XL نورثروپ گرومن است که برای اوایل سه‌شنبه برنامه‌ریزی شده است. تحقیقات در ایستگاه فضایی بین‌المللی همچنان ادامه داشت، زیرا ساکنان مدار در آغاز هفته تحقیقات انسانی و میکروبیولوژیکی را مورد مطالعه قرار دادند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-30T16:41:50.000Z"
+  },
+  {
+   "slug": "nasa-bozpb9",
+   "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+   "title_fa": "Cygnus XL آرایه های خورشیدی را مستقر می کند و زمین را به سمت ایستگاه می چرخاند",
+   "summary": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+   "summary_fa": "فضاپیمای Cygnus XL نورث روپ گرومن دو آرایه خورشیدی خود را پس از پرتاب در ساعت 10:47 صبح به وقت شرقی بر روی موشک فالکون 9 اسپیس ایکس از مجتمع پرتاب فضایی 40 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا مستقر کرد.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg?w=1041",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-11-29T20:16:31.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
