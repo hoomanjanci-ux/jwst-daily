@@ -133964,33 +133964,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-03T01:11:05.014842+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 3,
-    "next_window": "2026-12-03T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-03T01:15:12.849863+00:00"
-  },
-  {
    "started_utc": "2026-12-03T01:31:05.010946+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135350,6 +135323,45 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-03T16:35:00.683131+00:00"
+  },
+  {
+   "started_utc": "2026-12-03T16:49:01.886563+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-04T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
+    ],
+    "mode": "fresh (4 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-03T16:49:29.064492+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136420,7 +136432,8 @@
    "en": "2026-12-03T05:40:48.156987+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/": {
-   "en": "2026-12-03T10:05:17.267429+00:00"
+   "en": "2026-12-03T10:05:17.267429+00:00",
+   "fa": "2026-12-03T16:49:05.063559+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/": {
    "fa": "2026-12-03T10:05:17.267429+00:00",
@@ -136439,6 +136452,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-03T15:40:36+00:00",
+   "ts": "2026-12-03T16:49:05.063559+00:00"
+  },
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/": {
+   "title": "وبلاگ کنجکاوی، Sols 5084–5090: طرح شکرگزاری مملو از علم عالی",
+   "summary": "نوشته شده توسط کاترین اوکانل-کوپر، دانشمند پژوهشی، برنامه ریز استراتژیک APXS و سرپرست بارگذاری بارگذاری/پیوند بالا، دانشگاه نیوبرانزویک، NB، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 23 نوامبر 2026، این پنجشنبه، همکاران آمریکایی ما روز شکرگزاری را جشن خواهند گرفت، فرصتی برای توقف، استراحت و استراحت با دوستان و دوستان. قطعا تیم MSL",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-03T07:56:43+00:00",
    "ts": "2026-12-03T16:49:05.063559+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/": {
@@ -137772,15 +137794,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-06T17:48:13+00:00",
    "ts": "2026-11-06T21:07:46.795015+00:00"
-  },
-  "https://www.nasa.gov/image-article/m30s-sparkling-stars/": {
-   "title": "ستاره های درخشان M30",
-   "summary": "این تصویر تلسکوپ فضایی هابل ناسا/ESA که در 5 نوامبر 2026 منتشر شد، درسی از تاریخ کهکشان ارائه می دهد. مجموعه درخشان ستارگان مسیه 30 (M30) از نام ستاره شناس فرانسوی، چارلز مسیه، نامگذاری شده است که M30 و سایر اجرام پراکنده را که ممکن است با دنباله دارها در تلسکوپ های اولیه زمان مسیه اشتباه گرفته شوند، فهرست کرده است. M30 دروغ می گوید",
-   "link": "https://www.nasa.gov/image-article/m30s-sparkling-stars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-06T16:23:41+00:00",
-   "ts": "2026-11-06T20:47:56.421100+00:00"
   }
  },
  "news_title_fp": {
@@ -138794,7 +138807,8 @@
    "en": "2026-12-03"
   },
   "8c4e04249bc0ac49": {
-   "en": "2026-12-03"
+   "en": "2026-12-03",
+   "fa": "2026-12-03"
   },
   "b22c1ebcafd297ce": {
    "fa": "2026-12-03",
