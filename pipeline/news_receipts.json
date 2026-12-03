@@ -3212,7 +3212,8 @@
  },
  "665f6ec4e5c3c41cfe0683ffa98050f2bbeefd73262dda368ca5f65b0ff224d0": {
   "fa": {
-   "status": "sending"
+   "status": "sent",
+   "message_id": 304
   }
  }
 }
