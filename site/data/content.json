@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T21:55:06.770Z",
+ "generated_utc": "2026-12-03T22:14:57.270Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3165,6 +3165,18 @@
    "date_utc": "2026-12-03T21:14:28.000Z"
   },
   {
+   "slug": "science-4ch5fs",
+   "title": "Team Investigates Communication Issue with NASA’s EZIE Mission",
+   "title_fa": null,
+   "summary": "NASA is working to establish communication with one of its three EZIE (Electrojet Zeeman Imaging Explorer) spacecraft, which stopped communicating with ground stations in early October. Team members believe the spacecraft is in safe mode, a protective mode designed to conserve power and maximize opportunities for communication with Earth. The mission’s three CubeSats, small satellites […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014500/a014542/2022_EZIE_Still.jpg",
+   "link": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-03T21:03:28.000Z"
+  },
+  {
    "slug": "nasa-1uwlvti",
    "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
    "title_fa": null,
@@ -3331,18 +3343,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-01T06:11:41.000Z"
-  },
-  {
-   "slug": "nasa-196hxq4",
-   "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
-   "title_fa": "خدمه منتظر رسیدن ماموریت محموله هستند، بررسی های بهداشتی پیشرفته را انجام می دهند",
-   "summary": "Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in full swing aboard the International Space Station as the orbital residents studied human research and microbiology at the beginning of the week.",
-   "summary_fa": "اکسپدیشن ۷۵ در حال آماده‌سازی نهایی است و منتظر ورود فضاپیمای باری Cygnus XL نورثروپ گرومن است که برای اوایل سه‌شنبه برنامه‌ریزی شده است. تحقیقات در ایستگاه فضایی بین‌المللی همچنان ادامه داشت، زیرا ساکنان مدار در آغاز هفته تحقیقات انسانی و میکروبیولوژیکی را مورد مطالعه قرار دادند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-11-30T16:41:50.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
