@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T08:55:17.840Z",
+ "generated_utc": "2026-12-03T09:11:19.865Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "science-dk69uk",
+   "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+   "title_fa": null,
+   "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&h=1024&fit=clip",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-03T07:56:43.000Z"
+  },
+  {
    "slug": "science-19pexwd",
    "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
    "title_fa": null,
@@ -3259,18 +3271,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-02T00:20:03.000Z"
-  },
-  {
-   "slug": "science-mk75c6",
-   "title": "NASA Launches Foundation Model to Support Medical Research",
-   "title_fa": "ناسا مدل بنیادی را برای حمایت از تحقیقات پزشکی راه اندازی می کند",
-   "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-   "summary_fa": "دانشمندان ناسا BridgeRNA را ایجاد کرده‌اند، یک مدل یادگیری ماشین منبع باز آموزش داده شده بر روی داده‌های بیولوژیکی، که دریچه‌ای را برای مطالعاتی باز می‌کند که می‌تواند نتایج سلامتی را در فضا و زمین بهبود بخشد.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-01T20:00:48.000Z"
   },
   {
    "slug": "nasa-er2sqa",
