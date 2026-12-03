@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T05:30:06.481Z",
+ "generated_utc": "2026-12-03T05:41:00.548Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw10046006006-02101-00004-nrcb4-i2d",
+   "product": "jw10046006006_02101_00004_nrcb4_i2d.fits",
+   "published_utc": "2026-12-03T05:30:37.166Z",
+   "target": "NGC 7793",
+   "instrument": "NIRCAM",
+   "detector": "NRCB4",
+   "filter": "F150W",
+   "obs_date": "2026-11-04",
+   "proposal": "10046",
+   "score": 40.75,
+   "quality_score": 75.86,
+   "image": "/img/jw10046006006-02101-00004-nrcb4-i2d.jpg",
+   "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «NGC 7793»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 2058 × 2064 پیکسل دارد. در نمونهٔ منظم 463,080 پیکسل معتبر، حدود 3.3685 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F150W نزدیک طول موج 1.5 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 48.336 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F150W · تاریخ رصد: 2026-11-04\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/10046\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
+   "text_en": null,
+   "is_mock": false
+  },
   {
    "slug": "jw10046006004-02101-00004-nrcblong-i2d",
    "product": "jw10046006004_02101_00004_nrcblong_i2d.fits",
@@ -51,23 +68,6 @@
    "proposal": "12574",
    "score": 38.45,
    "quality_score": 75.44,
-   "image": null,
-   "text_fa": null,
-   "text_en": null,
-   "is_mock": true
-  },
-  {
-   "slug": "jw10046006006-02101-00004-nrcb4-i2d",
-   "product": "jw10046006006_02101_00004_nrcb4_i2d.fits",
-   "published_utc": "2026-12-02T21:40:39.537001+00:00",
-   "target": "NGC 7793",
-   "instrument": "NIRCAM",
-   "detector": "NRCB4",
-   "filter": "F150W",
-   "obs_date": "2026-11-04",
-   "proposal": "10046",
-   "score": 40.75,
-   "quality_score": 75.86,
    "image": null,
    "text_fa": null,
    "text_en": null,
@@ -3179,9 +3179,9 @@
   {
    "slug": "nasa-1es6ady",
    "title": "Approach Above Africa",
-   "title_fa": null,
+   "title_fa": "رویکرد فراتر از آفریقا",
    "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-   "summary_fa": null,
+   "summary_fa": "در این تصویر 26 نوامبر 2026، یک فضاپیمای باری Progress 97، حامل حدود سه تن غذا، سوخت و آذوقه، به ایستگاه فضایی بین‌المللی بر فراز تپه‌های ماسه‌ای، فلات‌های صخره‌ای و تپه‌های سنگی جدا شده دره صائورا الجزایر نزدیک می‌شود. این فضاپیما در ساعت 7:08 صبح پنجشنبه به وقت شرق به طور مستقل پهلو گرفت. دریافت به روز رسانی در مورد فعالیت ایستگاه فضایی، از جمله",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg?w=2048",
    "link": "https://www.nasa.gov/image-article/approach-above-africa/",
    "source": "NASA",
@@ -3191,9 +3191,9 @@
   {
    "slug": "science-1h9sfts",
    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-   "title_fa": null,
+   "title_fa": "برنامه تالار شهر ناسا در نشست پاییز AGU",
    "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Wea",
-   "summary_fa": null,
+   "summary_fa": "اتحادیه ژئوفیزیک آمریکا (AGU) 2026 دوشنبه، 7 دسامبر، ساعت 11:45 AMO افتتاحیه عمومی: از زمین تا فضا: مشاهدات اولین نگاه تلسکوپ علمی و رومی ناسا، مدیر ناسا جارد ایساکمن [NASA HQ] 158 – South MC12:15 PMMeeting Generation Next Landsat Magazines ابتکار انتقال نینا پهلوان [سازمان ناساس] کریستوفر نای [GSFC] 2007 – غرب MC6:00 PMNASA هوای فضایی",
    "image": "https://assets.science.nasa.gov/content/dam/science/astro/programs/cosmic-origins/images/misc/NASA-Meatball-Feature5.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
    "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
    "source": "NASA",
