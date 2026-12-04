@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T17:35:33.368Z",
+ "generated_utc": "2026-12-04T17:55:28.086Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3255,6 +3255,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-b4cby",
+   "title": "Artemis III Crew Inspects Orion",
+   "title_fa": null,
+   "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-04T17:19:39.000Z"
+  },
+  {
    "slug": "nasa-1ue3ygu",
    "title": "NASA, Italy to Provide Update on Moon Base Plans",
    "title_fa": "ناسا، ایتالیا به‌روزرسانی برنامه‌های پایه ماه را ارائه می‌کند",
@@ -3373,18 +3385,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-03T15:40:36.000Z"
-  },
-  {
-   "slug": "science-dk69uk",
-   "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-   "title_fa": "وبلاگ کنجکاوی، Sols 5084–5090: طرح شکرگزاری مملو از علم عالی",
-   "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
-   "summary_fa": "نوشته شده توسط کاترین اوکانل-کوپر، دانشمند پژوهشی، برنامه ریز استراتژیک APXS و سرپرست بارگذاری بارگذاری/پیوند بالا، دانشگاه نیوبرانزویک، NB، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 23 نوامبر 2026، این پنجشنبه، همکاران آمریکایی ما روز شکرگزاری را جشن خواهند گرفت، فرصتی برای توقف، استراحت و استراحت با دوستان و دوستان. قطعا تیم MSL",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&h=1024&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-03T07:56:43.000Z"
   },
   {
    "slug": "nasa-1g9nbce",
