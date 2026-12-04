@@ -136439,7 +136439,8 @@
    "en": "2026-12-04T06:24:03.286473+00:00"
   },
   "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
-   "fa": "2026-12-04T07:07:10.255905+00:00"
+   "fa": "2026-12-04T07:07:10.255905+00:00",
+   "en": "2026-12-04T07:07:10.255905+00:00"
   }
  },
  "news_archive": {
@@ -138829,7 +138830,8 @@
    "en": "2026-12-04"
   },
   "f87d8b71339e0b91": {
-   "fa": "2026-12-04"
+   "fa": "2026-12-04",
+   "en": "2026-12-04"
   }
  },
  "news_title_recent": [
@@ -139872,6 +139874,10 @@
   [
    "f87d8b71339e0b91",
    "team investigates communication issue with nasa s ezie mission"
+  ],
+  [
+   "8c6b04bdf74f531f",
+   "crew studies medicine for new muscle and cancer treatments insights"
   ]
  ],
  "combo_seen": {
