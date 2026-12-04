@@ -136767,9 +136767,21 @@
   "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/": {
    "fa": "2026-12-04T18:18:10.439047+00:00",
    "en": "2026-12-04T18:18:10.439047+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/": {
+   "fa": "2026-12-04T22:37:17.318859+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/": {
+   "title": "مشاهدات سلول های بنیادی و عضلانی در ایستگاه پیشرفت سلامت انسان",
+   "summary": "بیولوژی فضایی و عملیات محموله هفته را در ایستگاه فضایی بین المللی به پایان رساندند. اکسپدیشن 75 از طریق میکروسکوپ‌های تخصصی به نمونه‌های سلول‌های بنیادی و عضلانی نگاه کرد، به باز کردن بسته‌بندی یک جفت فضاپیمای باری ادامه داد و سخت‌افزار علمی را روی پاسگاه مداری نگهداری کرد.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-04T19:56:41+00:00",
+   "ts": "2026-12-04T22:37:17.318859+00:00"
+  },
   "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/": {
    "title": "خدمه آرتمیس III اوریون را بازرسی می کند",
    "summary": "در این عکس 17 نوامبر 2026، فضانوردان ناسا رندی برسنیک (چپ) و فرانک روبیو (وسط سمت چپ)، فضانورد ESA (آژانس فضایی اروپا) لوکا پارمیتانو (وسط سمت راست) و فضانورد ناسا آندره داگلاس (راست) لبخند می‌زنند. در طول ماموریت آرتمیس III، اعضای خدمه میعادگاه و تست های لنگر انداختن را انجام خواهند داد.",
@@ -138110,15 +138122,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-09T19:43:40+00:00",
    "ts": "2026-11-09T22:32:19.797456+00:00"
-  },
-  "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/": {
-   "title": "چاندرای ناسا منبع فوران های مرموز ستاره را پیدا می کند",
-   "summary": "ستاره شناسان با استفاده از رصدخانه پرتو ایکس چاندرا ناسا کشف کردند که چه چیزی باعث فوران های مکرر از یک ستاره غول پیکر و ناپایدار می شود. مطالعه جدیدی که روز دوشنبه در آخرین شماره مجله اخترفیزیک منتشر شد، جزئیات کشف یک شیء همراه را که قبلاً پنهان شده بود، نشان می‌دهد که هر 113 روز یک بار در حین چرخش به دور این ستاره، مواد را از آن دور می‌کند.",
-   "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T18:55:50+00:00",
-   "ts": "2026-11-09T22:32:19.797456+00:00"
   }
  },
  "news_title_fp": {
@@ -139186,6 +139189,9 @@
   "38f963813b4abf6c": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "319a1c4b42ed41f6": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
