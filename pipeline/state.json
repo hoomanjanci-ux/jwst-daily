@@ -136437,9 +136437,21 @@
   "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/": {
    "fa": "2026-12-04T06:24:03.286473+00:00",
    "en": "2026-12-04T06:24:03.286473+00:00"
+  },
+  "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
+   "fa": "2026-12-04T07:07:10.255905+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
+   "title": "تیم در حال بررسی مشکل ارتباط با ماموریت EZIE ناسا است",
+   "summary": "ناسا در حال تلاش برای برقراری ارتباط با یکی از سه فضاپیمای EZIE (Electrojet Zeeman Imaging Explorer) است که در اوایل اکتبر ارتباط خود را با ایستگاه های زمینی متوقف کرد. اعضای تیم بر این باورند که فضاپیما در حالت ایمن قرار دارد، یک حالت حفاظتی که برای حفظ نیرو و به حداکثر رساندن فرصت‌ها برای ارتباط با زمین طراحی شده است. سه کیوب ست، ماهواره های کوچک ماموریت",
+   "link": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-03T21:03:28+00:00",
+   "ts": "2026-12-04T07:07:10.255905+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
    "title": "APOD: 4 دسامبر 2026 - بخش شمالی عطارد از دیدگاه BepiColombo",
    "summary": "APOD Science APOD APOD: 2026 4 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز عطارد شمالی از",
@@ -137780,15 +137792,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-08T15:26:38+00:00",
    "ts": "2026-11-08T16:23:30.529427+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-8-major-fireball-meteor/": {
-   "title": "شهاب سنگ بزرگ آتشین، ۸ نوامبر ۲۰۲۶، APOD",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت‌انگیز ما، همراه با توضیحی مختصر که توسط یک ستاره‌شناس حرفه‌ای نوشته شده است، نمایش داده می‌شود. شهاب سنگ بزرگ آتشین",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-8-major-fireball-meteor/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-08T05:05:00+00:00",
-   "ts": "2026-11-08T06:20:23.942740+00:00"
   }
  },
  "news_title_fp": {
@@ -138824,6 +138827,9 @@
   "2e8475b386c1d3d2": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "f87d8b71339e0b91": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
