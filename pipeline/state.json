@@ -136422,6 +136422,9 @@
   "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
    "fa": "2026-12-04T06:08:18.805040+00:00",
    "en": "2026-12-04T06:08:18.805040+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/": {
+   "fa": "2026-12-04T06:24:03.286473+00:00"
   }
  },
  "news_archive": {
@@ -136432,6 +136435,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-04T05:05:00+00:00",
+   "ts": "2026-12-04T06:24:03.286473+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/": {
+   "title": "لوری گلیز، رئیس پرواز فضایی انسانی ناسا پس از 19 سال بازنشسته می شود",
+   "summary": "دکتر لوری گلیز، معاون مدیر اداره ماموریت پروازهای فضایی انسانی (HSMD) در مقر ناسا در واشنگتن، از روز پنجشنبه، 31 دسامبر، بازنشسته خواهد شد. او بیش از 19 سال در آژانس خدمت کرده است. گلیز تلاش‌های ناسا برای پروازهای فضایی انسانی را در یک زمان مهم برای کشور رهبری کرد، زیرا ناسا آمریکایی‌ها را به محیط ماه بازگرداند.",
+   "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-03T21:14:28+00:00",
    "ts": "2026-12-04T06:24:03.286473+00:00"
   },
   "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
@@ -137765,15 +137777,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-08T05:05:00+00:00",
    "ts": "2026-11-08T06:20:23.942740+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/": {
-   "title": "ناسا برای پروژه‌های حمل و نقل، فناوری و علمی پایگاه ماه جایزه می‌دهد",
-   "summary": "ناسا روز شنبه مجموعه‌ای از جوایز و به‌روزرسانی‌های ماموریت را برای گسترش قابلیت‌های اکتشاف، علمی و زیرساختی پایگاه ماه این آژانس اعلام کرد. این سرمایه‌گذاری‌ها، تحویل‌های رباتیک تجاری، یک مریخ‌نورد هسته‌ای به نام PROMISE، خدمات پرتاب و انتقال مداری و زیرساخت‌های سطحی را در حالی که این آژانس با صنعت آمریکا برای ایجاد حضور پایدار در ماه همکاری می‌کند، پیش خواهد برد.",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-07T22:47:03+00:00",
-   "ts": "2026-11-07T22:57:58.014068+00:00"
   }
  },
  "news_title_fp": {
@@ -138805,6 +138808,9 @@
   "7d3f0cc4e0ee26db": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "2e8475b386c1d3d2": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
