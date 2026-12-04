@@ -136761,9 +136761,21 @@
   "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/": {
    "fa": "2026-12-04T15:05:47.751710+00:00",
    "en": "2026-12-04T15:05:47.751710+00:00"
+  },
+  "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/": {
+   "fa": "2026-12-04T15:25:28.384895+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/": {
+   "title": "داوطلبان ناسا آرتمیس دوم را ردیابی کردند، می تواند به ماموریت های آینده کمک کند",
+   "summary": "در حالی که ناسا برای ماموریت های آتی آرتمیس و حضور پایدار انسان در ماه آماده می شود، این آژانس در حال ارزیابی راه های جدیدی برای گسترش قابلیت هایی است که فضاپیماها را به زمین متصل می کند. تجزیه و تحلیل داده‌های جمع‌آوری‌شده در طول کمپین ردیابی داوطلبانه Artemis II نشان می‌دهد که سازمان‌ها در سراسر جهان می‌توانند با موفقیت فضاپیماهای خدمه را که به فراسوی سفر می‌کنند ردیابی کنند.",
+   "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-04T15:01:22+00:00",
+   "ts": "2026-12-04T15:25:28.384895+00:00"
+  },
   "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/": {
    "title": "ناسا والوپس از پرتاب موشک کاوشگر در ماه دسامبر حمایت می‌کند",
    "summary": "قرار است پایگاه پرتاب والوپس ناسا در ویرجینیا از پرتاب یک وسیله نقلیه زیرمداری در بازه زمانی 3 تا 18 دسامبر 2026 پشتیبانی کند. ممکن است پرتاب از منطقه محلی والوپس قابل مشاهده باشد. هیچ به‌روزرسانی وضعیت پرتاب در زمان واقعی یا پخش زنده در دسترس نخواهد بود.",
@@ -138104,15 +138116,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T17:42:42+00:00",
    "ts": "2026-11-09T18:37:44.749049+00:00"
-  },
-  "https://www.nasa.gov/image-article/astronauts-across-generations-share-the-stage/": {
-   "title": "فضانوردان در سراسر نسل ها صحنه را به اشتراک می گذارند",
-   "summary": "در 6 نوامبر 2026، Purpose Entertainment میزبان جشن آرتمیس در مجتمع بازدیدکنندگان مرکز فضایی کندی ناسا در جزیره مریت، فلوریدا بود. این جشن که در آستانه رویداد MAX POWER ناسا برگزار شد، از کاشفان، مبتکران و رویاپردازانی که عصر بعدی پروازهای فضایی انسان را پیش می‌برند، تجلیل کرد. این رویداد به افتخار تکمیل موفقیت آمیز آژانس",
-   "link": "https://www.nasa.gov/image-article/astronauts-across-generations-share-the-stage/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T16:56:29+00:00",
-   "ts": "2026-11-09T17:51:48.118977+00:00"
   }
  },
  "news_title_fp": {
@@ -139168,6 +139171,9 @@
   "331382b3ec1c7275": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "614fea11104ef632": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
