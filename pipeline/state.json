@@ -133963,33 +133963,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-03T14:31:08.559712+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-03/18",
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "waiting",
-    "ready_pairs": 0,
-    "next_window": "2026-12-04T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-03T14:35:14.974071+00:00"
-  },
-  {
    "started_utc": "2026-12-03T14:51:03.005981+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135323,6 +135296,45 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-04T06:00:05.158034+00:00"
+  },
+  {
+   "started_utc": "2026-12-04T06:08:15.644430+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": "2026-12-04/09",
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "sent",
+    "ready_pairs": 0,
+    "next_window": "2026-12-04T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+     "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+    ],
+    "mode": "fresh (9 unseen)",
+    "errors": {
+     "https://science.nasa.gov/image-article/apod-2026-december-4-:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-04T06:08:34.212016+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136408,7 +136420,8 @@
    "en": "2026-12-04T06:08:18.805040+00:00"
   },
   "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
-   "fa": "2026-12-04T06:08:18.805040+00:00"
+   "fa": "2026-12-04T06:08:18.805040+00:00",
+   "en": "2026-12-04T06:08:18.805040+00:00"
   }
  },
  "news_archive": {
@@ -138789,7 +138802,8 @@
    "en": "2026-12-04"
   },
   "7d3f0cc4e0ee26db": {
-   "fa": "2026-12-04"
+   "fa": "2026-12-04",
+   "en": "2026-12-04"
   }
  },
  "news_title_recent": [
