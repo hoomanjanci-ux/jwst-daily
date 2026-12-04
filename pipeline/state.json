@@ -136445,7 +136445,8 @@
    "en": "2026-12-04T07:07:10.255905+00:00"
   },
   "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
-   "fa": "2026-12-04T09:17:42.560574+00:00"
+   "fa": "2026-12-04T09:17:42.560574+00:00",
+   "en": "2026-12-04T09:17:42.560574+00:00"
   }
  },
  "news_archive": {
@@ -138843,7 +138844,8 @@
    "en": "2026-12-04"
   },
   "0544af72037ee148": {
-   "fa": "2026-12-04"
+   "fa": "2026-12-04",
+   "en": "2026-12-04"
   }
  },
  "news_title_recent": [
@@ -139894,6 +139896,10 @@
   [
    "0544af72037ee148",
    "first portion of nasa hybrid jet engine project yields successes"
+  ],
+  [
+   "3c9f24a6daf4f703",
+   "i am artemis patricia ortiz"
   ]
  ],
  "combo_seen": {
