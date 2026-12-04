@@ -134244,33 +134244,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-04T07:36:02.929502+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-04T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-04T07:40:07.773150+00:00"
-  },
-  {
    "started_utc": "2026-12-04T07:56:05.292419+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135643,6 +135616,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-04T22:35:07.273863+00:00"
+  },
+  {
+   "started_utc": "2026-12-04T22:37:12.736403+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 3,
+    "next_window": "2026-12-05T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-04T22:37:27.479160+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136769,7 +136778,8 @@
    "en": "2026-12-04T18:18:10.439047+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/": {
-   "fa": "2026-12-04T22:37:17.318859+00:00"
+   "fa": "2026-12-04T22:37:17.318859+00:00",
+   "en": "2026-12-04T22:37:17.318859+00:00"
   }
  },
  "news_archive": {
@@ -139191,7 +139201,8 @@
    "en": "2026-12-04"
   },
   "319a1c4b42ed41f6": {
-   "fa": "2026-12-04"
+   "fa": "2026-12-04",
+   "en": "2026-12-04"
   }
  },
  "news_title_recent": [
