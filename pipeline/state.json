@@ -136441,6 +136441,9 @@
   "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
    "fa": "2026-12-04T07:07:10.255905+00:00",
    "en": "2026-12-04T07:07:10.255905+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/": {
+   "fa": "2026-12-04T07:07:10.255905+00:00"
   }
  },
  "news_archive": {
@@ -136451,6 +136454,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-03T21:03:28+00:00",
+   "ts": "2026-12-04T07:07:10.255905+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/": {
+   "title": "خدمه مطالعات پزشکی برای عضله و درمان سرطان جدید، بینش",
+   "summary": "اعضای خدمه Expedition 75 آزمایش های پزشکی جدیدی را که اخیراً روی یک فضاپیمای باری ایالات متحده برای ارتقای سلامت انسان تحویل داده شده اند، آغاز کرده اند. در همین حال، ساکنان ایستگاه فضایی بین‌المللی نیز مشاهدات زمین، حفظ سیستم‌های الکترونیکی و ادامه انتقال محموله‌های بیشتر را ادامه می‌دهند. تحقیقات سلامت عضلانی، داروسازی و سرطان، برنامه علمی را بر روی پاسگاه مداری پر کرد.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-03T19:00:01+00:00",
    "ts": "2026-12-04T07:07:10.255905+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
@@ -137784,15 +137796,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T05:05:00+00:00",
    "ts": "2026-11-09T07:16:27.901946+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/": {
-   "title": "ناسا یک میلیون دلار به دانش آموزان برای چالش پایگاه ماه اعلام می کند",
-   "summary": "روز یکشنبه، ناسا از افتتاح چالش دانشجویی پایه ماه یک میلیون دلاری خود در طی رویداد MAX POWER در مجتمع بازدیدکنندگان مرکز فضایی کندی در فلوریدا خبر داد. به عنوان بخشی از عصر طلایی علم، این مسابقه از تیم‌های دانش‌آموزی در دبیرستان‌ها و دبیرستان‌های ایالات متحده دعوت می‌کند تا در طراحی پایگاه ماه شرکت کنند. \"ما هستیم",
-   "link": "https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-08T15:26:38+00:00",
-   "ts": "2026-11-08T16:23:30.529427+00:00"
   }
  },
  "news_title_fp": {
@@ -138832,6 +138835,9 @@
   "f87d8b71339e0b91": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "8c6b04bdf74f531f": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
