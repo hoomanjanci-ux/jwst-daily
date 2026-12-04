@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T15:35:06.863Z",
+ "generated_utc": "2026-12-04T15:55:10.326Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3255,13 +3255,25 @@
  ],
  "news": [
   {
-   "slug": "nasa-1xsrrre",
-   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "slug": "nasa-1ue3ygu",
+   "title": "NASA, Italy to Provide Update on Moon Base Plans",
    "title_fa": null,
-   "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+   "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
    "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+   "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-04T15:22:27.000Z"
+  },
+  {
+   "slug": "nasa-3h8efr",
+   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "title_fa": "داوطلبان ناسا آرتمیس دوم را ردیابی کردند، می تواند به ماموریت های آینده کمک کند",
+   "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+   "summary_fa": "در حالی که ناسا برای ماموریت های آتی آرتمیس و حضور پایدار انسان در ماه آماده می شود، این آژانس در حال ارزیابی راه های جدیدی برای گسترش قابلیت هایی است که فضاپیماها را به زمین متصل می کند. تجزیه و تحلیل داده‌های جمع‌آوری‌شده در طول کمپین ردیابی داوطلبانه Artemis II نشان می‌دهد که سازمان‌ها در سراسر جهان می‌توانند با موفقیت فضاپیماهای خدمه را که به فراسوی سفر می‌کنند ردیابی کنند.",
    "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-04T15:01:22.000Z"
@@ -3373,18 +3385,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-03T07:56:43.000Z"
-  },
-  {
-   "slug": "science-19pexwd",
-   "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-   "title_fa": "وبلاگ کنجکاوی، Sols 5077-5083: بررسی لایه ها",
-   "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
-   "summary_fa": "نوشته شده توسط آملی رابرتز، دانشمند پژوهشی در دانشگاه جان هاپکینز تاریخ برنامه ریزی زمین: جمعه، 19 نوامبر 2026 این هفته، کنجکاوی بخش بزرگی از زمان اختصاصی علمی خود را به تصویربرداری از این لبه های راه راه زیبا در ارتفاع صدها متری مریخ نورد اختصاص داد. مشاهدات ما شامل یک پانورامای Mastcam 360 درجه بود که زمینه وسیع‌تری از ته‌ها را فراهم می‌کرد.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&h=896&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-03T07:12:31.000Z"
   },
   {
    "slug": "nasa-1g9nbce",
