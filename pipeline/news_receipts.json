@@ -3248,7 +3248,8 @@
  },
  "cf9a5b91aca62fa12ee944e1352eecf4b86762c016eaf760cc1e4285dbcfdf2c": {
   "fa": {
-   "status": "sending"
+   "status": "sent",
+   "message_id": 308
   }
  }
 }
