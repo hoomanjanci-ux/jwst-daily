@@ -1,0 +1,54 @@
+{
+ "ts": "2026-12-04T13:35:08.752992+00:00",
+ "product": "jw07763068001_02101_00001_nrcb3_i2d.fits",
+ "uri": "mast:JWST/product/jw07763068001_02101_00001_nrcb3_i2d.fits",
+ "proposal": "7763",
+ "meta": {
+  "TELESCOP": "JWST",
+  "INSTRUME": "NIRCAM",
+  "DETECTOR": "NRCB3",
+  "FILTER": "F115W",
+  "PUPIL": "CLEAR",
+  "DATE-OBS": "2026-06-28",
+  "TARGNAME": "IC3466",
+  "PROGRAM": "07763",
+  "n_hdus": 9
+ },
+ "region": {
+  "x0": 1023,
+  "y0": 1119,
+  "x1": 1185,
+  "y1": 1281,
+  "fx0": 0.4971,
+  "fy0": 0.5437,
+  "fx1": 0.5758,
+  "fy1": 0.6224,
+  "score": 27.46
+ },
+ "score": 28.46,
+ "quality": {
+  "sharp": 1.0,
+  "contrast": 0.4829,
+  "brightness": 0.4264,
+  "range": 1.0,
+  "roi": 0.2846,
+  "score": 70.32
+ },
+ "mock_analysis": {
+  "mock": true,
+  "warning": "MOCK ANALYSIS - not a scientific AI result",
+  "telescope": "JWST",
+  "instrument": "NIRCAM",
+  "detector": "NRCB3",
+  "filter": "F115W",
+  "exptime_s": null,
+  "target": "IC3466",
+  "obs_date": "2026-06-28",
+  "proposal_id": null,
+  "note": "Vision model runs OUTSIDE this pipeline (owner-provided API). This stub keeps the release path testable."
+ },
+ "prior_refs": [],
+ "bytes": 118704960,
+ "sha256": "2cc86f3c9435cf4cb1be7ce40e75ce7bec6cf61a41325213ee4e8dd97b183a51",
+ "source": "MAST public data"
+}
