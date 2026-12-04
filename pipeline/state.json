@@ -136789,9 +136789,21 @@
   "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/": {
    "fa": "2026-12-04T15:56:20.366763+00:00",
    "en": "2026-12-04T15:56:20.366763+00:00"
+  },
+  "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/": {
+   "fa": "2026-12-04T18:18:10.439047+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/": {
+   "title": "خدمه آرتمیس III اوریون را بازرسی می کند",
+   "summary": "در این عکس 17 نوامبر 2026، فضانوردان ناسا رندی برسنیک (چپ) و فرانک روبیو (وسط سمت چپ)، فضانورد ESA (آژانس فضایی اروپا) لوکا پارمیتانو (وسط سمت راست) و فضانورد ناسا آندره داگلاس (راست) لبخند می‌زنند. در طول ماموریت آرتمیس III، اعضای خدمه میعادگاه و تست های لنگر انداختن را انجام خواهند داد.",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-04T17:19:39+00:00",
+   "ts": "2026-12-04T18:18:10.439047+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/": {
    "title": "ناسا، ایتالیا به‌روزرسانی برنامه‌های پایه ماه را ارائه می‌کند",
    "summary": "ناسا در روز فضایی ایتالیا که به میزبانی سفارت ایتالیا در واشنگتن در روز سه‌شنبه، ۸ دسامبر برگزار می‌شود، شرکت خواهد کرد تا پیشرفت‌ها به سمت حضور پایدار در سطح ماه را با شرکای بین‌المللی و تجاری به اشتراک بگذارد. هیئت آژانس به رهبری جرد ایزاکمن، مدیر ناسا، در فعالیت های زیر در طول روز شرکت خواهد کرد (همه",
@@ -138132,15 +138144,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T18:55:50+00:00",
    "ts": "2026-11-09T22:32:19.797456+00:00"
-  },
-  "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/": {
-   "title": "ESCAPADE ناسا پروازهای برقی زمین را تکمیل می کند، اکنون در مسیر مریخ",
-   "summary": "دو فضاپیمای ESCAPADE ناسا (Escape and Plasma Acceleration and Dynamics Explorers) هر کدام با استفاده از گرانش زمین در ترکیب با سوختن پایدار موتور، خود را به سمت مریخ پرتاب کرده اند. با تکمیل این مانورهای موفقیت آمیز، فضاپیمای دوقلو در هدف رسیدن به سیاره سرخ در سپتامبر 2027 هستند.",
-   "link": "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T16:01:47+00:00",
-   "ts": "2026-11-09T19:59:41.909574+00:00"
   }
  },
  "news_title_fp": {
@@ -139204,6 +139207,9 @@
   "e45c89cefbcb0129": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "38f963813b4abf6c": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
