@@ -136416,7 +136416,8 @@
    "en": "2026-12-03T16:49:05.063559+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
-   "en": "2026-12-04T06:08:18.805040+00:00"
+   "en": "2026-12-04T06:08:18.805040+00:00",
+   "fa": "2026-12-04T06:24:03.286473+00:00"
   },
   "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
    "fa": "2026-12-04T06:08:18.805040+00:00",
@@ -136424,6 +136425,15 @@
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
+   "title": "APOD: 4 دسامبر 2026 - بخش شمالی عطارد از دیدگاه BepiColombo",
+   "summary": "APOD Science APOD APOD: 2026 4 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز عطارد شمالی از",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-04T05:05:00+00:00",
+   "ts": "2026-12-04T06:24:03.286473+00:00"
+  },
   "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
    "title": "ناسا اروپا Clipper کمک گرانشی زمین را با موفقیت کامل کرد",
    "summary": "در ساعت 15:14 در روز سه‌شنبه، 3 دسامبر، در EST، ناسا اروپا Clipper در ارتفاع تنها 2006 مایل (3228 کیلومتر) کنار زمین حرکت کرد. این فضاپیما در وضعیت خوبی قرار دارد، به طور عادی کار می کند و در مسیر قمر مشتری یعنی اروپا قرار دارد، جایی که در سال 2030 به آنجا خواهد رسید. دانشمندان از این فرصت برای کالیبره کردن مجموعه فضاپیما استفاده کردند.",
@@ -137764,15 +137774,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-07T22:47:03+00:00",
    "ts": "2026-11-07T22:57:58.014068+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/": {
-   "title": "ناسا به دنبال نسل بعدی کاوشگران برای پیوستن به سپاه فضانوردان است",
-   "summary": "ناسا به دنبال کاشفانی است که به نوشتن فصل بعدی پروازهای فضایی انسان کمک کنند. اکنون درخواست‌ها برای کلاس بعدی فضانوردان آژانس، که با بازگشت آمریکا به ماه، ساخت پایگاه ماه، و زمینه‌سازی اولین مأموریت‌های خدمه به مریخ، به ناسا خواهند پیوست، باز است. نسل بعدی",
-   "link": "https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-07T18:11:57+00:00",
-   "ts": "2026-11-07T18:37:11.868171+00:00"
   }
  },
  "news_title_fp": {
@@ -138798,7 +138799,8 @@
    "en": "2026-12-03"
   },
   "dea7a0c31a2f074a": {
-   "en": "2026-12-04"
+   "en": "2026-12-04",
+   "fa": "2026-12-04"
   },
   "7d3f0cc4e0ee26db": {
    "fa": "2026-12-04",
@@ -139837,6 +139839,10 @@
   [
    "7d3f0cc4e0ee26db",
    "nasa s europa clipper successfully completes earth gravity assist"
+  ],
+  [
+   "2e8475b386c1d3d2",
+   "nasa head of human spaceflight lori glaze to retire after 19 years"
   ]
  ],
  "combo_seen": {
