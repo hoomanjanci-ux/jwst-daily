@@ -136447,6 +136447,9 @@
   "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
    "fa": "2026-12-04T09:17:42.560574+00:00",
    "en": "2026-12-04T09:17:42.560574+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/": {
+   "fa": "2026-12-04T09:17:42.560574+00:00"
   }
  },
  "news_archive": {
@@ -136457,6 +136460,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-03T18:00:00+00:00",
+   "ts": "2026-12-04T09:17:42.560574+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/": {
+   "title": "من آرتمیس هستم: پاتریشیا اورتیز",
+   "summary": "هنگامی که کپسول اوریون در طی پرواز آزمایشی تاریخی آرتمیس II وارد جو زمین شد، پاتریشیا اورتیز روی سپر حرارتی متمرکز شد. تیم او سیستمی برای جمع‌آوری داده‌های تشعشعات لایه شوک در هنگام ورود به اتمسفر طراحی کرد که به بهبود ایمنی فضانوردان برای مأموریت‌های آینده کمک می‌کند. اورتیز سرپرست پروژه های فضایی و مشارکت در پرواز آرمسترانگ ناسا است.",
+   "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-03T17:00:00+00:00",
    "ts": "2026-12-04T09:17:42.560574+00:00"
   },
   "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
@@ -137790,15 +137802,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T16:07:10+00:00",
    "ts": "2026-11-09T17:51:48.118977+00:00"
-  },
-  "https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/": {
-   "title": "خدمه CHAPEA Mission 2 پس از 378 روز در مریخ شبیه سازی شده منعکس می شوند",
-   "summary": "پس از 378 روز بدون پنجره، صداهای دنیای خارج یا تماس‌های بی‌درنگ با خانواده و دوستان، چهار داوطلب پژوهشی در 31 اکتبر از زیستگاه Mars Dune Alpha ناسا خارج شدند و دومین شبیه‌سازی سالانه سطح مریخ توسط آژانس را تکمیل کردند. راس الدر، الن الیس، جیمز اسپایسر و متیو مونتگومری وارد زیستگاهی با وسعت 1700 فوت مربع و پرینت سه بعدی شدند.",
-   "link": "https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T11:00:00+00:00",
-   "ts": "2026-11-09T11:50:59.176997+00:00"
   }
  },
  "news_title_fp": {
@@ -138846,6 +138849,9 @@
   "0544af72037ee148": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "3c9f24a6daf4f703": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [

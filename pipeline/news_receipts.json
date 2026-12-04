@@ -3280,6 +3280,9 @@
   "fa": {
    "status": "sent",
    "message_id": 311
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
