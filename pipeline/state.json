@@ -134244,33 +134244,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-04T04:11:06.148872+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-04T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-04T04:15:11.943387+00:00"
-  },
-  {
    "started_utc": "2026-12-04T04:30:57.007812+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135669,6 +135642,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-04T18:15:09.871845+00:00"
+  },
+  {
+   "started_utc": "2026-12-04T18:18:04.716872+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 3,
+    "next_window": "2026-12-05T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-04T18:18:23.519490+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136791,7 +136800,8 @@
    "en": "2026-12-04T15:56:20.366763+00:00"
   },
   "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/": {
-   "fa": "2026-12-04T18:18:10.439047+00:00"
+   "fa": "2026-12-04T18:18:10.439047+00:00",
+   "en": "2026-12-04T18:18:10.439047+00:00"
   }
  },
  "news_archive": {
@@ -139209,7 +139219,8 @@
    "en": "2026-12-04"
   },
   "38f963813b4abf6c": {
-   "fa": "2026-12-04"
+   "fa": "2026-12-04",
+   "en": "2026-12-04"
   }
  },
  "news_title_recent": [
