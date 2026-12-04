@@ -136403,6 +136403,9 @@
   "https://www.nasa.gov/image-article/astronaut-installs-irosa/": {
    "fa": "2026-12-03T16:49:05.063559+00:00",
    "en": "2026-12-03T16:49:05.063559+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
+   "en": "2026-12-04T06:08:18.805040+00:00"
   }
  },
  "news_archive": {
@@ -138778,6 +138781,9 @@
   "96c7a67f13bed729": {
    "fa": "2026-12-03",
    "en": "2026-12-03"
+  },
+  "dea7a0c31a2f074a": {
+   "en": "2026-12-04"
   }
  },
  "news_title_recent": [
@@ -139808,6 +139814,10 @@
   [
    "dea7a0c31a2f074a",
    "apod 2026 december 4 northern mercury from bepicolombo"
+  ],
+  [
+   "7d3f0cc4e0ee26db",
+   "nasa s europa clipper successfully completes earth gravity assist"
   ]
  ],
  "combo_seen": {
