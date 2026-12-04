@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T01:13:07.759Z",
+ "generated_utc": "2026-12-04T01:15:50.900Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3153,6 +3153,18 @@
  ],
  "news": [
   {
+   "slug": "science-fiel6p",
+   "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
+   "title_fa": null,
+   "summary": "At 3:14 p.m. EST on Tuesday, Dec. 3, NASA’s Europa Clipper swung by Earth at an altitude of only 2,006 miles (3,228 kilometers). The spacecraft is in good shape, operating normally, and on track for Jupiter’s moon Europa, where it will arrive in 2030. Scientists took advantage of the opportunity to calibrate the spacecraft’s suite […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1470&h=827&fit=clip",
+   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-04T00:28:26.000Z"
+  },
+  {
    "slug": "nasa-dnx85p",
    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
    "title_fa": null,
@@ -3319,18 +3331,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-01T10:51:23.000Z"
-  },
-  {
-   "slug": "nasa-1qjl6n8",
-   "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
-   "title_fa": "فضاپیمای باری Cygnus XL با بازوی رباتیک گرفته شد",
-   "summary": "At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with assistance from NASA astronaut Luke Delaney, captured Northrop Grumman's Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
-   "summary_fa": "در ساعت 2:54 بامداد به وقت شرق آمریکا، جسیکا واتکینز، فضانورد ناسا، با کمک لوک دلانی، فضانورد ناسا، فضاپیمای Cygnus XL نورث روپ گرومن را با استفاده از بازوی روباتیک Canadarm2 ایستگاه فضایی بین‌المللی به تصویر کشید.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-cygusxl-ng25-capture-120126.jpg?w=1798",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-01T08:04:49.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
