@@ -136443,9 +136443,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/": {
    "fa": "2026-12-04T07:07:10.255905+00:00",
    "en": "2026-12-04T07:07:10.255905+00:00"
+  },
+  "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
+   "fa": "2026-12-04T09:17:42.560574+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
+   "title": "اولین بخش از پروژه موتور جت هیبریدی ناسا موفقیت آمیز بود",
+   "summary": "برای سال‌ها، ناسا با شرکای صنعتی کار کرده است تا موتور هواپیمای هیبریدی را فعال کند که کارآمدتر از بهترین موتورهای کلاس مدرن باشد. اکنون، با پایان کار در نیمه راه، ناسا وارد مرحله جدیدی از فشار خود می شود تا این فناوری را در سریع ترین زمان ممکن به بازار عرضه کند. زمانی که تقریباً پنج سال راه اندازی شد",
+   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-03T18:00:00+00:00",
+   "ts": "2026-12-04T09:17:42.560574+00:00"
+  },
   "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
    "title": "تیم در حال بررسی مشکل ارتباط با ماموریت EZIE ناسا است",
    "summary": "ناسا در حال تلاش برای برقراری ارتباط با یکی از سه فضاپیمای EZIE (Electrojet Zeeman Imaging Explorer) است که در اوایل اکتبر ارتباط خود را با ایستگاه های زمینی متوقف کرد. اعضای تیم بر این باورند که فضاپیما در حالت ایمن قرار دارد، یک حالت حفاظتی که برای حفظ نیرو و به حداکثر رساندن فرصت‌ها برای ارتباط با زمین طراحی شده است. سه کیوب ست، ماهواره های کوچک ماموریت",
@@ -137786,15 +137798,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T11:00:00+00:00",
    "ts": "2026-11-09T11:50:59.176997+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-9-rigel-and-the-witch-head-nebula/": {
-   "title": "ستاره شکارچی و سحابی سر جادوگر (APOD: 9 نوامبر 2026)",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. ریگل و",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-9-rigel-and-the-witch-head-nebula/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T05:05:00+00:00",
-   "ts": "2026-11-09T07:16:27.901946+00:00"
   }
  },
  "news_title_fp": {
@@ -138838,6 +138841,9 @@
   "8c6b04bdf74f531f": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "0544af72037ee148": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
