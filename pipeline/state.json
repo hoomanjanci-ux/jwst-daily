@@ -136747,9 +136747,21 @@
   "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/": {
    "fa": "2026-12-04T09:17:42.560574+00:00",
    "en": "2026-12-04T09:17:42.560574+00:00"
+  },
+  "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/": {
+   "fa": "2026-12-04T15:05:47.751710+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/": {
+   "title": "ناسا والوپس از پرتاب موشک کاوشگر در ماه دسامبر حمایت می‌کند",
+   "summary": "قرار است پایگاه پرتاب والوپس ناسا در ویرجینیا از پرتاب یک وسیله نقلیه زیرمداری در بازه زمانی 3 تا 18 دسامبر 2026 پشتیبانی کند. ممکن است پرتاب از منطقه محلی والوپس قابل مشاهده باشد. هیچ به‌روزرسانی وضعیت پرتاب در زمان واقعی یا پخش زنده در دسترس نخواهد بود.",
+   "link": "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-02T15:45:00+00:00",
+   "ts": "2026-12-04T15:05:47.751710+00:00"
+  },
   "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
    "title": "اولین بخش از پروژه موتور جت هیبریدی ناسا موفقیت آمیز بود",
    "summary": "برای سال‌ها، ناسا با شرکای صنعتی کار کرده است تا موتور هواپیمای هیبریدی را فعال کند که کارآمدتر از بهترین موتورهای کلاس مدرن باشد. اکنون، با پایان کار در نیمه راه، ناسا وارد مرحله جدیدی از فشار خود می شود تا این فناوری را در سریع ترین زمان ممکن به بازار عرضه کند. زمانی که تقریباً پنج سال راه اندازی شد",
@@ -138090,15 +138102,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T16:56:29+00:00",
    "ts": "2026-11-09T17:51:48.118977+00:00"
-  },
-  "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/": {
-   "title": "MAX POWER: افتتاحیه نمایشگاه هوافضای ناسا آینده آمریکا را روشن می کند",
-   "summary": "هزاران نفر طی چند روز در اوایل نوامبر گرد هم آمدند تا MAX POWER را تجربه کنند - اولین نمایشگاه ناسا از برتری آمریکا در فضا، هوانوردی و فناوری در مرکز فضایی کندی این آژانس در فلوریدا و اطراف آن. این رویداد چند روزه و دوستانه برای خانواده، 250مین سالگرد این کشور را گرامی داشت و به عنوان نقطه اوج تور الهام بخش آژانس عمل کرد. در میان",
-   "link": "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T16:07:10+00:00",
-   "ts": "2026-11-09T17:51:48.118977+00:00"
   }
  },
  "news_title_fp": {
@@ -139150,6 +139153,9 @@
   "3c9f24a6daf4f703": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "331382b3ec1c7275": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
