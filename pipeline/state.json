@@ -136406,9 +136406,21 @@
   },
   "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
    "en": "2026-12-04T06:08:18.805040+00:00"
+  },
+  "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
+   "fa": "2026-12-04T06:08:18.805040+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
+   "title": "ناسا اروپا Clipper کمک گرانشی زمین را با موفقیت کامل کرد",
+   "summary": "در ساعت 15:14 در روز سه‌شنبه، 3 دسامبر، در EST، ناسا اروپا Clipper در ارتفاع تنها 2006 مایل (3228 کیلومتر) کنار زمین حرکت کرد. این فضاپیما در وضعیت خوبی قرار دارد، به طور عادی کار می کند و در مسیر قمر مشتری یعنی اروپا قرار دارد، جایی که در سال 2030 به آنجا خواهد رسید. دانشمندان از این فرصت برای کالیبره کردن مجموعه فضاپیما استفاده کردند.",
+   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-04T00:28:26+00:00",
+   "ts": "2026-12-04T06:08:18.805040+00:00"
+  },
   "https://www.nasa.gov/image-article/astronaut-installs-irosa/": {
    "title": "فضانورد IROSA را نصب می کند",
    "summary": "آنیل منون، فضانورد ناسا، در این عکس 5 نوامبر 2026، پانل آرایه خورشیدی رول-آتش ایستگاه فضایی بین‌المللی (IROSA) را در نمای بیرونی ایستگاه نصب می‌کند. این IROSA نهایی، همراه با هفت مورد دیگر، توان موجود آزمایشگاه مداری را برای تحقیقات و عملیات تا بیش از 160 کیلو وات افزایش می‌دهد. اعتبار تصویر: CSA/Joshua Kutryk",
@@ -137749,15 +137761,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-07T18:11:57+00:00",
    "ts": "2026-11-07T18:37:11.868171+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/06/spacewalk-cleanup-biomedical-science-and-maintenance-wrap-up-week/": {
-   "title": "هفته پایانی پاکسازی پیاده‌روی فضایی، علوم زیست پزشکی و نگهداری",
-   "summary": "هفت خدمه اکسپدیشن ۷۵ پس از یک پیاده‌روی فضایی پاکسازی کردند، ارزیابی‌های زیست پزشکی انجام دادند و سیستم‌های مداری را حفظ کردند تا یک هفته شلوغ را در ایستگاه فضایی بین‌المللی به پایان برسانند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/06/spacewalk-cleanup-biomedical-science-and-maintenance-wrap-up-week/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-06T17:48:13+00:00",
-   "ts": "2026-11-06T21:07:46.795015+00:00"
   }
  },
  "news_title_fp": {
@@ -138784,6 +138787,9 @@
   },
   "dea7a0c31a2f074a": {
    "en": "2026-12-04"
+  },
+  "7d3f0cc4e0ee26db": {
+   "fa": "2026-12-04"
   }
  },
  "news_title_recent": [
