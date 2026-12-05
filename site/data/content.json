@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T05:55:27.682Z",
+ "generated_utc": "2026-12-05T06:11:19.765Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3306,6 +3306,18 @@
  ],
  "news": [
   {
+   "slug": "science-1yoyyh",
+   "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-05T05:05:00.000Z"
+  },
+  {
    "slug": "science-1qe90af",
    "title": "Sols 5091-5096: The Little Camera That Could",
    "title_fa": "Sols 5091-5096: دوربین کوچکی که می توانست",
@@ -3436,18 +3448,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-03T18:00:00.000Z"
-  },
-  {
-   "slug": "nasa-kwpf6q",
-   "title": "I Am Artemis: Patricia Ortiz",
-   "title_fa": "من آرتمیس هستم: پاتریشیا اورتیز",
-   "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-   "summary_fa": "هنگامی که کپسول اوریون در طی پرواز آزمایشی تاریخی آرتمیس II وارد جو زمین شد، پاتریشیا اورتیز روی سپر حرارتی متمرکز شد. تیم او سیستمی برای جمع‌آوری داده‌های تشعشعات لایه شوک در هنگام ورود به اتمسفر طراحی کرد که به بهبود ایمنی فضانوردان برای مأموریت‌های آینده کمک می‌کند. اورتیز سرپرست پروژه های فضایی و مشارکت در پرواز آرمسترانگ ناسا است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg?w=1536",
-   "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-03T17:00:00.000Z"
   },
   {
    "slug": "nasa-1g9nbce",
