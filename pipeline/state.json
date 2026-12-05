@@ -134189,44 +134189,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-04T15:05:42.728885+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-04/18",
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 3,
-    "next_window": "2026-12-05T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {
-     "NASA": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/f"
-    },
-    "fa": [
-     "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/"
-    ],
-    "en": [
-     "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/"
-    ],
-    "mode": "fresh (1 unseen)",
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-04T15:06:03.922578+00:00"
-  },
-  {
    "started_utc": "2026-12-04T15:11:04.628178+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135609,6 +135571,33 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-05T04:30:31.729405+00:00"
+  },
+  {
+   "started_utc": "2026-12-05T04:31:16.955865+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-05T09:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-05T04:35:22.723905+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
