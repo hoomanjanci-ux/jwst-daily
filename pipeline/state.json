@@ -134272,40 +134272,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-05T04:30:26.782214+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 2,
-    "next_window": "2026-12-05T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {
-     "NASA": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/f"
-    },
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-05T04:30:31.729405+00:00"
-  },
-  {
    "started_utc": "2026-12-05T04:31:16.955865+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135658,6 +135624,40 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-05T18:46:02.554141+00:00"
+  },
+  {
+   "started_utc": "2026-12-05T18:54:30.491329+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-06T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [],
+    "en": [],
+    "mode": "fresh (1 unseen)",
+    "errors": {
+     "https://science.nasa.gov/image-article/apod-2011-october-8-m:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-05T18:54:39.197467+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
