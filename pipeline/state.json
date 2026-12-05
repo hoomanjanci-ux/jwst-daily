@@ -136768,9 +136768,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/": {
    "fa": "2026-12-04T22:37:17.318859+00:00",
    "en": "2026-12-04T22:37:17.318859+00:00"
+  },
+  "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/": {
+   "fa": "2026-12-05T01:17:28.827531+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/": {
+   "title": "Sols 5091-5096: دوربین کوچکی که می توانست",
+   "summary": "نوشته شده توسط میشل مینیتی، معاون محقق اصلی MAHLI تاریخ برنامه ریزی زمین: جمعه، 4 دسامبر 2026 زمانی که کنجکاوی بیش از 14 سال پیش به دهانه گیل فرود آمد، یک دوربین کوچک در زیر شکم مریخ نورد - تصویرگر فرود مریخ (MARDI) - وظیفه ساخت یک فیلم خوب را بر عهده گرفت. از زمانی که",
+   "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-05T00:20:06+00:00",
+   "ts": "2026-12-05T01:17:28.827531+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/": {
    "title": "مشاهدات سلول های بنیادی و عضلانی در ایستگاه پیشرفت سلامت انسان",
    "summary": "بیولوژی فضایی و عملیات محموله هفته را در ایستگاه فضایی بین المللی به پایان رساندند. اکسپدیشن 75 از طریق میکروسکوپ‌های تخصصی به نمونه‌های سلول‌های بنیادی و عضلانی نگاه کرد، به باز کردن بسته‌بندی یک جفت فضاپیمای باری ادامه داد و سخت‌افزار علمی را روی پاسگاه مداری نگهداری کرد.",
@@ -138111,15 +138123,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T22:25:52+00:00",
    "ts": "2026-11-10T00:59:30.369890+00:00"
-  },
-  "https://www.nasa.gov/blogs/general-blog/2026/11/09/crew-packing-dragon-for-return-with-experiments-and-a-spacesuit/": {
-   "title": "اژدهای بسته بندی خدمه برای بازگشت با آزمایش ها و لباس فضایی",
-   "summary": "اکسپدیشن ۷۵ این هفته را با پردازش نمونه‌های میکروبی و تعویض لباس‌های فضایی برای بازگشت به زمین در داخل یک کشتی باری ایالات متحده آغاز کرد. اعضای خدمه ایستگاه فضایی بین المللی نیز تنفس در ریزگرانش را مطالعه کردند و از نقاط دیدنی زمین عکس گرفتند.",
-   "link": "https://www.nasa.gov/blogs/general-blog/2026/11/09/crew-packing-dragon-for-return-with-experiments-and-a-spacesuit/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-09T19:43:40+00:00",
-   "ts": "2026-11-09T22:32:19.797456+00:00"
   }
  },
  "news_title_fp": {
@@ -139191,6 +139194,9 @@
   "319a1c4b42ed41f6": {
    "fa": "2026-12-04",
    "en": "2026-12-04"
+  },
+  "07ec545118a7e46b": {
+   "fa": "2026-12-05"
   }
  },
  "news_title_recent": [
