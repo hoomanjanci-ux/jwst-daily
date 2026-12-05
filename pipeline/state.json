@@ -134244,33 +134244,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-04T10:10:56.020488+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-04T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-04T10:15:01.186247+00:00"
-  },
-  {
    "started_utc": "2026-12-04T10:31:06.608694+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -135640,6 +135613,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-05T01:10:05.696657+00:00"
+  },
+  {
+   "started_utc": "2026-12-05T01:17:24.410326+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 3,
+    "next_window": "2026-12-05T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-05T01:17:40.924028+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -136770,7 +136779,8 @@
    "en": "2026-12-04T22:37:17.318859+00:00"
   },
   "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/": {
-   "fa": "2026-12-05T01:17:28.827531+00:00"
+   "fa": "2026-12-05T01:17:28.827531+00:00",
+   "en": "2026-12-05T01:17:28.827531+00:00"
   }
  },
  "news_archive": {
@@ -139196,7 +139206,8 @@
    "en": "2026-12-04"
   },
   "07ec545118a7e46b": {
-   "fa": "2026-12-05"
+   "fa": "2026-12-05",
+   "en": "2026-12-05"
   }
  },
  "news_title_recent": [
