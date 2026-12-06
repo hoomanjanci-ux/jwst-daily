@@ -136705,9 +136705,21 @@
   },
   "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/": {
    "en": "2026-12-05T09:43:39.623026+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/": {
+   "fa": "2026-12-06T09:25:40.252309+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/": {
+   "title": "APOD: 6 دسامبر 2026: پارکر: صداهای باد خورشیدی",
+   "summary": "APOD Science APOD APOD: 2026 6 دسامبر: Parker:… فهرست مطالب ارسالی بایگانی APOD امروز جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده این",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-06T05:05:00+00:00",
+   "ts": "2026-12-06T09:25:40.252309+00:00"
+  },
   "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/": {
    "title": "Sols 5091-5096: دوربین کوچکی که می توانست",
    "summary": "نوشته شده توسط میشل مینیتی، معاون محقق اصلی MAHLI تاریخ برنامه ریزی زمین: جمعه، 4 دسامبر 2026 زمانی که کنجکاوی بیش از 14 سال پیش به دهانه گیل فرود آمد، یک دوربین کوچک در زیر شکم مریخ نورد - تصویرگر فرود مریخ (MARDI) - وظیفه ساخت یک فیلم خوب را بر عهده گرفت. از زمانی که",
@@ -138048,15 +138060,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T22:27:12+00:00",
    "ts": "2026-11-10T00:59:30.369890+00:00"
-  },
-  "https://science.nasa.gov/blog/newest-sample-oldest-rock/": {
-   "title": "جدیدترین نمونه، قدیمی ترین سنگ؟",
-   "summary": "نوشته شده توسط تاشا کوئلیو، همکار دانشجوی Mastcam-Z در دانشگاه ایالتی آریزونا، 1 نوامبر 2026، آخرین ساییدگی Perseverance \"Pumbe\" شباهت زیادی به سایش قبلی، \"Badger Peak\" دارد. این تصادفی نیست همانطور که قبلاً گزارش شده بود، آن سنگ سختی بسیار بالایی داشت تا هسته. با این حال، تیم به شدت احساس کرد که ارزش تلاش را دارد",
-   "link": "https://science.nasa.gov/blog/newest-sample-oldest-rock/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T22:25:52+00:00",
-   "ts": "2026-11-10T00:59:30.369890+00:00"
   }
  },
  "news_title_fp": {
@@ -139135,6 +139138,9 @@
   },
   "2ce10103da466430": {
    "en": "2026-12-05"
+  },
+  "1457cbaa3ab2c776": {
+   "fa": "2026-12-06"
   }
  },
  "news_title_recent": [
