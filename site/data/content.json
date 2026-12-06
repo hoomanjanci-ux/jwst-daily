@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T05:05:38.410Z",
+ "generated_utc": "2026-12-06T05:55:21.230Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw07763016001-04101-00001-nrcb2-i2d",
+   "product": "jw07763016001_04101_00001_nrcb2_i2d.fits",
+   "published_utc": "2026-12-06T05:30:36.563Z",
+   "target": "NGC4564",
+   "instrument": "NIRCAM",
+   "detector": "NRCB2",
+   "filter": "F150W",
+   "obs_date": "2026-06-28",
+   "proposal": "7763",
+   "score": 28.3,
+   "quality_score": 69.08,
+   "image": "/img/jw07763016001-04101-00001-nrcb2-i2d.jpg",
+   "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «NGC4564»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 2058 × 2058 پیکسل دارد. در نمونهٔ منظم 463,432 پیکسل معتبر، حدود 0.5893 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F150W نزدیک طول موج 1.5 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 38.045 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F150W · تاریخ رصد: 2026-06-28\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/7763\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
+   "text_en": null,
+   "is_mock": false
+  },
   {
    "slug": "jw16602001001-02101-00002-nrcalong-i2d",
    "product": "jw16602001001_02101_00002_nrcalong_i2d.fits",
@@ -2199,23 +2216,6 @@
    "is_mock": false
   },
   {
-   "slug": "jw07763016001-04101-00001-nrcb2-i2d",
-   "product": "jw07763016001_04101_00001_nrcb2_i2d.fits",
-   "published_utc": "2026-11-05T00:18:21.261851+00:00",
-   "target": "NGC4564",
-   "instrument": "NIRCAM",
-   "detector": "NRCB2",
-   "filter": "F150W",
-   "obs_date": "2026-06-28",
-   "proposal": "7763",
-   "score": 28.3,
-   "quality_score": 69.08,
-   "image": null,
-   "text_fa": null,
-   "text_en": null,
-   "is_mock": true
-  },
-  {
    "slug": "jw12522082001-03109-00005-nrcalong-rate",
    "product": "jw12522082001_03109_00005_nrcalong_rate.fits",
    "published_utc": "2026-11-04T14:30:39.505Z",
@@ -3306,6 +3306,18 @@
  ],
  "news": [
   {
+   "slug": "science-2l5do2",
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-06T05:05:00.000Z"
+  },
+  {
    "slug": "science-1yoyyh",
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
    "title_fa": null,
@@ -3436,18 +3448,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-03T19:00:01.000Z"
-  },
-  {
-   "slug": "nasa-1hg8zxf",
-   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-   "title_fa": "اولین بخش از پروژه موتور جت هیبریدی ناسا موفقیت آمیز بود",
-   "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-   "summary_fa": "برای سال‌ها، ناسا با شرکای صنعتی کار کرده است تا موتور هواپیمای هیبریدی را فعال کند که کارآمدتر از بهترین موتورهای کلاس مدرن باشد. اکنون، با پایان کار در نیمه راه، ناسا وارد مرحله جدیدی از فشار خود می شود تا این فناوری را در سریع ترین زمان ممکن به بازار عرضه کند. زمانی که تقریباً پنج سال راه اندازی شد",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
-   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-03T18:00:00.000Z"
   },
   {
    "slug": "nasa-1g9nbce",
