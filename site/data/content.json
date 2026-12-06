@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T15:33:18.783Z",
+ "generated_utc": "2026-12-06T15:54:38.830Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3359,18 +3359,6 @@
    "date_utc": "2026-12-05T00:20:06.000Z"
   },
   {
-   "slug": "nasa-tpas3h",
-   "title": "Stem and Muscle Cell Observations on Station Advancing Human Health",
-   "title_fa": "مشاهدات سلول های بنیادی و عضلانی در ایستگاه پیشرفت سلامت انسان",
-   "summary": "Space biology and cargo operations wrapped up the week aboard the International Space Station. Expedition 75 peered at stem and muscle cell samples through specialized microscopes, continued unpacking a pair of cargo spacecraft, and maintained scientific hardware aboard the orbital outpost.",
-   "summary_fa": "بیولوژی فضایی و عملیات محموله هفته را در ایستگاه فضایی بین المللی به پایان رساندند. اکسپدیشن 75 از طریق میکروسکوپ‌های تخصصی به نمونه‌های سلول‌های بنیادی و عضلانی نگاه کرد، به باز کردن بسته‌بندی یک جفت فضاپیمای باری ادامه داد و سخت‌افزار علمی را روی پاسگاه مداری نگهداری کرد.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0281361/iss075e0281361~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-04T19:56:41.000Z"
-  },
-  {
    "slug": "nasa-b4cby",
    "title": "Artemis III Crew Inspects Orion",
    "title_fa": "خدمه آرتمیس III اوریون را بازرسی می کند",
@@ -3419,18 +3407,6 @@
    "date_utc": "2026-12-04T05:05:00.000Z"
   },
   {
-   "slug": "science-fiel6p",
-   "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
-   "title_fa": "ناسا اروپا Clipper کمک گرانشی زمین را با موفقیت کامل کرد",
-   "summary": "At 3:14 p.m. EST on Thursday, Dec. 3, NASA’s Europa Clipper swung by Earth at an altitude of only 2,006 miles (3,228 kilometers). The spacecraft is in good shape, operating normally, and on track for Jupiter’s moon Europa, where it will arrive in 2030. Scientists took advantage of the opportunity to calibrate the spacecraft’s suite […]",
-   "summary_fa": "در ساعت 15:14 در روز سه‌شنبه، 3 دسامبر، در EST، ناسا اروپا Clipper در ارتفاع تنها 2006 مایل (3228 کیلومتر) کنار زمین حرکت کرد. این فضاپیما در وضعیت خوبی قرار دارد، به طور عادی کار می کند و در مسیر قمر مشتری یعنی اروپا قرار دارد، جایی که در سال 2030 به آنجا خواهد رسید. دانشمندان از این فرصت برای کالیبره کردن مجموعه فضاپیما استفاده کردند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1470&h=827&fit=clip",
-   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-04T00:28:26.000Z"
-  },
-  {
    "slug": "nasa-dnx85p",
    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
    "title_fa": "لوری گلیز، رئیس پرواز فضایی انسانی ناسا پس از 19 سال بازنشسته می شود",
@@ -3441,66 +3417,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-03T21:14:28.000Z"
-  },
-  {
-   "slug": "science-4ch5fs",
-   "title": "Team Investigates Communication Issue with NASA’s EZIE Mission",
-   "title_fa": "تیم در حال بررسی مشکل ارتباط با ماموریت EZIE ناسا است",
-   "summary": "NASA is working to establish communication with one of its three EZIE (Electrojet Zeeman Imaging Explorer) spacecraft, which stopped communicating with ground stations in early October. Team members believe the spacecraft is in safe mode, a protective mode designed to conserve power and maximize opportunities for communication with Earth. The mission’s three CubeSats, small satellites […]",
-   "summary_fa": "ناسا در حال تلاش برای برقراری ارتباط با یکی از سه فضاپیمای EZIE (Electrojet Zeeman Imaging Explorer) است که در اوایل اکتبر ارتباط خود را با ایستگاه های زمینی متوقف کرد. اعضای تیم بر این باورند که فضاپیما در حالت ایمن قرار دارد، یک حالت حفاظتی که برای حفظ نیرو و به حداکثر رساندن فرصت‌ها برای ارتباط با زمین طراحی شده است. سه کیوب ست، ماهواره های کوچک ماموریت",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014500/a014542/2022_EZIE_Still.jpg",
-   "link": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-03T21:03:28.000Z"
-  },
-  {
-   "slug": "nasa-1uwlvti",
-   "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
-   "title_fa": "خدمه مطالعات پزشکی برای عضله و درمان سرطان جدید، بینش",
-   "summary": "The Expedition 75 crew members have begun new medicine experiments recently delivered aboard a U.S. cargo spacecraft to advance human health. Meanwhile, the International Space Station residents are also keeping up Earth observations, maintaining electronics systems, and continuing more cargo transfers. Muscle health, pharmaceuticals, and cancer research filled the science schedule aboard the orbital outpost […]",
-   "summary_fa": "اعضای خدمه Expedition 75 آزمایش های پزشکی جدیدی را که اخیراً روی یک فضاپیمای باری ایالات متحده برای ارتقای سلامت انسان تحویل داده شده اند، آغاز کرده اند. در همین حال، ساکنان ایستگاه فضایی بین‌المللی نیز مشاهدات زمین، حفظ سیستم‌های الکترونیکی و ادامه انتقال محموله‌های بیشتر را ادامه می‌دهند. تحقیقات سلامت عضلانی، داروسازی و سرطان، برنامه علمی را بر روی پاسگاه مداری پر کرد.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0278147/iss075e0278147~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-03T19:00:01.000Z"
-  },
-  {
-   "slug": "nasa-1g9nbce",
-   "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
-   "title_fa": "تن ها علم و لوازم جدید بسته بندی و فعال شده در ایستگاه",
-   "summary": "Two new cargo spacecraft arrived at the International Space Station within one week of each other replenishing the Expedition 75 crew with nearly nine tons of science and supplies. The seven orbital residents have been busy since Thanksgiving Day unpacking fresh cargo and activating new science experiments.",
-   "summary_fa": "دو فضاپیمای باری جدید در عرض یک هفته از یکدیگر به ایستگاه فضایی بین‌المللی رسیدند و خدمه Expedition 75 را با نزدیک به 9 تن علم و تجهیزات تکمیل کردند. هفت ساکن مدار از روز شکرگزاری مشغول باز کردن محموله‌های تازه و فعال کردن آزمایش‌های علمی جدید بوده‌اند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0281302/iss075e0281302~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-02T20:39:32.000Z"
-  },
-  {
-   "slug": "nasa-1gghrp8",
-   "title": "NASA Wallops to Support December Sounding Rocket Launch",
-   "title_fa": "ناسا والوپس از پرتاب موشک کاوشگر در ماه دسامبر حمایت می‌کند",
-   "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or livestream will be available.",
-   "summary_fa": "قرار است پایگاه پرتاب والوپس ناسا در ویرجینیا از پرتاب یک وسیله نقلیه زیرمداری در بازه زمانی 3 تا 18 دسامبر 2026 پشتیبانی کند. ممکن است پرتاب از منطقه محلی والوپس قابل مشاهده باشد. هیچ به‌روزرسانی وضعیت پرتاب در زمان واقعی یا پخش زنده در دسترس نخواهد بود.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-02T15:45:00.000Z"
-  },
-  {
-   "slug": "science-1na9eb5",
-   "title": "NASA’s Eyes software: November release notes",
-   "title_fa": null,
-   "summary": "A new version of Eyes on the Solar System was released on November 11, 2026, containing two new features and three new spacecraft. The biggest event was the celebration of Voyager 1 reaching a distance milestone of one light-day away from Earth, which means that even if you could travel at the speed of light, […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/eyes/common/promotion/eyes-blog-posts/november-2026-blog/Voyager1_lightday_ad2.jpg?w=687&h=714&fit=clip",
-   "link": "https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-02T00:20:03.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
