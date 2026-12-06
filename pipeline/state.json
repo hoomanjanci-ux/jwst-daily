@@ -140425,7 +140425,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-06",
-  "bytes": 439865280
+  "bytes": 879730560
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -145807,7 +145807,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-06T01:06:03.150337+00:00",
+ "paired_prepare_attempt_utc": "2026-12-06T01:26:01.069129+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
