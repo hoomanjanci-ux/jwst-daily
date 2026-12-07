@@ -144760,82 +144760,27 @@
    "sha256": "a6a52cd0ce9fb1be41c716df0695c7c82222d7b20a04b4eaeb4a3c2ea0d7b9c4"
   },
   "jw12577004001_02101_00002_nrca2_i2d.fits": {
-   "channels": {},
-   "status": "ready",
+   "channels": {
+    "fa_ai": "sent",
+    "en_ai": "sent"
+   },
+   "status": "published",
    "score": 35.54,
    "analyzed_utc": "2026-12-07T01:03:42.568170+00:00",
    "analysis": "analyses/2026/12/07/jw12577004001_02101_00002_nrca2_i2d.fits.json",
-   "cand": {
-    "filename": "jw12577004001_02101_00002_nrca2_i2d.fits",
-    "size_mb": 112.994,
-    "uri": "mast:JWST/product/jw12577004001_02101_00002_nrca2_i2d.fits",
-    "proposal": "12577",
-    "obs_id": "jw12577004001_02101_00002_nrca2",
-    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12577004001_02101_00002_nrca2_i2d.fits",
-    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw12577004001_02101_00002_nrca2_i2d.fits",
-    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12577004001_02101_00002_nrca2_i2d.jpg"
-   },
    "meta_TARGNAME": "",
    "meta_FILTER": "F200W",
    "meta_INSTRUME": "NIRCAM",
    "combo": "|NIRCAM|F200W",
    "sha256": "b2767665983c15e2f2cf9c01d2b8673fbda4f07ac442716ff82c00857023f609",
    "bytes": 118483200,
-   "published_utc": null,
+   "published_utc": "2026-12-07T02:30:37.596Z",
    "analysis_revision": 3,
-   "quality_log": {
-    "fa": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.4945,
-      "brightness": 0.3523,
-      "range": 1.0,
-      "roi": 0.3554,
-      "score": 70.51
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 6839,
-      "brightest_quadrant_percent": 70.186,
-      "width": 2057,
-      "height": 2055,
-      "sample_stride": 3,
-      "sample_count": 463126,
-      "finite_fraction": 0.985563,
-      "median": 0.15349239856004715,
-      "robust_scatter": 0.008755386127531527,
-      "above_5scatter_percent": 1.4767,
-      "p99_above_median_scatter": 8.504,
-      "bunit": "MJy/sr"
-     },
-     "method": "measured-data-analysis-v3"
-    },
-    "en": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.4945,
-      "brightness": 0.3523,
-      "range": 1.0,
-      "roi": 0.3554,
-      "score": 70.51
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 6839,
-      "brightest_quadrant_percent": 70.186,
-      "width": 2057,
-      "height": 2055,
-      "sample_stride": 3,
-      "sample_count": 463126,
-      "finite_fraction": 0.985563,
-      "median": 0.15349239856004715,
-      "robust_scatter": 0.008755386127531527,
-      "above_5scatter_percent": 1.4767,
-      "p99_above_median_scatter": 8.504,
-      "bunit": "MJy/sr"
-     },
-     "method": "measured-data-analysis-v3"
-    }
-   },
-   "paired_ready_utc": "2026-12-07T01:04:11.240443+00:00"
+   "paired_ready_utc": "2026-12-07T01:04:11.240443+00:00",
+   "analysis_slot": "2026-12-07/06",
+   "research_sha256": "eb4b2ea591f5e6cf013ed0d1d0e3a948b02078a23a46c7890e09ab5b491fde4b",
+   "site_archive": "ok",
+   "d1_sync": "ok"
   },
   "jw12577003001_03103_00001_nrca1_i2d.fits": {
    "channels": {},
@@ -146104,13 +146049,16 @@
    "status": "legacy_v01"
   },
   "jw10790207001_05201_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw10790207001_05201_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw10790207001_05201_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   }
  },
  "runs": [
@@ -152246,7 +152194,7 @@
   "SDSS J161814.23+000008.6|NIRCAM|F090W": "2026-11-13T02:30:36.624Z",
   "|NIRCAM|F250M": "2026-11-28T08:30:37.459Z",
   "SDSS J161814.23+000008.6|NIRCAM|F277W": "2026-11-28T14:30:34.692Z",
-  "|NIRCAM|F200W": "2026-11-14T14:30:37.243Z",
+  "|NIRCAM|F200W": "2026-12-07T02:30:37.596Z",
   "|NIRCAM|F444W": "2026-11-29T05:30:36.874Z",
   "RXCJ0018+1626|NIRCAM|F150W": "2026-11-30T03:10:37.070Z",
   "|NIRCAM|F210M": "2026-11-21T02:30:37.739Z",
@@ -157777,9 +157725,35 @@
   "2026-12-07/06": {
    "start": "2026-12-07T02:30:00.000Z",
    "end": "2026-12-07T03:30:00.000Z",
-   "status": "waiting",
-   "product": null,
-   "note": null,
+   "status": "sent",
+   "product": "jw12577004001_02101_00002_nrca2_i2d.fits",
+   "delivery": {
+    "en": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       616,
+       617,
+       618,
+       619
+      ],
+      "utc": "2026-12-07T02:30:37.347Z"
+     }
+    },
+    "fa": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       612,
+       613,
+       614,
+       615
+      ],
+      "utc": "2026-12-07T02:30:36.355Z"
+     }
+    }
+   },
+   "completed_utc": "2026-12-07T02:30:37.596Z",
    "sender": "cloudflare"
   }
  },
