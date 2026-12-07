@@ -146006,6 +146006,78 @@
   "jw12577004001_04101_00002_nrcalong_rate.fits": {
    "channels": {},
    "status": "legacy_v01"
+  },
+  "jw10790208001_03201_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790207001_05201_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790213001_05201_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790213001_05201_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790215001_05201_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790214001_03201_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790214001_03201_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790212001_03201_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790208001_03201_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw10790207001_05201_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw10790213001_05201_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw10790213001_05201_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw10790215001_05201_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw10790214001_03201_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw10790214001_03201_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw10790212001_03201_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw10790208001_03201_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw10790207001_05201_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw10790213001_05201_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw10790213001_05201_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw10790215001_05201_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw10790214001_03201_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw10790214001_03201_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw10790212001_03201_00003_nrcalong_rate.fits": {
+   "channels": {}
   }
  },
  "runs": [
@@ -157689,7 +157761,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-07T01:41:02.814979+00:00",
+ "paired_prepare_attempt_utc": "2026-12-07T02:01:00.332013+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
