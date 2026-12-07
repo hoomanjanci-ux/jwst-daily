@@ -146131,40 +146131,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-07T00:35:39.962362+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-07T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": "fresh (1 unseen)",
-    "errors": {
-     "https://science.nasa.gov/image-article/apod-2011-october-8-m:fa": "ValueError: Persian news translation unavailable; held for retry"
-    },
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-07T00:35:50.113520+00:00"
-  },
-  {
    "started_utc": "2026-12-07T00:41:02.862055+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147534,6 +147500,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-07T15:32:45.766558+00:00"
+  },
+  {
+   "started_utc": "2026-12-07T15:46:12.647318+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-08T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/"
+    ],
+    "en": [
+     "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {
+     "https://science.nasa.gov/image-article/apod-2026-december-5-:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-07T15:46:31.730190+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -148679,7 +148683,8 @@
    "en": "2026-12-07T08:52:59.226733+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/": {
-   "fa": "2026-12-07T15:46:16.370440+00:00"
+   "fa": "2026-12-07T15:46:16.370440+00:00",
+   "en": "2026-12-07T15:46:16.370440+00:00"
   }
  },
  "news_archive": {
@@ -151120,7 +151125,8 @@
    "en": "2026-12-07"
   },
   "64bb489898f82e28": {
-   "fa": "2026-12-07"
+   "fa": "2026-12-07",
+   "en": "2026-12-07"
   }
  },
  "news_title_recent": [
