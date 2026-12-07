@@ -110026,82 +110026,27 @@
    "status": "legacy_v01"
   },
   "jw10790002001_06201_00004_nrca4_i2d.fits": {
-   "channels": {},
-   "status": "ready",
+   "channels": {
+    "fa_ai": "sent",
+    "en_ai": "sent"
+   },
+   "status": "published",
    "score": 28.94,
    "analyzed_utc": "2026-11-22T10:34:38.795775+00:00",
    "analysis": "analyses/2026/11/22/jw10790002001_06201_00004_nrca4_i2d.fits.json",
-   "cand": {
-    "filename": "jw10790002001_06201_00004_nrca4_i2d.fits",
-    "size_mb": 113.206,
-    "uri": "mast:JWST/product/jw10790002001_06201_00004_nrca4_i2d.fits",
-    "proposal": "10790",
-    "obs_id": "jw10790002001_06201_00004_nrca4",
-    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10790002001_06201_00004_nrca4_i2d.fits",
-    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw10790002001_06201_00004_nrca4_i2d.fits",
-    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10790002001_06201_00004_nrca4_i2d.jpg"
-   },
    "meta_TARGNAME": "",
    "meta_FILTER": "F150W2",
    "meta_INSTRUME": "NIRCAM",
    "combo": "|NIRCAM|F150W2",
    "sha256": "fce62cda987787a0b0576ea3fa86cd4aa65eb601d85ad718c69a6a8da78ee83b",
    "bytes": 118704960,
-   "published_utc": null,
+   "published_utc": "2026-12-07T09:10:36.328Z",
    "analysis_revision": 3,
-   "quality_log": {
-    "fa": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.4699,
-      "brightness": 0.3202,
-      "range": 1.0,
-      "roi": 0.2894,
-      "score": 68.54
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 7690,
-      "brightest_quadrant_percent": 34.863,
-      "width": 2058,
-      "height": 2058,
-      "sample_stride": 3,
-      "sample_count": 463088,
-      "finite_fraction": 0.984046,
-      "median": 0.166411891579628,
-      "robust_scatter": 0.02773028104305267,
-      "above_5scatter_percent": 1.6606,
-      "p99_above_median_scatter": 10.278,
-      "bunit": "MJy/sr"
-     },
-     "method": "measured-data-analysis-v3"
-    },
-    "en": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.4699,
-      "brightness": 0.3202,
-      "range": 1.0,
-      "roi": 0.2894,
-      "score": 68.54
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 7690,
-      "brightest_quadrant_percent": 34.863,
-      "width": 2058,
-      "height": 2058,
-      "sample_stride": 3,
-      "sample_count": 463088,
-      "finite_fraction": 0.984046,
-      "median": 0.166411891579628,
-      "robust_scatter": 0.02773028104305267,
-      "above_5scatter_percent": 1.6606,
-      "p99_above_median_scatter": 10.278,
-      "bunit": "MJy/sr"
-     },
-     "method": "measured-data-analysis-v3"
-    }
-   },
-   "paired_ready_utc": "2026-12-07T09:08:00.773150+00:00"
+   "paired_ready_utc": "2026-12-07T09:08:00.773150+00:00",
+   "analysis_slot": "2026-12-07/12",
+   "research_sha256": "2521e1b7375b182ea7086113d1458145f7d5d02b3c8d22e28c3aa6ae3cdc4965",
+   "site_archive": "ok",
+   "d1_sync": "ok"
   },
   "jw10790005001_08201_00004_nrca1_i2d.fits": {
    "channels": {
@@ -146115,10 +146060,12 @@
    "status": "legacy_v01"
   },
   "jw11079002001_04107_00009_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw11079002001_04107_00009_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   }
  },
  "runs": [
@@ -152219,7 +152166,7 @@
   "RXCJ0018+1626|NIRCAM|F115W": "2026-11-13T14:30:38.040Z",
   "RXCJ0018+1626|NIRCAM|F210M": "2026-10-30T02:30:39.354Z",
   "LMC|NIRCAM|F150W": "2026-11-29T02:30:36.072Z",
-  "|NIRCAM|F150W2": "2026-11-23T08:30:37.827Z",
+  "|NIRCAM|F150W2": "2026-12-07T09:10:36.328Z",
   "|NIRCAM|F115W": "2026-11-27T05:30:36.221Z",
   "|NIRCAM|F335M": "2026-11-20T14:30:37.735Z",
   "2MASS J18022716+6043356|NIRCAM|F210M": "2026-11-15T05:30:38.001Z",
@@ -157788,9 +157735,35 @@
   "2026-12-07/12": {
    "start": "2026-12-07T08:30:00.000Z",
    "end": "2026-12-07T09:30:00.000Z",
-   "status": "waiting",
-   "product": null,
-   "note": "no approved paired reserve",
+   "status": "sent",
+   "product": "jw10790002001_06201_00004_nrca4_i2d.fits",
+   "delivery": {
+    "en": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       620,
+       621,
+       622,
+       623
+      ],
+      "utc": "2026-12-07T09:10:36.103Z"
+     }
+    },
+    "fa": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       616,
+       617,
+       618,
+       619
+      ],
+      "utc": "2026-12-07T09:10:35.178Z"
+     }
+    }
+   },
+   "completed_utc": "2026-12-07T09:10:36.328Z",
    "sender": "cloudflare"
   },
   "2026-12-07/09": {
