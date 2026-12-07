@@ -148666,7 +148666,8 @@
    "en": "2026-12-07T15:46:16.370440+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/": {
-   "fa": "2026-12-07T23:14:31.290565+00:00"
+   "fa": "2026-12-07T23:14:31.290565+00:00",
+   "en": "2026-12-07T23:14:31.290565+00:00"
   }
  },
  "news_archive": {
@@ -151111,7 +151112,8 @@
    "en": "2026-12-07"
   },
   "3a6324a580f08561": {
-   "fa": "2026-12-07"
+   "fa": "2026-12-07",
+   "en": "2026-12-07"
   }
  },
  "news_title_recent": [
@@ -152210,6 +152212,10 @@
   [
    "3a6324a580f08561",
    "nasa releases first images from nancy grace roman space telescope"
+  ],
+  [
+   "e6cee30aecb31978",
+   "nasa s roman image of orion nebula showcases widespread star birth"
   ]
  ],
  "combo_seen": {
