@@ -148668,6 +148668,9 @@
   "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/": {
    "fa": "2026-12-07T23:14:31.290565+00:00",
    "en": "2026-12-07T23:14:31.290565+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/": {
+   "fa": "2026-12-07T23:14:31.290565+00:00"
   }
  },
  "news_archive": {
@@ -148678,6 +148681,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-07T20:37:09+00:00",
+   "ts": "2026-12-07T23:14:31.290565+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/": {
+   "title": "تصویر رومی ناسا از سحابی جبار تولد گسترده ستاره را به نمایش می گذارد",
+   "summary": "تصویر شکارچی رومن را کاوش کنید تا بیاموزید که چگونه رصدخانه تکه تکه‌ای از پنجره‌های کوچک و با وضوح بالا از تلسکوپ‌های قبلی را بر روی کل سحابی گسترش می‌دهد و بیشتر اکوسیستم کیهانی کارخانه ستاره‌سازی را با جزئیات واضح نشان می‌دهد.",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T20:36:30+00:00",
    "ts": "2026-12-07T23:14:31.290565+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/": {
@@ -150011,15 +150023,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-09T17:36:33+00:00",
    "ts": "2026-11-10T13:37:18.009718+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/": {
-   "title": "APOD: 10 نوامبر 2026 - زحل در پشت ماه",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. زحل پشت",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-10T05:05:00+00:00",
-   "ts": "2026-11-10T08:53:28.369227+00:00"
   }
  },
  "news_title_fp": {
@@ -151114,6 +151117,9 @@
   "3a6324a580f08561": {
    "fa": "2026-12-07",
    "en": "2026-12-07"
+  },
+  "e6cee30aecb31978": {
+   "fa": "2026-12-07"
   }
  },
  "news_title_recent": [
