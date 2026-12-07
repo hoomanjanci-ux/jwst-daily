@@ -148593,9 +148593,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/": {
    "fa": "2026-12-06T09:25:40.252309+00:00",
    "en": "2026-12-06T09:25:40.252309+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/": {
+   "fa": "2026-12-07T08:52:59.226733+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/": {
+   "title": "APOD: 7 دسامبر 2026 - آندرومدا عمیق",
+   "summary": "APOD Science APOD APOD: 2026 7 دسامبر... فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز Deep Andromeda توضیح: چه",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T05:05:00+00:00",
+   "ts": "2026-12-07T08:52:59.226733+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/": {
    "title": "APOD: 6 دسامبر 2026: پارکر: صداهای باد خورشیدی",
    "summary": "APOD Science APOD APOD: 2026 6 دسامبر: Parker:… فهرست مطالب ارسالی بایگانی APOD امروز جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده این",
@@ -149936,15 +149948,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-10T01:05:48+00:00",
    "ts": "2026-11-10T02:53:19.473872+00:00"
-  },
-  "https://science.nasa.gov/blog/rubies-on-mars/": {
-   "title": "یاقوت در مریخ؟",
-   "summary": "نوشته شده توسط راجر سی وینز، محقق اصلی SuperCam برای مریخ نورد استقامت ناسا در دانشگاه پردو در 4 نوامبر 2026، اکتشاف در مریخ غیرمنتظره را نشان می دهد. Perseverance مجهز به مجموعه ای فوق العاده از ابزار برای مطالعه رکورد سنگ این سیاره باستانی است. هر دو PIXL و SuperCam دارای قابلیت های عالی برای تشخیص انواع مختلف هستند",
-   "link": "https://science.nasa.gov/blog/rubies-on-mars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T22:27:12+00:00",
-   "ts": "2026-11-10T00:59:30.369890+00:00"
   }
  },
  "news_title_fp": {
@@ -151027,6 +151030,9 @@
   "1457cbaa3ab2c776": {
    "fa": "2026-12-06",
    "en": "2026-12-06"
+  },
+  "b09333073c0a8749": {
+   "fa": "2026-12-07"
   }
  },
  "news_title_recent": [
