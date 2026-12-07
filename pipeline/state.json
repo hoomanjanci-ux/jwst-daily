@@ -157707,7 +157707,7 @@
    "end": "2026-12-07T09:30:00.000Z",
    "status": "waiting",
    "product": null,
-   "note": null,
+   "note": "no approved paired reserve",
    "sender": "cloudflare"
   },
   "2026-12-07/09": {
