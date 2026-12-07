@@ -148677,9 +148677,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/": {
    "fa": "2026-12-07T08:52:59.226733+00:00",
    "en": "2026-12-07T08:52:59.226733+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/": {
+   "fa": "2026-12-07T15:46:16.370440+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/": {
+   "title": "جایزه هلیوفیزیک ناسا",
+   "summary": "جایزه هلیوفیزیک ناسا دستاوردهای تحقیقاتی اخیر در هلیوفیزیک را به رسمیت می شناسد و توسعه مداوم آنها را تسریع می بخشد. جایزه افتتاحیه از محققان دعوت می کند تا پیشرفت های قابل توجهی را در سه مسیر نشان دهند. جایزه: 1.5 میلیون دلار جوایز نقدی برنامه ریزی شده پیش ثبت نام تاریخ باز: 7 دسامبر 2026 تاریخ باز ارسال: 19 ژانویه 2027 مهلت ارسال: 5 مارس 2027 برای اطلاعات بیشتر",
+   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T15:19:57+00:00",
+   "ts": "2026-12-07T15:46:16.370440+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/": {
    "title": "APOD: 7 دسامبر 2026 - آندرومدا عمیق",
    "summary": "APOD Science APOD APOD: 2026 7 دسامبر... فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز Deep Andromeda توضیح: چه",
@@ -150020,15 +150032,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-10T01:07:45+00:00",
    "ts": "2026-11-10T02:53:19.473872+00:00"
-  },
-  "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/": {
-   "title": "وبلاگ کنجکاوی، Sols 5050-5055: این نازکا است، چهل و نهمین سوراخ حفاری ما",
-   "summary": "نوشته شده توسط سوزان پی. شونتزر، استاد کانی‌شناسی سیاره‌ای در دانشگاه آزاد، انگلستان. تاریخ برنامه‌ریزی زمین: جمعه، ۲۳ اکتبر ۲۰۲۶. همانطور که خوانندگان همیشگی این وبلاگ می‌دانند، ما به منطقه‌ای که در آن اجزای دیسک‌شکلی در سنگ‌ها پیدا کردیم، بازگشتیم که آنها را به عنوان کریستال‌های بالقوه تفسیر کردیم. اگر واقعاً کریستال باشند، و",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-10T01:05:48+00:00",
-   "ts": "2026-11-10T02:53:19.473872+00:00"
   }
  },
  "news_title_fp": {
@@ -151115,6 +151118,9 @@
   "b09333073c0a8749": {
    "fa": "2026-12-07",
    "en": "2026-12-07"
+  },
+  "64bb489898f82e28": {
+   "fa": "2026-12-07"
   }
  },
  "news_title_recent": [
