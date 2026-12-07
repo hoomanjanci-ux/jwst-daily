@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T23:33:35.789Z",
+ "generated_utc": "2026-12-07T23:54:43.328Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3391,6 +3391,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-137k874",
+   "title": "NASA’s Roman Space Telescope First Images Revealed",
+   "title_fa": null,
+   "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-07T23:12:16.000Z"
+  },
+  {
    "slug": "nasa-kpr2d2",
    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
    "title_fa": "ناسا اولین تصاویر را از تلسکوپ فضایی روم نانسی گریس منتشر کرد",
@@ -3506,18 +3518,6 @@
    "summary_fa": null,
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005696/tiegcmSats_11-18-2026a_ThermosphereWithSatellites_sunFX.03640_thumb.jpg?w=1024&h=576&fit=clip",
    "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-07T17:00:00.000Z"
-  },
-  {
-   "slug": "science-1f16chw",
-   "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-   "title_fa": null,
-   "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005695/tiegcm_11-17-2026a_MagnetoThermoIono_sunFX.01500_thumb.jpg?w=1024&h=576&fit=clip",
-   "link": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-07T17:00:00.000Z"
