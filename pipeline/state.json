@@ -110027,7 +110027,7 @@
   },
   "jw10790002001_06201_00004_nrca4_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "score": 28.94,
    "analyzed_utc": "2026-11-22T10:34:38.795775+00:00",
    "analysis": "analyses/2026/11/22/jw10790002001_06201_00004_nrca4_i2d.fits.json",
@@ -110047,7 +110047,61 @@
    "combo": "|NIRCAM|F150W2",
    "sha256": "fce62cda987787a0b0576ea3fa86cd4aa65eb601d85ad718c69a6a8da78ee83b",
    "bytes": 118704960,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.4699,
+      "brightness": 0.3202,
+      "range": 1.0,
+      "roi": 0.2894,
+      "score": 68.54
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 7690,
+      "brightest_quadrant_percent": 34.863,
+      "width": 2058,
+      "height": 2058,
+      "sample_stride": 3,
+      "sample_count": 463088,
+      "finite_fraction": 0.984046,
+      "median": 0.166411891579628,
+      "robust_scatter": 0.02773028104305267,
+      "above_5scatter_percent": 1.6606,
+      "p99_above_median_scatter": 10.278,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.4699,
+      "brightness": 0.3202,
+      "range": 1.0,
+      "roi": 0.2894,
+      "score": 68.54
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 7690,
+      "brightest_quadrant_percent": 34.863,
+      "width": 2058,
+      "height": 2058,
+      "sample_stride": 3,
+      "sample_count": 463088,
+      "finite_fraction": 0.984046,
+      "median": 0.166411891579628,
+      "robust_scatter": 0.02773028104305267,
+      "above_5scatter_percent": 1.6606,
+      "p99_above_median_scatter": 10.278,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-07T09:08:00.773150+00:00"
   },
   "jw10790005001_08201_00004_nrca1_i2d.fits": {
    "channels": {
@@ -146059,6 +146113,12 @@
   "jw10790207001_05201_00003_nrca3_rate.fits": {
    "channels": {},
    "status": "legacy_v01"
+  },
+  "jw11079002001_04107_00009_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw11079002001_04107_00009_nrca4_rate.fits": {
+   "channels": {}
   }
  },
  "runs": [
@@ -157776,7 +157836,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-07T08:21:03.597605+00:00",
+ "paired_prepare_attempt_utc": "2026-12-07T09:06:03.278188+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
