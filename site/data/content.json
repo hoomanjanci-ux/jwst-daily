@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T05:51:20.690Z",
+ "generated_utc": "2026-12-07T06:11:09.840Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3340,6 +3340,18 @@
  ],
  "news": [
   {
+   "slug": "science-cvd9xw",
+   "title": "APOD: 2026 December 7 – Deep Andromeda",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-07T05:05:00.000Z"
+  },
+  {
    "slug": "science-2l5do2",
    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
    "title_fa": "APOD: 6 دسامبر 2026: پارکر: صداهای باد خورشیدی",
@@ -3446,18 +3458,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-04T00:28:26.000Z"
-  },
-  {
-   "slug": "nasa-dnx85p",
-   "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-   "title_fa": "لوری گلیز، رئیس پرواز فضایی انسانی ناسا پس از 19 سال بازنشسته می شود",
-   "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-   "summary_fa": "دکتر لوری گلیز، معاون مدیر اداره ماموریت پروازهای فضایی انسانی (HSMD) در مقر ناسا در واشنگتن، از روز پنجشنبه، 31 دسامبر، بازنشسته خواهد شد. او بیش از 19 سال در آژانس خدمت کرده است. گلیز تلاش‌های ناسا برای پروازهای فضایی انسانی را در یک زمان مهم برای کشور رهبری کرد، زیرا ناسا آمریکایی‌ها را به محیط ماه بازگرداند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122",
-   "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-03T21:14:28.000Z"
   },
   {
    "slug": "science-4ch5fs",
