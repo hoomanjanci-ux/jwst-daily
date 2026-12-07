@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T17:34:18.733Z",
+ "generated_utc": "2026-12-07T18:23:27.686Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3391,6 +3391,30 @@
  ],
  "news": [
   {
+   "slug": "science-6lhevl",
+   "title": "Satellites in the Thermosphere",
+   "title_fa": null,
+   "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005696/tiegcmSats_11-18-2026a_ThermosphereWithSatellites_sunFX.03640_thumb.jpg?w=1024&h=576&fit=clip",
+   "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-07T17:00:00.000Z"
+  },
+  {
+   "slug": "science-1f16chw",
+   "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+   "title_fa": null,
+   "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005695/tiegcm_11-17-2026a_MagnetoThermoIono_sunFX.01500_thumb.jpg?w=1024&h=576&fit=clip",
+   "link": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-07T17:00:00.000Z"
+  },
+  {
    "slug": "nasa-19vo5l8",
    "title": "NASA Heliophysics Prize",
    "title_fa": "جایزه هلیوفیزیک ناسا",
@@ -3485,30 +3509,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-04T15:22:27.000Z"
-  },
-  {
-   "slug": "nasa-3h8efr",
-   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-   "title_fa": "داوطلبان ناسا آرتمیس دوم را ردیابی کردند، می تواند به ماموریت های آینده کمک کند",
-   "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-   "summary_fa": "در حالی که ناسا برای ماموریت های آتی آرتمیس و حضور پایدار انسان در ماه آماده می شود، این آژانس در حال ارزیابی راه های جدیدی برای گسترش قابلیت هایی است که فضاپیماها را به زمین متصل می کند. تجزیه و تحلیل داده‌های جمع‌آوری‌شده در طول کمپین ردیابی داوطلبانه Artemis II نشان می‌دهد که سازمان‌ها در سراسر جهان می‌توانند با موفقیت فضاپیماهای خدمه را که به فراسوی سفر می‌کنند ردیابی کنند.",
-   "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-04T15:01:22.000Z"
-  },
-  {
-   "slug": "science-1jjoo0e",
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "title_fa": "APOD: 4 دسامبر 2026 - بخش شمالی عطارد از دیدگاه BepiColombo",
-   "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 4 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز عطارد شمالی از",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-04T05:05:00.000Z"
   },
   {
    "slug": "science-fiel6p",
