@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T19:35:59.217Z",
+ "generated_utc": "2026-12-07T19:54:30.299Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3390,6 +3390,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "nasa-oivc8i",
+   "title": "Crew Uses Microgravity to Improve Wound and Muscle Treatments",
+   "title_fa": null,
+   "summary": "Expedition 75 began the week researching wound healing techniques and treatments for muscle conditions in weightlessness to observe biomedical phenomena difficult or impossible to achieve in Earth’s gravity. The International Space Station residents also installed a high-powered camera and tested a crew-worn robotics suit.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0266145.jpg?w=1365",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-07T19:26:19.000Z"
+  },
   {
    "slug": "science-6lhevl",
    "title": "Satellites in the Thermosphere",
