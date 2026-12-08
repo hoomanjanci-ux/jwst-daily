@@ -157996,7 +157996,7 @@
   "2026-12-08/09": {
    "start": "2026-12-08T05:30:00.000Z",
    "end": "2026-12-08T06:30:00.000Z",
-   "status": "waiting",
+   "status": "missed",
    "product": null,
    "note": "no approved paired reserve",
    "sender": "cloudflare"
@@ -158032,7 +158032,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-08T05:51:04.041736+00:00",
+ "paired_prepare_attempt_utc": "2026-12-08T07:31:05.916262+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
