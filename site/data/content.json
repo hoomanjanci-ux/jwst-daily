@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T20:48:28.464Z",
+ "generated_utc": "2026-12-08T21:05:27.060Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3425,6 +3425,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-1n1bndk",
+   "title": "NASA Selects First Vendors for Space Weather Constellation",
+   "title_fa": null,
+   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+   "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-08T21:00:31.000Z"
+  },
+  {
+   "slug": "nasa-1phfs2",
+   "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
+   "title_fa": null,
+   "summary": "Research operations exploring wound healing techniques and lunar habitat construction topped the schedule aboard the International Space Station on Tuesday. The Expedition 75 residents also wore virtual reality goggles and blood pressure cuffs for a pair of studies investigating how living and working in weightlessness is affecting their bodies.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2024/09/iss071e608978.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-08T20:41:30.000Z"
+  },
+  {
    "slug": "science-74ese7",
    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
    "title_fa": "استقامت ناسا از دامنه‌های لایه‌بندی «دره آوازخوان» می‌بیند",
@@ -3533,18 +3557,6 @@
    "date_utc": "2026-12-08T17:46:07.000Z"
   },
   {
-   "slug": "science-1nmvhkr",
-   "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
-   "title_fa": null,
-   "summary": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall. On the far right-hand side of the panorama is a separate butte nicknamed “Cordillera” separated by the […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26807/PIA26807.png?w=1536&h=1536&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T17:45:19.000Z"
-  },
-  {
    "slug": "nasa-nm93yn",
    "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids",
    "title_fa": null,
@@ -3615,18 +3627,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-03T21:03:28.000Z"
-  },
-  {
-   "slug": "nasa-1uwlvti",
-   "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
-   "title_fa": "خدمه مطالعات پزشکی برای عضله و درمان سرطان جدید، بینش",
-   "summary": "The Expedition 75 crew members have begun new medicine experiments recently delivered aboard a U.S. cargo spacecraft to advance human health. Meanwhile, the International Space Station residents are also keeping up Earth observations, maintaining electronics systems, and continuing more cargo transfers. Muscle health, pharmaceuticals, and cancer research filled the science schedule aboard the orbital outpost […]",
-   "summary_fa": "اعضای خدمه Expedition 75 آزمایش های پزشکی جدیدی را که اخیراً روی یک فضاپیمای باری ایالات متحده برای ارتقای سلامت انسان تحویل داده شده اند، آغاز کرده اند. در همین حال، ساکنان ایستگاه فضایی بین‌المللی نیز مشاهدات زمین، حفظ سیستم‌های الکترونیکی و ادامه انتقال محموله‌های بیشتر را ادامه می‌دهند. تحقیقات سلامت عضلانی، داروسازی و سرطان، برنامه علمی را بر روی پاسگاه مداری پر کرد.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0278147/iss075e0278147~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-03T19:00:01.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
