@@ -148804,9 +148804,21 @@
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/": {
    "fa": "2026-12-08T08:31:15.683526+00:00",
    "en": "2026-12-08T08:31:15.683526+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/": {
+   "fa": "2026-12-08T15:06:22.198280+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/": {
+   "title": "APOD: 8 دسامبر 2026 - مجموعه سحابی کارینا از تلسکوپ فضایی رومی",
+   "summary": "APOD Science APOD APOD: 2026 8 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز مجموعه سحابی کارینا",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T08:16:43+00:00",
+   "ts": "2026-12-08T15:06:22.198280+00:00"
+  },
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/": {
    "title": "رومن ناسا با موفقیت درخشش ستاره نزدیک بتا کارینا را پوشانده است",
    "summary": "نمایشی از قدرت سرکوب نور ستارگان را از تلسکوپ فضایی رومی نانسی گریس ناسا ببینید. اخترشناسان با استفاده از ابزار تاج‌نگار، تقریباً تمام نور ستاره نزدیک به بتا کارینا را لغو کردند.",
@@ -150147,15 +150159,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-11T14:00:00+00:00",
    "ts": "2026-11-11T16:20:47.401384+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/": {
-   "title": "APOD: 11 نوامبر 2026 - NGC 4449: کهکشان کوچک، برخورد بزرگ",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. NGC 4449:",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-11T05:05:00+00:00",
-   "ts": "2026-11-11T07:51:08.720548+00:00"
   }
  },
  "news_title_fp": {
@@ -151278,6 +151281,9 @@
   "5e625bacda0068ad": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "6f8bf767c3e9e33c": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
