@@ -146138,33 +146138,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-07T12:30:59.874167+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-07T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-07T12:32:36.546058+00:00"
-  },
-  {
    "started_utc": "2026-12-07T12:51:00.833576+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147525,6 +147498,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-08T03:34:36.322648+00:00"
+  },
+  {
+   "started_utc": "2026-12-08T04:20:59.858469+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-08T09:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+     "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+     "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+    ],
+    "mode": "fresh (9 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-08T04:21:28.675940+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -148686,7 +148697,8 @@
    "en": "2026-12-08T04:21:03.388108+00:00"
   },
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/": {
-   "fa": "2026-12-08T04:21:03.388108+00:00"
+   "fa": "2026-12-08T04:21:03.388108+00:00",
+   "en": "2026-12-08T04:21:03.388108+00:00"
   }
  },
  "news_archive": {
@@ -151143,7 +151155,8 @@
    "en": "2026-12-08"
   },
   "ba111bbbaee7d927": {
-   "fa": "2026-12-08"
+   "fa": "2026-12-08",
+   "en": "2026-12-08"
   }
  },
  "news_title_recent": [
