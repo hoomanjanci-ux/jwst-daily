@@ -148684,6 +148684,9 @@
   "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
    "fa": "2026-12-08T04:21:03.388108+00:00",
    "en": "2026-12-08T04:21:03.388108+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/": {
+   "fa": "2026-12-08T04:21:03.388108+00:00"
   }
  },
  "news_archive": {
@@ -148694,6 +148697,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-07T23:12:16+00:00",
+   "ts": "2026-12-08T04:21:03.388108+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/": {
+   "title": "رومن ناسا قلب راه شیری، خانه سیاه چاله هیولا را آشکار می کند",
+   "summary": "تصویر جدیدی از تلسکوپ فضایی رومی نانسی گریس ناسا، بخش بزرگی از نوار راه شیری را به نمایش می گذارد، نمای لبه ای ما از کهکشان مارپیچی خودمان. موزاییکی که دوشنبه منتشر شد، تصویری از فیلم‌های آینده راه شیری است که رومن در جستجوی مجموعه‌ای از سیارات سرگیجه‌آور خواهد ساخت.",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T20:36:13+00:00",
    "ts": "2026-12-08T04:21:03.388108+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/": {
@@ -150027,15 +150039,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-10T16:00:26+00:00",
    "ts": "2026-11-10T17:20:11.620749+00:00"
-  },
-  "https://www.nasa.gov/image-article/chapea-crew-leaves-a-mark/": {
-   "title": "خروج مأموران چپئا پس از ۳۷۸ روز انزوا در شبیه‌ساز مریخ",
-   "summary": "مأموران مأموریت CHAPEA 2، عکس‌هایی را در کنار ردای پا در شن‌های شبیه‌سازی‌شدهٔ مریخ پشت سر گذاشتند. این تیم روز شنبه ۹ آبان، پس از ۳۷۸ روز انزوا، محوطهٔ شبیه‌سازی واقع در مرکز فضایی جانسون هیوستون را ترک کرد.",
-   "link": "https://www.nasa.gov/image-article/chapea-crew-leaves-a-mark/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-10T14:57:55+00:00",
-   "ts": "2026-11-10T17:20:11.620749+00:00"
   }
  },
  "news_title_fp": {
@@ -151138,6 +151141,9 @@
   "963604fb2ef6507d": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "ba111bbbaee7d927": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
