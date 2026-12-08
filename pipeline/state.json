@@ -148818,7 +148818,8 @@
    "en": "2026-12-08T16:28:39.046780+00:00"
   },
   "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/": {
-   "fa": "2026-12-08T20:48:01.289283+00:00"
+   "fa": "2026-12-08T20:48:01.289283+00:00",
+   "en": "2026-12-08T20:48:01.289283+00:00"
   }
  },
  "news_archive": {
@@ -151307,7 +151308,8 @@
    "en": "2026-12-08"
   },
   "09aea9a0ac4899f2": {
-   "fa": "2026-12-08"
+   "fa": "2026-12-08",
+   "en": "2026-12-08"
   }
  },
  "news_title_recent": [
@@ -152450,6 +152452,10 @@
   [
    "09aea9a0ac4899f2",
    "nasa s perseverance views layered slopes of singing canyon"
+  ],
+  [
+   "d9e822413e40991f",
+   "nasa s imap reveals new structures at solar system s edge"
   ]
  ],
  "combo_seen": {
