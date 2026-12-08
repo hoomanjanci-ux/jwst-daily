@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T08:55:07.958Z",
+ "generated_utc": "2026-12-08T09:11:13.821Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3391,6 +3391,18 @@
  ],
  "news": [
   {
+   "slug": "science-xgrt35",
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-08T08:16:43.000Z"
+  },
+  {
    "slug": "nasa-137k874",
    "title": "NASA’s Roman Space Telescope First Images Revealed",
    "title_fa": "اولین تصاویر تلسکوپ فضایی رومی ناسا فاش شد",
@@ -3509,18 +3521,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-07T19:26:19.000Z"
-  },
-  {
-   "slug": "science-6lhevl",
-   "title": "Satellites in the Thermosphere",
-   "title_fa": null,
-   "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005696/tiegcmSats_11-18-2026a_ThermosphereWithSatellites_sunFX.03640_thumb.jpg?w=1024&h=576&fit=clip",
-   "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-07T17:00:00.000Z"
   },
   {
    "slug": "nasa-tpas3h",
