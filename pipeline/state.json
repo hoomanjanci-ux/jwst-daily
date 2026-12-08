@@ -148680,9 +148680,21 @@
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/": {
    "fa": "2026-12-07T23:14:31.290565+00:00",
    "en": "2026-12-07T23:14:31.290565+00:00"
+  },
+  "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
+   "fa": "2026-12-08T04:21:03.388108+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
+   "title": "اولین تصاویر تلسکوپ فضایی رومی ناسا فاش شد",
+   "summary": "جرد آیزاکمن، مدیر ناسا، یکی از اولین تصاویر تلسکوپ فضایی روم نانسی گریس ناسا را ​​در این عکس 7 دسامبر 2026 به مخاطبان اتحادیه ژئوفیزیک آمریکا (AGU) ارائه می کند. تصویر میلیارد پیکسلی سحابی کارینا نشان می‌دهد که رومن چگونه می‌تواند بزرگترین و دقیق‌ترین نماهای صحنه‌های آسمانی را به دست آورد.",
+   "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T23:12:16+00:00",
+   "ts": "2026-12-08T04:21:03.388108+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/": {
    "title": "ناسا اولین تصاویر را از تلسکوپ فضایی روم نانسی گریس منتشر کرد",
    "summary": "هفت نمای جدید از تلسکوپ فضایی روم نانسی گریس ناسا، قدرت بررسی سریع کیهان را با وضوح بالا نشان می‌دهد و فناوری‌های جدیدی را ثابت می‌کند که در نهایت برای تصویربرداری مستقیم از سیارات خارج از منظومه شمسی استفاده می‌شوند. این اولین تصاویر روز دوشنبه در نشست سالانه اتحادیه ژئوفیزیک آمریکا در سانفرانسیسکو رونمایی شد. \"",
@@ -150023,15 +150035,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-10T14:57:55+00:00",
    "ts": "2026-11-10T17:20:11.620749+00:00"
-  },
-  "https://www.nasa.gov/news-release/la-nasa-destina-un-millon-de-dolares-al-reto-estudiantil-base-lunar/": {
-   "title": "نسا یک میلیون دلار به چالش دانشجویی پایه ماه اختصاص داد",
-   "summary": "نازا روز دوشنبه نهم نوامبر ۲۰۲۶ در جریان مراسم MAX POWER در مجموعه بازدیدکنندگان مرکز فضایی کندی در فلوریدا، فراخوان چالش دانشجویی «پایه ماه» را با حمایت مالی یک میلیون دلاری معرفی کرد. این چالش دانشجوان را به طراحی راه‌حل‌هایی برای حضور پایدار بر سطح ماه دعوت می‌کند.",
-   "link": "https://www.nasa.gov/news-release/la-nasa-destina-un-millon-de-dolares-al-reto-estudiantil-base-lunar/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-09T17:36:33+00:00",
-   "ts": "2026-11-10T13:37:18.009718+00:00"
   }
  },
  "news_title_fp": {
@@ -151130,6 +151133,9 @@
   "e6cee30aecb31978": {
    "fa": "2026-12-07",
    "en": "2026-12-07"
+  },
+  "963604fb2ef6507d": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
