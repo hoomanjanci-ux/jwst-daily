@@ -148806,7 +148806,8 @@
    "en": "2026-12-08T08:31:15.683526+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/": {
-   "fa": "2026-12-08T15:06:22.198280+00:00"
+   "fa": "2026-12-08T15:06:22.198280+00:00",
+   "en": "2026-12-08T15:06:22.198280+00:00"
   }
  },
  "news_archive": {
@@ -151283,7 +151284,8 @@
    "en": "2026-12-08"
   },
   "6f8bf767c3e9e33c": {
-   "fa": "2026-12-08"
+   "fa": "2026-12-08",
+   "en": "2026-12-08"
   }
  },
  "news_title_recent": [
@@ -152414,6 +152416,10 @@
   [
    "6f8bf767c3e9e33c",
    "apod 2026 december 8 carina nebula complex from roman space telescope"
+  ],
+  [
+   "b7661d8142a6d363",
+   "nasa s roman sees stellar melting pot in carina nebula complex"
   ]
  ],
  "combo_seen": {
