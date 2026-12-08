@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T20:25:27.887Z",
+ "generated_utc": "2026-12-08T20:45:10.661Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3557,18 +3557,6 @@
    "date_utc": "2026-12-08T17:19:15.000Z"
   },
   {
-   "slug": "science-ni1pqp",
-   "title": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",
-   "title_fa": null,
-   "summary": "NASA engineers are continuing to work on separate technical issues that paused science operations aboard the agency’s 2001 Mars Odyssey orbiter and Perseverance Mars rover. The Odyssey orbiter has come to the end of its mission, while the Perseverance rover has returned to science operations. After running numerous tests, the Odyssey team determined the orbiter’s […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mo/spacecraft-illustrations/PIA04244~medium-ODY-16x9.jpg?w=1280&h=720&fit=clip",
-   "link": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T17:05:20.000Z"
-  },
-  {
    "slug": "nasa-oivc8i",
    "title": "Crew Uses Microgravity to Improve Wound and Muscle Treatments",
    "title_fa": "خدمه از میکروگرانش برای بهبود درمان زخم و عضله استفاده می کنند",
@@ -3627,6 +3615,18 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-03T19:00:01.000Z"
+  },
+  {
+   "slug": "nasa-1g9nbce",
+   "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
+   "title_fa": "تن ها علم و لوازم جدید بسته بندی و فعال شده در ایستگاه",
+   "summary": "Two new cargo spacecraft arrived at the International Space Station within one week of each other replenishing the Expedition 75 crew with nearly nine tons of science and supplies. The seven orbital residents have been busy since Thanksgiving Day unpacking fresh cargo and activating new science experiments.",
+   "summary_fa": "دو فضاپیمای باری جدید در عرض یک هفته از یکدیگر به ایستگاه فضایی بین‌المللی رسیدند و خدمه Expedition 75 را با نزدیک به 9 تن علم و تجهیزات تکمیل کردند. هفت ساکن مدار از روز شکرگزاری مشغول باز کردن محموله‌های تازه و فعال کردن آزمایش‌های علمی جدید بوده‌اند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0281302/iss075e0281302~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-02T20:39:32.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
