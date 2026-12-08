@@ -148703,6 +148703,9 @@
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/": {
    "fa": "2026-12-08T05:16:35.185991+00:00",
    "en": "2026-12-08T05:16:35.185991+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/": {
+   "fa": "2026-12-08T05:16:35.185991+00:00"
   }
  },
  "news_archive": {
@@ -148713,6 +148716,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-07T20:34:40+00:00",
+   "ts": "2026-12-08T05:16:35.185991+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/": {
+   "title": "در تصویر جدید، روم ناسا کهکشان را در شار ثبت می کند",
+   "summary": "در حومه خوشه Fornax، یک کهکشان عضو جدید نشانه هایی از حرکت آشفته به محله کیهانی را در این تصویر رومی نشان می دهد.",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T20:32:40+00:00",
    "ts": "2026-12-08T05:16:35.185991+00:00"
   },
   "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
@@ -150046,15 +150058,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-10T19:31:40+00:00",
    "ts": "2026-11-10T19:58:20.702115+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/": {
-   "title": "ناسا از رسانه ها و عموم مردم دعوت می کند تا به فعالیت های روز یک نوری وویجر 1 بپیوندند",
-   "summary": "وویجر 1 ناسا که نزدیک به 50 سال پیش در سال 1977 پرتاب شد، در روز چهارشنبه، 18 نوامبر، یک روز نوری از زمین، که بیش از 16 میلیارد مایل (25.9 میلیارد کیلومتر) است، سفر خواهد کرد. وویجر 1 دورترین جسم ساخته شده توسط بشر است و هر نوری از زمین 24 ساعت طول می کشد تا به فضاپیما برسد. ناسا برجسته خواهد کرد",
-   "link": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-10T19:22:45+00:00",
-   "ts": "2026-11-10T19:58:20.702115+00:00"
   }
  },
  "news_title_fp": {
@@ -151165,6 +151168,9 @@
   "cde24b4847279808": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "359caf5827bb77cd": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
