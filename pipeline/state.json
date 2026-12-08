@@ -148702,7 +148702,8 @@
    "en": "2026-12-08T05:16:35.185991+00:00"
   },
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/": {
-   "fa": "2026-12-08T08:31:15.683526+00:00"
+   "fa": "2026-12-08T08:31:15.683526+00:00",
+   "en": "2026-12-08T08:31:15.683526+00:00"
   }
  },
  "news_archive": {
@@ -151171,7 +151172,8 @@
    "en": "2026-12-08"
   },
   "3fe0ce30ac0dd296": {
-   "fa": "2026-12-08"
+   "fa": "2026-12-08",
+   "en": "2026-12-08"
   }
  },
  "news_title_recent": [
@@ -152294,6 +152296,10 @@
   [
    "3fe0ce30ac0dd296",
    "nasa s roman successfully masks glare of nearby star beta carinae"
+  ],
+  [
+   "5e625bacda0068ad",
+   "nasa s roman captures oddball stars blinking in large magellanic cloud"
   ]
  ],
  "combo_seen": {
