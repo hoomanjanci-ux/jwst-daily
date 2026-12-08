@@ -148816,9 +148816,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/": {
    "fa": "2026-12-08T16:28:39.046780+00:00",
    "en": "2026-12-08T16:28:39.046780+00:00"
+  },
+  "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/": {
+   "fa": "2026-12-08T20:48:01.289283+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/": {
+   "title": "استقامت ناسا از دامنه‌های لایه‌بندی «دره آوازخوان» می‌بیند",
+   "summary": "شرح مریخ‌نورد Perseverance ناسا این موزاییک را که به سمت شیب‌های لایه‌ای منطقه‌ای به نام \"Singing Canyon\" به تصویر کشیده شده است. نوارهایی از رخنمون‌های صخره‌ای با رنگ روشن و صخره‌ها در سراسر دامنه تپه‌ای که بر فراز شیب پایین‌تری تاریک‌تر و موج‌دار از باد بالا می‌آیند، جایی که یک جفت منحنی از ردپای چرخ‌های Perseverance در پایین سمت چپ قابل مشاهده است. پانوراما از",
+   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T18:04:11+00:00",
+   "ts": "2026-12-08T20:48:01.289283+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/": {
    "title": "خدمه از میکروگرانش برای بهبود درمان زخم و عضله استفاده می کنند",
    "summary": "اکسپدیشن ۷۵ هفته را با تحقیق در مورد تکنیک‌ها و درمان‌های ترمیم زخم برای شرایط عضلانی در شرایط بی‌وزنی آغاز کرد تا پدیده‌های زیست‌پزشکی را مشاهده کند که دستیابی به آنها در گرانش زمین دشوار یا غیرممکن است. ساکنان ایستگاه فضایی بین المللی همچنین یک دوربین پرقدرت نصب کردند و یک لباس رباتیک پوشیده خدمه را آزمایش کردند.",
@@ -150159,15 +150171,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-12T13:00:00+00:00",
    "ts": "2026-11-12T18:16:11.554170+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/": {
-   "title": "APOD: 12 نوامبر 2026 - ماه، زهره و اسپایکا با هم ملاقات می کنند",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. ماه، زهره و",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-12T05:05:00+00:00",
-   "ts": "2026-11-12T08:53:40.675856+00:00"
   }
  },
  "news_title_fp": {
@@ -151302,6 +151305,9 @@
   "8a47a92dd9e2f90d": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "09aea9a0ac4899f2": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
