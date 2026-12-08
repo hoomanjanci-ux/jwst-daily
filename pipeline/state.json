@@ -148701,7 +148701,8 @@
    "en": "2026-12-08T04:21:03.388108+00:00"
   },
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/": {
-   "fa": "2026-12-08T05:16:35.185991+00:00"
+   "fa": "2026-12-08T05:16:35.185991+00:00",
+   "en": "2026-12-08T05:16:35.185991+00:00"
   }
  },
  "news_archive": {
@@ -151162,7 +151163,8 @@
    "en": "2026-12-08"
   },
   "cde24b4847279808": {
-   "fa": "2026-12-08"
+   "fa": "2026-12-08",
+   "en": "2026-12-08"
   }
  },
  "news_title_recent": [
@@ -152277,6 +152279,10 @@
   [
    "cde24b4847279808",
    "nasa s roman reveals cosmic confetti sprinkled in distant galaxy cluster"
+  ],
+  [
+   "359caf5827bb77cd",
+   "in single new image nasa s roman captures galaxy in flux"
   ]
  ],
  "combo_seen": {
