@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T17:25:08.596Z",
+ "generated_utc": "2026-12-08T17:45:09.382Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3425,6 +3425,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-p7icj7",
+   "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+   "title_fa": null,
+   "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-08T17:39:48.000Z"
+  },
+  {
    "slug": "nasa-1uk8k4x",
    "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
    "title_fa": null,
@@ -3519,18 +3531,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-07T20:32:40.000Z"
-  },
-  {
-   "slug": "science-1jxp9h",
-   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-   "title_fa": "رومن ناسا با موفقیت درخشش ستاره نزدیک بتا کارینا را پوشانده است",
-   "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-   "summary_fa": "نمایشی از قدرت سرکوب نور ستارگان را از تلسکوپ فضایی رومی نانسی گریس ناسا ببینید. اخترشناسان با استفاده از ابزار تاج‌نگار، تقریباً تمام نور ستاره نزدیک به بتا کارینا را لغو کردند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150&h=150&fit=clip",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-07T20:31:28.000Z"
   },
   {
    "slug": "nasa-oivc8i",
