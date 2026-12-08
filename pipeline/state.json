@@ -148810,9 +148810,21 @@
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/": {
    "fa": "2026-12-08T15:06:22.198280+00:00",
    "en": "2026-12-08T15:06:22.198280+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/": {
+   "fa": "2026-12-08T16:28:39.046780+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/": {
+   "title": "خدمه از میکروگرانش برای بهبود درمان زخم و عضله استفاده می کنند",
+   "summary": "اکسپدیشن ۷۵ هفته را با تحقیق در مورد تکنیک‌ها و درمان‌های ترمیم زخم برای شرایط عضلانی در شرایط بی‌وزنی آغاز کرد تا پدیده‌های زیست‌پزشکی را مشاهده کند که دستیابی به آنها در گرانش زمین دشوار یا غیرممکن است. ساکنان ایستگاه فضایی بین المللی همچنین یک دوربین پرقدرت نصب کردند و یک لباس رباتیک پوشیده خدمه را آزمایش کردند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-07T19:26:19+00:00",
+   "ts": "2026-12-08T16:28:39.046780+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/": {
    "title": "APOD: 8 دسامبر 2026 - مجموعه سحابی کارینا از تلسکوپ فضایی رومی",
    "summary": "APOD Science APOD APOD: 2026 8 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز مجموعه سحابی کارینا",
@@ -150153,15 +150165,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-12T05:05:00+00:00",
    "ts": "2026-11-12T08:53:40.675856+00:00"
-  },
-  "https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/": {
-   "title": "کنجکاوی عملیات حفاری خود در حفرهٔ «ناکزا» را به پایان رساند",
-   "summary": "مركب کنجکاوی کاوشگر ناسا کارهای حفاری خود را در گودال «ناکزا» روی مریخ به اتمام رسانده است. این منطقه دارای بستر سنگی با بلورهای دیسک‌شکل یا بیضی‌ریزه‌ای است. این گزارش بر اساس وبلاگ کاوش توسط ویلیام فارند، پژوهشگر ارشد مؤسسه علوم فضایی منتشر شده است.",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-12T00:41:35+00:00",
-   "ts": "2026-11-12T03:55:51.812879+00:00"
   }
  },
  "news_title_fp": {
@@ -151292,6 +151295,9 @@
   "b7661d8142a6d363": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "8a47a92dd9e2f90d": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
