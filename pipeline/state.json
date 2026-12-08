@@ -148808,6 +148808,9 @@
   "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/": {
    "fa": "2026-12-08T15:06:22.198280+00:00",
    "en": "2026-12-08T15:06:22.198280+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/": {
+   "fa": "2026-12-08T15:06:22.198280+00:00"
   }
  },
  "news_archive": {
@@ -148818,6 +148821,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-08T08:16:43+00:00",
+   "ts": "2026-12-08T15:06:22.198280+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/": {
+   "title": "رومن ناسا دیگ ذوب ستاره ای را در مجموعه سحابی کارینا می بیند",
+   "summary": "این تصویر میلیارد پیکسلی را که توسط تلسکوپ فضایی روم نانسی گریس ناسا گرفته شده است، کاوش کنید و بخش ستاره‌ای از مجموعه سحابی کارینا را ثبت کنید. رومن این مینی موزاییک با وضوح بالا را تنها در 9 ساعت مونتاژ کرد.",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T20:30:27+00:00",
    "ts": "2026-12-08T15:06:22.198280+00:00"
   },
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/": {
@@ -150151,15 +150163,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-12T00:41:35+00:00",
    "ts": "2026-11-12T03:55:51.812879+00:00"
-  },
-  "https://www.nasa.gov/blogs/quesst/2026/11/11/x-59-test-pilots-veterans-day/": {
-   "title": "تجلیل از خلبانان آزمایشی X-59 ناسا در روز کهنه سربازان",
-   "summary": "خلبانان باتجربه، مهندسان هوافضا و کهنه سربازان ارتش ایالات متحده، خلبانان آزمایشی X-59 ناسا چندین دهه خدمات، تخصص فنی و تجربه پرواز را به ماموریت Quesst آژانس می آورند. خلبانان X-59 ناسا جیم «کلو» لس و نیلز لارسون در نیروی هوایی ایالات متحده خدمت می کردند، در حالی که مایک لیپرت در تفنگداران دریایی ایالات متحده خدمت می کرد. امروز، سه خلبان ادامه می دهند",
-   "link": "https://www.nasa.gov/blogs/quesst/2026/11/11/x-59-test-pilots-veterans-day/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-11T14:00:00+00:00",
-   "ts": "2026-11-11T16:20:47.401384+00:00"
   }
  },
  "news_title_fp": {
@@ -151286,6 +151289,9 @@
   "6f8bf767c3e9e33c": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "b7661d8142a6d363": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
