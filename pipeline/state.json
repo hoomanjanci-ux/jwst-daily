@@ -148699,9 +148699,21 @@
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/": {
    "fa": "2026-12-08T04:21:03.388108+00:00",
    "en": "2026-12-08T04:21:03.388108+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/": {
+   "fa": "2026-12-08T05:16:35.185991+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/": {
+   "title": "رومن ناسا نشان می دهد که کنفتی کیهانی در خوشه کهکشان های دور پاشیده شده است",
+   "summary": "رومن تنها با یک عکس فوری، نمای جدید و فوق العاده غنی از آبل 3128، خوشه ای از کهکشان ها را در فاصله بیش از 800 میلیون سال نوری از ما نشان داد.",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T20:34:40+00:00",
+   "ts": "2026-12-08T05:16:35.185991+00:00"
+  },
   "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
    "title": "اولین تصاویر تلسکوپ فضایی رومی ناسا فاش شد",
    "summary": "جرد آیزاکمن، مدیر ناسا، یکی از اولین تصاویر تلسکوپ فضایی روم نانسی گریس ناسا را ​​در این عکس 7 دسامبر 2026 به مخاطبان اتحادیه ژئوفیزیک آمریکا (AGU) ارائه می کند. تصویر میلیارد پیکسلی سحابی کارینا نشان می‌دهد که رومن چگونه می‌تواند بزرگترین و دقیق‌ترین نماهای صحنه‌های آسمانی را به دست آورد.",
@@ -150042,15 +150054,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-10T19:22:45+00:00",
    "ts": "2026-11-10T19:58:20.702115+00:00"
-  },
-  "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/": {
-   "title": "دانشمندان ناسا نشان دادند امواج گرانشی چگونه می‌توانند جهان‌های تازه‌ای را آشکار کنند",
-   "summary": "رصدخانهٔ لیسا در حال توسعه است و می‌تواند امواج گرانشی، یعنی لرزش‌های ریز فضازمان ناشی از جرم‌های مداری، را آشکار کند. دو پژوهش جدید به رهبری اخترفیزیک‌دانان ناسا نشان می‌دهند این کاوشگر چگونه می‌تواند جمعیت جدیدی از سیاره‌های فراخورشیدی را در سراسر کهکشان ما نمایان سازد.",
-   "link": "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-10T16:00:26+00:00",
-   "ts": "2026-11-10T17:20:11.620749+00:00"
   }
  },
  "news_title_fp": {
@@ -151157,6 +151160,9 @@
   "ba111bbbaee7d927": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "cde24b4847279808": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
