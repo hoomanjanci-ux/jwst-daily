@@ -148700,9 +148700,21 @@
   "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/": {
    "fa": "2026-12-08T05:16:35.185991+00:00",
    "en": "2026-12-08T05:16:35.185991+00:00"
+  },
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/": {
+   "fa": "2026-12-08T08:31:15.683526+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/": {
+   "title": "رومن ناسا با موفقیت درخشش ستاره نزدیک بتا کارینا را پوشانده است",
+   "summary": "نمایشی از قدرت سرکوب نور ستارگان را از تلسکوپ فضایی رومی نانسی گریس ناسا ببینید. اخترشناسان با استفاده از ابزار تاج‌نگار، تقریباً تمام نور ستاره نزدیک به بتا کارینا را لغو کردند.",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-07T20:31:28+00:00",
+   "ts": "2026-12-08T08:31:15.683526+00:00"
+  },
   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/": {
    "title": "رومن ناسا نشان می دهد که کنفتی کیهانی در خوشه کهکشان های دور پاشیده شده است",
    "summary": "رومن تنها با یک عکس فوری، نمای جدید و فوق العاده غنی از آبل 3128، خوشه ای از کهکشان ها را در فاصله بیش از 800 میلیون سال نوری از ما نشان داد.",
@@ -150043,15 +150055,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-10T18:06:33+00:00",
    "ts": "2026-11-10T20:54:40.580022+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/10/microbiology-spacesuits-and-cargo-mission-preps-keep-crew-busy/": {
-   "title": "میکروبیولوژی، مراقبت از لباس‌های فضایی و آماده‌سازی محموله، خدمه ایستگاه را مشغول کرده است",
-   "summary": "خدمه مأموریت اختر ۷۵ در ایستگاه فضایی بین‌المللی روز سه‌شنبه را به فعالیت‌های میکروبیولوژیکی و نگهداری لباس‌های فضایی اختصاص دادند. این فضانوردان همزمان برای دریافت محموله‌های آتی نیز آماده‌سازی‌های لازم را انجام می‌دهند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/10/microbiology-spacesuits-and-cargo-mission-preps-keep-crew-busy/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-10T19:31:40+00:00",
-   "ts": "2026-11-10T19:58:20.702115+00:00"
   }
  },
  "news_title_fp": {
@@ -151166,6 +151169,9 @@
   "359caf5827bb77cd": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "3fe0ce30ac0dd296": {
+   "fa": "2026-12-08"
   }
  },
  "news_title_recent": [
