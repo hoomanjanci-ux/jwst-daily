@@ -148682,7 +148682,8 @@
    "en": "2026-12-07T23:14:31.290565+00:00"
   },
   "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
-   "fa": "2026-12-08T04:21:03.388108+00:00"
+   "fa": "2026-12-08T04:21:03.388108+00:00",
+   "en": "2026-12-08T04:21:03.388108+00:00"
   }
  },
  "news_archive": {
@@ -151135,7 +151136,8 @@
    "en": "2026-12-07"
   },
   "963604fb2ef6507d": {
-   "fa": "2026-12-08"
+   "fa": "2026-12-08",
+   "en": "2026-12-08"
   }
  },
  "news_title_recent": [
@@ -152242,6 +152244,10 @@
   [
    "963604fb2ef6507d",
    "nasa s roman space telescope first images revealed"
+  ],
+  [
+   "ba111bbbaee7d927",
+   "nasa s roman reveals milky way heart home of monster black hole"
   ]
  ],
  "combo_seen": {
