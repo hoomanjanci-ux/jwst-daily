@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T11:49:51.171Z",
+ "generated_utc": "2026-12-09T12:10:10.429Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3459,54 +3459,6 @@
  ],
  "news": [
   {
-   "slug": "science-1ryo830",
-   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-   "title_fa": "APOD: 9 دسامبر 2026 - گایا هزاران سیاره فراخورشیدی بالقوه را کشف کرد",
-   "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 9 دسامبر – Gaia… فهرست ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=1024&h=512&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T05:05:00.000Z"
-  },
-  {
-   "slug": "science-1hgd3ze",
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "title_fa": "به روز رسانی استقامت: وقتی صدای تپش سم را می شنوید، به گورخرها فکر کنید",
-   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
-   "summary_fa": "نوشته شده توسط Hayley O'Vell, Ph.D. دانشجوی دانشگاه پردو تاریخ: 7 دسامبر 2026 در مارس سال جاری، Perseverance نوارهایی را بر روی چندین دانه ریز که بر روی رخنمون \"Arathusa\" در معرض دید قرار گرفتند، کشف کرد. در آن زمان، مریخ نورد در حال بررسی آراتوسا به عنوان بخشی از اکتشاف خود در منطقه وسیع تر \"Lac de Charmes\" بود. با استفاده از میکرو تصویر از راه دور،",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&h=1947&fit=clip",
-   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T02:03:37.000Z"
-  },
-  {
-   "slug": "nasa-17mfi3b",
-   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "title_fa": "ناسا، شریک آژانس فضایی ایتالیا برای ساخت، پرتاب زیستگاه پایگاه ماه",
-   "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
-   "summary_fa": "ناسا با امضای اولین قرارداد مشارکت بزرگ از زمان اعلام پایگاه ماه در اوایل سال جاری، قراردادی را با آژانس فضایی ایتالیا (ASI) برای طراحی و توسعه یک ماژول سکونت در ماه امضا کرد. جرد آیزاکمن، مدیر ناسا و ماریو کوسپیتو، کمیسر ویژه و سفیر ASI در روز فضایی ایتالیا، این توافقنامه را امضا کردند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg?w=2048",
-   "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T22:09:10.000Z"
-  },
-  {
-   "slug": "nasa-1n1bndk",
-   "title": "NASA Selects First Vendors for Space Weather Constellation",
-   "title_fa": "ناسا اولین فروشنده ها را برای صورت فلکی آب و هوای فضایی انتخاب می کند",
-   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
-   "summary_fa": "این آژانس روز سه شنبه اعلام کرد اولین فروشنده هایی که با ماموریت صورت فلکی دینامیک ژئوفضای اصلاح شده ناسا کار می کنند، Rocket Lab و Impulse Space هستند. دو پروژه مکمل به نام شمشیر و سپر اندازه گیری آب و هوای فضایی را در مدار بسیار پایین زمین انجام می دهند و به دانشمندان و ماموران کمک می کند تا جامعه ما را از مضرات آن بهتر محافظت کنند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
-   "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T21:00:31.000Z"
-  },
-  {
    "slug": "nasa-1phfs2",
    "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
    "title_fa": "برنامه تحقیقاتی برتر مطالعات ترمیم زخم و ساخت قمری",
@@ -3517,54 +3469,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-08T20:41:30.000Z"
-  },
-  {
-   "slug": "science-74ese7",
-   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-   "title_fa": "استقامت ناسا از دامنه‌های لایه‌بندی «دره آوازخوان» می‌بیند",
-   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-   "summary_fa": "شرح مریخ‌نورد Perseverance ناسا این موزاییک را که به سمت شیب‌های لایه‌ای منطقه‌ای به نام \"Singing Canyon\" به تصویر کشیده شده است. نوارهایی از رخنمون‌های صخره‌ای با رنگ روشن و صخره‌ها در سراسر دامنه تپه‌ای که بر فراز شیب پایین‌تری تاریک‌تر و موج‌دار از باد بالا می‌آیند، جایی که یک جفت منحنی از ردپای چرخ‌های Perseverance در پایین سمت چپ قابل مشاهده است. پانوراما از",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&h=1536&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T18:04:11.000Z"
-  },
-  {
-   "slug": "science-2hdgif",
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "title_fa": "IMAP ناسا ساختارهای جدیدی را در لبه منظومه شمسی نشان می دهد",
-   "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
-   "summary_fa": "خلاصه نتایج شش ماه اول مأموریت IMAP (کاوشگر نقشه برداری و شتاب بین ستاره ای) ناسا ساختارها و جزئیات جدیدی را در مورد شکل هلیوسفر نشان می دهد - حباب غول پیکر جوراب بادی شکل که توسط خورشید ایجاد شده و از منظومه شمسی ما در برابر تشعشعات مخرب DNA و ذراتی که کیهان را پر می کند محافظت می کند. ماموریت IMAP در حال ارائه است",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&h=1080&fit=clip",
-   "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T18:00:51.000Z"
-  },
-  {
-   "slug": "science-1ufy9yl",
-   "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-   "title_fa": "استقامت ناسا به منطقه بولدر پراکنده «ایدوبی» می نگرد",
-   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
-   "summary_fa": "شرح مریخ نورد Perseverance ناسا این موزاییک را که به سمت یک منطقه صخره ای به نام \"Idubi\" نامیده می شود، ثبت کرده است. این کامپوزیت با استفاده از 88 تصویر که توسط ابزار Mastcam-Z مریخ نورد در 5 فوریه 2026، 1764مین روز مریخی یا همان روز ماموریت گرفته شده است، تولید شد. این یک نسخه با رنگ پیشرفته است که نوارهای رنگی آن برای بهبود کنتراست بصری پردازش شده است",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png?w=1280&h=238&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T17:50:34.000Z"
-  },
-  {
-   "slug": "science-ecwllk",
-   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-   "title_fa": "پرسیورنس از «مافوتینی» (Mafotini) برشا ناشی از برخورد، نمای نزدیک گرفت",
-   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
-   "summary_fa": "شرح مریخ نورد استقامت ناسا این نمای نزدیک از یک هدف صخره ای با نام مستعار \"مافوتینی\" را در 4 اکتبر 2026، 1999مین روز مریخی یا همان روز ماموریت، ثبت کرد. این تصویر توسط دوربین WATSON (حسگر توپوگرافی زاویه باز برای عملیات و مهندسی) گرفته شده است که بر روی برجک در انتهای 7 فوت طول مریخ نورد نصب شده است.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&h=1221&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T17:49:50.000Z"
   },
   {
    "slug": "nasa-nm93yn",
