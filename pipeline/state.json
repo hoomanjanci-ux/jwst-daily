@@ -148826,6 +148826,9 @@
   "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/": {
    "fa": "2026-12-09T01:29:02.054975+00:00",
    "en": "2026-12-09T01:29:02.054975+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/": {
+   "fa": "2026-12-09T01:29:02.054975+00:00"
   }
  },
  "news_archive": {
@@ -148836,6 +148839,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-08T22:09:10+00:00",
+   "ts": "2026-12-09T01:29:02.054975+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/": {
+   "title": "ناسا اولین فروشنده ها را برای صورت فلکی آب و هوای فضایی انتخاب می کند",
+   "summary": "این آژانس روز سه شنبه اعلام کرد اولین فروشنده هایی که با ماموریت صورت فلکی دینامیک ژئوفضای اصلاح شده ناسا کار می کنند، Rocket Lab و Impulse Space هستند. دو پروژه مکمل به نام شمشیر و سپر اندازه گیری آب و هوای فضایی را در مدار بسیار پایین زمین انجام می دهند و به دانشمندان و ماموران کمک می کند تا جامعه ما را از مضرات آن بهتر محافظت کنند.",
+   "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T21:00:31+00:00",
    "ts": "2026-12-09T01:29:02.054975+00:00"
   },
   "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/": {
@@ -150169,15 +150181,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-12T20:10:02+00:00",
    "ts": "2026-11-12T20:57:10.668769+00:00"
-  },
-  "https://www.nasa.gov/image-article/heart-in-the-sky-at-nasa-kennedy/": {
-   "title": "قلب در آسمان نزد ناسا",
-   "summary": "هواپیماهای نمایشی نیروی هوایی آمریکا دوشنبه هشتم نوامبر ۲۰۲۶ در آسمان مرکز فضایی کندی فلوریدا، ردی دودبه شکل قلب پشت سر گذاشتند. این نماز حین مانور پروازی نزدیک ساختمان مونتاژ وسیله نقلیه و در جریان نمایشگاه هوا و فضا مَکس پاور انجام شد. مَکس پاور جشنواره‌ای هوافضایی است که گذشته، حال و آیندهٔ پرواز را گرامی می‌دارد.",
-   "link": "https://www.nasa.gov/image-article/heart-in-the-sky-at-nasa-kennedy/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-12T19:12:49+00:00",
-   "ts": "2026-11-12T20:57:10.668769+00:00"
   }
  },
  "news_title_fp": {
@@ -151324,6 +151327,9 @@
   "18369cffbe06629b": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "3ce221f2ad692a5a": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
