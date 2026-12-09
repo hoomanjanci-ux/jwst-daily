@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T18:18:14.428Z",
+ "generated_utc": "2026-12-09T18:26:09.301Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3507,6 +3507,18 @@
    "date_utc": "2026-12-09T17:28:00.000Z"
   },
   {
+   "slug": "science-1j8dtf7",
+   "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
+   "title_fa": null,
+   "summary": "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun. The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and built, on Dec. 5, transmitting a beacon tone indicating that its systems were operating normally. Zooming around the […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/psp/ParkerOrbit30.jpg?w=1511&h=934&fit=clip",
+   "link": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-09T17:01:29.000Z"
+  },
+  {
    "slug": "science-kcz1t7",
    "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
    "title_fa": "Nature’s 10: ده نفر که علم را در سال 2026 شکل دادند",
@@ -3637,18 +3649,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-04T19:56:41.000Z"
-  },
-  {
-   "slug": "science-fiel6p",
-   "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
-   "title_fa": "ناسا اروپا Clipper کمک گرانشی زمین را با موفقیت کامل کرد",
-   "summary": "At 3:14 p.m. EST on Thursday, Dec. 3, NASA’s Europa Clipper swung by Earth at an altitude of only 2,006 miles (3,228 kilometers). The spacecraft is in good shape, operating normally, and on track for Jupiter’s moon Europa, where it will arrive in 2030. Scientists took advantage of the opportunity to calibrate the spacecraft’s suite […]",
-   "summary_fa": "در ساعت 15:14 در روز سه‌شنبه، 3 دسامبر، در EST، ناسا اروپا Clipper در ارتفاع تنها 2006 مایل (3228 کیلومتر) کنار زمین حرکت کرد. این فضاپیما در وضعیت خوبی قرار دارد، به طور عادی کار می کند و در مسیر قمر مشتری یعنی اروپا قرار دارد، جایی که در سال 2030 به آنجا خواهد رسید. دانشمندان از این فرصت برای کالیبره کردن مجموعه فضاپیما استفاده کردند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1470&h=827&fit=clip",
-   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-04T00:28:26.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
