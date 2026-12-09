@@ -148928,9 +148928,21 @@
   "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/": {
    "fa": "2026-12-09T16:18:37.044575+00:00",
    "en": "2026-12-09T16:18:37.044575+00:00"
+  },
+  "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/": {
+   "fa": "2026-12-09T17:01:56.887404+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/": {
+   "title": "Nature’s 10: ده نفر که علم را در سال 2026 شکل دادند",
+   "summary": "جایزه: Nature’s 10 هر ساله از ده نفری که در سال قبل علم را شکل دادند، تقدیر می کند. اعطا شده به: کلسی یانگ، مدیر علوم قمری آرتمیس دوم، مرکز پرواز فضایی گودارد ناسا در گرین‌بلت، مریلند. یانگ روی ادغام علم با پروازهای فضایی انسانی با تمرکز بر سوالات علمی، ابزارها و ابزارها و مفاهیم عملیاتی که این امکان را فراهم می کند، کار می کند.",
+   "link": "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-09T15:50:24+00:00",
+   "ts": "2026-12-09T17:01:56.887404+00:00"
+  },
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/": {
    "title": "ناسا فصل بالون های قطب جنوب 2026-2027 را آغاز می کند",
    "summary": "محموله بالون علمی EXCITE (تلسکوپ فروسرخ اقلیم EXoplanet) ناسا قبل از پرواز چند روزه از قطب جنوب به عنوان بخشی از کمپین بالون طولانی مدت آژانس که از 1 نوامبر آغاز شد، بررسی آمادگی خود را پشت سر گذاشت. ماموریت EXCITE برای مطالعه جو سیارات فراخورشیدی یا جهان های ما طراحی شده است. پرواز اکنون در انتظار است",
@@ -150271,15 +150283,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-16T18:31:57+00:00",
    "ts": "2026-11-16T22:20:46.775965+00:00"
-  },
-  "https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/": {
-   "title": "ماهوارهٔ Sentinel-6B به مدار زمین پیوست",
-   "summary": "ماهوارهٔ Sentinel-6B هم‌اکنون در مدار زمین قرار دارد و مأموریت سنجش ارتفاع سطح دریا را بر عهده خواهد داشت. این ماهواره به عنوان نقطهٔ مرجع برای سایر مأموریت‌های فضایی در مطالعهٔ تغییرات سطح اقیانوس‌ها عمل می‌کند.",
-   "link": "https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-16T18:52:32+00:00",
-   "ts": "2026-11-16T20:13:11.203034+00:00"
   }
  },
  "news_title_fp": {
@@ -151470,6 +151473,9 @@
   "457f07b98eaa3ae2": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "235471c519fc8d93": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
