@@ -148812,6 +148812,9 @@
   "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/": {
    "fa": "2026-12-09T02:46:56.291216+00:00",
    "en": "2026-12-09T02:46:56.291216+00:00"
+  },
+  "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/": {
+   "fa": "2026-12-09T02:46:56.291216+00:00"
   }
  },
  "news_archive": {
@@ -148822,6 +148825,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-08T17:49:50+00:00",
+   "ts": "2026-12-09T02:46:56.291216+00:00"
+  },
+  "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/": {
+   "title": "نمای نزدیک مریخ‌نورد پرسیورنس از قسمت ساییده شده «پومبه»",
+   "summary": "شرح مریخ‌نورد Perseverance ناسا در 17 اکتبر 2026، 2011مین روز مریخی یا همان روز ماموریت، این نمای نزدیک از یک تکه سایشی سنگ به نام \"Pumbe\" را ثبت کرد. این تصویر توسط دوربین WATSON (حسگر توپوگرافی زاویه باز برای عملیات و مهندسی) گرفته شده است که بر روی برجک در انتهای مریخ نورد نصب شده است.",
+   "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T17:49:08+00:00",
    "ts": "2026-12-09T02:46:56.291216+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/": {
@@ -150155,15 +150167,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-13T16:05:54+00:00",
    "ts": "2026-11-13T17:53:29.973443+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-13-ngc-206-and-the-star-clouds-of-andromeda/": {
-   "title": "APOD: 13 نوامبر 2026 - NGC 206 و ابرهای ستاره ای آندرومدا",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. NGC 206",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-13-ngc-206-and-the-star-clouds-of-andromeda/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-13T05:05:00+00:00",
-   "ts": "2026-11-13T06:11:14.568672+00:00"
   }
  },
  "news_title_fp": {
@@ -151326,6 +151329,9 @@
   "cd9669691affa1c4": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "5de06d939747e7c6": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
