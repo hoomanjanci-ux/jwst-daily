@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T17:27:50.634Z",
+ "generated_utc": "2026-12-09T18:18:14.428Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3459,6 +3459,54 @@
  ],
  "news": [
   {
+   "slug": "nasa-15iaan7",
+   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+   "title_fa": null,
+   "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
+   "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T17:33:54.000Z"
+  },
+  {
+   "slug": "science-vmxmkp",
+   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "title_fa": null,
+   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=1536&h=1536&fit=clip",
+   "link": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T17:30:08.000Z"
+  },
+  {
+   "slug": "science-1fbtwix",
+   "title": "NASA’s Europa Clipper Captures Crescent Earth",
+   "title_fa": null,
+   "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg?w=320&h=180&fit=clip",
+   "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T17:29:13.000Z"
+  },
+  {
+   "slug": "science-15vmvoy",
+   "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+   "title_fa": null,
+   "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png?w=1536&h=900&fit=clip",
+   "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T17:28:00.000Z"
+  },
+  {
    "slug": "science-kcz1t7",
    "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
    "title_fa": "Nature’s 10: ده نفر که علم را در سال 2026 شکل دادند",
@@ -3531,18 +3579,6 @@
    "date_utc": "2026-12-08T22:09:10.000Z"
   },
   {
-   "slug": "nasa-1n1bndk",
-   "title": "NASA Selects First Vendors for Space Weather Constellation",
-   "title_fa": "ناسا اولین فروشنده ها را برای صورت فلکی آب و هوای فضایی انتخاب می کند",
-   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
-   "summary_fa": "این آژانس روز سه شنبه اعلام کرد اولین فروشنده هایی که با ماموریت صورت فلکی دینامیک ژئوفضای اصلاح شده ناسا کار می کنند، Rocket Lab و Impulse Space هستند. دو پروژه مکمل به نام شمشیر و سپر اندازه گیری آب و هوای فضایی را در مدار بسیار پایین زمین انجام می دهند و به دانشمندان و ماموران کمک می کند تا جامعه ما را از مضرات آن بهتر محافظت کنند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
-   "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T21:00:31.000Z"
-  },
-  {
    "slug": "nasa-1phfs2",
    "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
    "title_fa": "برنامه تحقیقاتی برتر مطالعات ترمیم زخم و ساخت قمری",
@@ -3553,42 +3589,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-08T20:41:30.000Z"
-  },
-  {
-   "slug": "science-74ese7",
-   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-   "title_fa": "استقامت ناسا از دامنه‌های لایه‌بندی «دره آوازخوان» می‌بیند",
-   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-   "summary_fa": "شرح مریخ‌نورد Perseverance ناسا این موزاییک را که به سمت شیب‌های لایه‌ای منطقه‌ای به نام \"Singing Canyon\" به تصویر کشیده شده است. نوارهایی از رخنمون‌های صخره‌ای با رنگ روشن و صخره‌ها در سراسر دامنه تپه‌ای که بر فراز شیب پایین‌تری تاریک‌تر و موج‌دار از باد بالا می‌آیند، جایی که یک جفت منحنی از ردپای چرخ‌های Perseverance در پایین سمت چپ قابل مشاهده است. پانوراما از",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&h=1536&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T18:04:11.000Z"
-  },
-  {
-   "slug": "science-2hdgif",
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "title_fa": "IMAP ناسا ساختارهای جدیدی را در لبه منظومه شمسی نشان می دهد",
-   "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
-   "summary_fa": "خلاصه نتایج شش ماه اول مأموریت IMAP (کاوشگر نقشه برداری و شتاب بین ستاره ای) ناسا ساختارها و جزئیات جدیدی را در مورد شکل هلیوسفر نشان می دهد - حباب غول پیکر جوراب بادی شکل که توسط خورشید ایجاد شده و از منظومه شمسی ما در برابر تشعشعات مخرب DNA و ذراتی که کیهان را پر می کند محافظت می کند. ماموریت IMAP در حال ارائه است",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&h=1080&fit=clip",
-   "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T18:00:51.000Z"
-  },
-  {
-   "slug": "science-1ufy9yl",
-   "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-   "title_fa": "استقامت ناسا به منطقه بولدر پراکنده «ایدوبی» می نگرد",
-   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
-   "summary_fa": "شرح مریخ نورد Perseverance ناسا این موزاییک را که به سمت یک منطقه صخره ای به نام \"Idubi\" نامیده می شود، ثبت کرده است. این کامپوزیت با استفاده از 88 تصویر که توسط ابزار Mastcam-Z مریخ نورد در 5 فوریه 2026، 1764مین روز مریخی یا همان روز ماموریت گرفته شده است، تولید شد. این یک نسخه با رنگ پیشرفته است که نوارهای رنگی آن برای بهبود کنتراست بصری پردازش شده است",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png?w=1280&h=238&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T17:50:34.000Z"
   },
   {
    "slug": "nasa-nm93yn",
