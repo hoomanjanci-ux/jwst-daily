@@ -148808,9 +148808,21 @@
   "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/": {
    "fa": "2026-12-09T02:25:34.924107+00:00",
    "en": "2026-12-09T02:25:34.924107+00:00"
+  },
+  "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/": {
+   "fa": "2026-12-09T02:46:56.291216+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/": {
+   "title": "پرسیورنس از «مافوتینی» (Mafotini) برشا ناشی از برخورد، نمای نزدیک گرفت",
+   "summary": "شرح مریخ نورد استقامت ناسا این نمای نزدیک از یک هدف صخره ای با نام مستعار \"مافوتینی\" را در 4 اکتبر 2026، 1999مین روز مریخی یا همان روز ماموریت، ثبت کرد. این تصویر توسط دوربین WATSON (حسگر توپوگرافی زاویه باز برای عملیات و مهندسی) گرفته شده است که بر روی برجک در انتهای 7 فوت طول مریخ نورد نصب شده است.",
+   "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T17:49:50+00:00",
+   "ts": "2026-12-09T02:46:56.291216+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/": {
    "title": "برنامه تحقیقاتی برتر مطالعات ترمیم زخم و ساخت قمری",
    "summary": "عملیات تحقیقاتی برای بررسی تکنیک‌های ترمیم زخم و ساخت زیستگاه در ماه، روز سه‌شنبه در ایستگاه فضایی بین‌المللی در صدر جدول قرار گرفت. ساکنان اکسپدیشن 75 همچنین برای یک جفت مطالعه در مورد اینکه چگونه زندگی و کار در شرایط بی وزنی بر بدن آنها تأثیر می گذارد از عینک واقعیت مجازی و کاف فشار خون استفاده کردند.",
@@ -150151,15 +150163,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-13T05:05:00+00:00",
    "ts": "2026-11-13T06:11:14.568672+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/12/dragon-science-spacesuits/": {
-   "title": "خدمه اژدها را با علم بسته بندی می کنند و لباس فضایی را تمیز می کنند",
-   "summary": "اکسپدیشن 75 روز پنجشنبه یک شیفت کاری شلوغ داشت که در درجه اول بر بسته بندی یک کشتی باری ایالات متحده برای حرکت آتی و تمیز کردن یک جفت لباس فضایی تمرکز داشت. موضوعات تحقیقاتی روز پنجشنبه در ایستگاه فضایی بین المللی شامل کشاورزی فضایی و ابر هوش بود.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/12/dragon-science-spacesuits/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-12T22:07:49+00:00",
-   "ts": "2026-11-12T22:53:54.311550+00:00"
   }
  },
  "news_title_fp": {
@@ -151318,6 +151321,9 @@
   "c2aba0ad82afffe7": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "cd9669691affa1c4": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
