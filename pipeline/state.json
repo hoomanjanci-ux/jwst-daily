@@ -148822,9 +148822,21 @@
   "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/": {
    "fa": "2026-12-08T20:48:01.289283+00:00",
    "en": "2026-12-08T20:48:01.289283+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/": {
+   "fa": "2026-12-09T01:29:02.054975+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/": {
+   "title": "ناسا، شریک آژانس فضایی ایتالیا برای ساخت، پرتاب زیستگاه پایگاه ماه",
+   "summary": "ناسا با امضای اولین قرارداد مشارکت بزرگ از زمان اعلام پایگاه ماه در اوایل سال جاری، قراردادی را با آژانس فضایی ایتالیا (ASI) برای طراحی و توسعه یک ماژول سکونت در ماه امضا کرد. جرد آیزاکمن، مدیر ناسا و ماریو کوسپیتو، کمیسر ویژه و سفیر ASI در روز فضایی ایتالیا، این توافقنامه را امضا کردند.",
+   "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T22:09:10+00:00",
+   "ts": "2026-12-09T01:29:02.054975+00:00"
+  },
   "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/": {
    "title": "استقامت ناسا از دامنه‌های لایه‌بندی «دره آوازخوان» می‌بیند",
    "summary": "شرح مریخ‌نورد Perseverance ناسا این موزاییک را که به سمت شیب‌های لایه‌ای منطقه‌ای به نام \"Singing Canyon\" به تصویر کشیده شده است. نوارهایی از رخنمون‌های صخره‌ای با رنگ روشن و صخره‌ها در سراسر دامنه تپه‌ای که بر فراز شیب پایین‌تری تاریک‌تر و موج‌دار از باد بالا می‌آیند، جایی که یک جفت منحنی از ردپای چرخ‌های Perseverance در پایین سمت چپ قابل مشاهده است. پانوراما از",
@@ -150165,15 +150177,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-12T19:12:49+00:00",
    "ts": "2026-11-12T20:57:10.668769+00:00"
-  },
-  "https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/": {
-   "title": "هابل ناسا نمونه کیهانی از اهداف را برای رومن ارائه می دهد",
-   "summary": "گالری از لنزهای گرانشی که توسط تلسکوپ فضایی هابل ناسا گرفته شده است، تنوع این پدیده کیهانی را به نمایش می گذارد و زمینه را برای مشاهدات بعدی توسط تلسکوپ فضایی نانسی گریس روم فراهم می کند.",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-12T13:18:40+00:00",
-   "ts": "2026-11-12T18:16:11.554170+00:00"
   }
  },
  "news_title_fp": {
@@ -151316,6 +151319,9 @@
   "d9e822413e40991f": {
    "fa": "2026-12-08",
    "en": "2026-12-08"
+  },
+  "18369cffbe06629b": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [

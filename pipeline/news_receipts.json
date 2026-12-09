@@ -3516,6 +3516,9 @@
   "fa": {
    "status": "sent",
    "message_id": 334
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
