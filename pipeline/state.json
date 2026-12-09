@@ -146272,33 +146272,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-09T01:31:00.595135+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-09T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-09T01:35:07.918983+00:00"
-  },
-  {
    "started_utc": "2026-12-09T01:50:57.320509+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147669,6 +147642,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-09T16:08:27.086945+00:00"
+  },
+  {
+   "started_utc": "2026-12-09T16:18:32.798680+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-10T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+     "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+     "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-09T16:19:06.480611+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -148914,7 +148925,8 @@
    "en": "2026-12-09T16:18:37.044575+00:00"
   },
   "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/": {
-   "fa": "2026-12-09T16:18:37.044575+00:00"
+   "fa": "2026-12-09T16:18:37.044575+00:00",
+   "en": "2026-12-09T16:18:37.044575+00:00"
   }
  },
  "news_archive": {
@@ -151455,7 +151467,8 @@
    "en": "2026-12-09"
   },
   "457f07b98eaa3ae2": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
