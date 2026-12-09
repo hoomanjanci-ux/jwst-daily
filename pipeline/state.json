@@ -148810,7 +148810,8 @@
    "en": "2026-12-09T02:25:34.924107+00:00"
   },
   "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/": {
-   "fa": "2026-12-09T02:46:56.291216+00:00"
+   "fa": "2026-12-09T02:46:56.291216+00:00",
+   "en": "2026-12-09T02:46:56.291216+00:00"
   }
  },
  "news_archive": {
@@ -151323,7 +151324,8 @@
    "en": "2026-12-09"
   },
   "cd9669691affa1c4": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
@@ -152490,6 +152492,10 @@
   [
    "cd9669691affa1c4",
    "perseverance captures close up of mafotini impact breccia"
+  ],
+  [
+   "5de06d939747e7c6",
+   "perseverance s close up of pumbe abrasion patch"
   ]
  ],
  "combo_seen": {
