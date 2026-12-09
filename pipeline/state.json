@@ -148947,6 +148947,9 @@
   "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/": {
    "fa": "2026-12-09T06:04:18.079220+00:00",
    "en": "2026-12-09T06:04:18.079220+00:00"
+  },
+  "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/": {
+   "fa": "2026-12-09T06:04:18.079220+00:00"
   }
  },
  "news_archive": {
@@ -148957,6 +148960,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-09T05:05:00+00:00",
+   "ts": "2026-12-09T06:04:18.079220+00:00"
+  },
+  "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/": {
+   "title": "به روز رسانی استقامت: وقتی صدای تپش سم را می شنوید، به گورخرها فکر کنید",
+   "summary": "نوشته شده توسط Hayley O'Vell, Ph.D. دانشجوی دانشگاه پردو تاریخ: 7 دسامبر 2026 در مارس سال جاری، Perseverance نوارهایی را بر روی چندین دانه ریز که بر روی رخنمون \"Arathusa\" در معرض دید قرار گرفتند، کشف کرد. در آن زمان، مریخ نورد در حال بررسی آراتوسا به عنوان بخشی از اکتشاف خود در منطقه وسیع تر \"Lac de Charmes\" بود. با استفاده از میکرو تصویر از راه دور،",
+   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T02:03:37+00:00",
    "ts": "2026-12-09T06:04:18.079220+00:00"
   },
   "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/": {
@@ -150290,15 +150302,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-13T18:00:58+00:00",
    "ts": "2026-11-13T18:49:20.567129+00:00"
-  },
-  "https://www.nasa.gov/image-article/outbursts-from-a-massive-star/": {
-   "title": "طغیان از یک ستاره عظیم",
-   "summary": "ستاره شناسان با استفاده از رصدخانه پرتو ایکس چاندرا ناسا کشف کرده اند که چه چیزی باعث فوران های مکرر از یک ستاره غول پیکر و ناپایدار واقع در کهکشان شده است که در این تصویر منتشر شده در 9 نوامبر 2026 نشان داده شده است. زمین ستاره شناسان تخمین می زنند",
-   "link": "https://www.nasa.gov/image-article/outbursts-from-a-massive-star/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-13T16:39:33+00:00",
-   "ts": "2026-11-13T17:53:29.973443+00:00"
   }
  },
  "news_title_fp": {
@@ -151469,6 +151472,9 @@
   "0119bd7fd0f2314f": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "95dc5425e57ad993": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
