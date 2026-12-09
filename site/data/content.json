@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T19:27:34.399Z",
+ "generated_utc": "2026-12-09T19:48:07.116Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3459,6 +3459,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-jzhupo",
+   "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+   "title_fa": null,
+   "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?w=1536",
+   "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T19:26:45.000Z"
+  },
+  {
    "slug": "nasa-hsmtxl",
    "title": "A Colorful View from the International Space Station",
    "title_fa": null,
@@ -3589,18 +3601,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-09T05:05:00.000Z"
-  },
-  {
-   "slug": "science-1hgd3ze",
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "title_fa": "به روز رسانی استقامت: وقتی صدای تپش سم را می شنوید، به گورخرها فکر کنید",
-   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
-   "summary_fa": "نوشته شده توسط Hayley O'Vell, Ph.D. دانشجوی دانشگاه پردو تاریخ: 7 دسامبر 2026 در مارس سال جاری، Perseverance نوارهایی را بر روی چندین دانه ریز که بر روی رخنمون \"Arathusa\" در معرض دید قرار گرفتند، کشف کرد. در آن زمان، مریخ نورد در حال بررسی آراتوسا به عنوان بخشی از اکتشاف خود در منطقه وسیع تر \"Lac de Charmes\" بود. با استفاده از میکرو تصویر از راه دور،",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&h=1947&fit=clip",
-   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T02:03:37.000Z"
   },
   {
    "slug": "nasa-1phfs2",
