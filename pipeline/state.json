@@ -148902,7 +148902,8 @@
    "en": "2026-12-09T06:04:18.079220+00:00"
   },
   "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/": {
-   "fa": "2026-12-09T13:45:20.637819+00:00"
+   "fa": "2026-12-09T13:45:20.637819+00:00",
+   "en": "2026-12-09T13:45:20.637819+00:00"
   }
  },
  "news_archive": {
@@ -151431,7 +151432,8 @@
    "en": "2026-12-09"
   },
   "1c4e3150537ad85d": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
@@ -152614,6 +152616,10 @@
   [
    "1c4e3150537ad85d",
    "dark skies dazzling streaks your guide to the 2026 geminids"
+  ],
+  [
+   "e36c0dcec615f022",
+   "nasa s 2001 mars odyssey ceases operations perseverance returns to science"
   ]
  ],
  "combo_seen": {
