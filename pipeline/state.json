@@ -146137,7 +146137,7 @@
   },
   "jw10790213001_05201_00003_nrcalong_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "score": 36.2,
    "analyzed_utc": "2026-12-09T04:25:52.418705+00:00",
    "analysis": "analyses/2026/12/09/jw10790213001_05201_00003_nrcalong_i2d.fits.json",
@@ -146157,7 +146157,61 @@
    "combo": "|NIRCAM|F335M",
    "sha256": "229e09cecf83e984f81ed72d8ca55bcacc7b07278ac2f22c5e7df0affc3fd9c1",
    "bytes": 120257280,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.5954,
+      "brightness": 0.3319,
+      "range": 1.0,
+      "roi": 0.362,
+      "score": 72.32
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 18130,
+      "brightest_quadrant_percent": 32.967,
+      "width": 2075,
+      "height": 2068,
+      "sample_stride": 3,
+      "sample_count": 464598,
+      "finite_fraction": 0.973021,
+      "median": 0.10575219988822937,
+      "robust_scatter": 0.004615059994161129,
+      "above_5scatter_percent": 3.9023,
+      "p99_above_median_scatter": 26.675,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.5954,
+      "brightness": 0.3319,
+      "range": 1.0,
+      "roi": 0.362,
+      "score": 72.32
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 18130,
+      "brightest_quadrant_percent": 32.967,
+      "width": 2075,
+      "height": 2068,
+      "sample_stride": 3,
+      "sample_count": 464598,
+      "finite_fraction": 0.973021,
+      "median": 0.10575219988822937,
+      "robust_scatter": 0.004615059994161129,
+      "above_5scatter_percent": 3.9023,
+      "p99_above_median_scatter": 26.675,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-09T04:27:11.243217+00:00"
   },
   "jw10790213001_05201_00003_nrca2_i2d.fits": {
    "channels": {},
