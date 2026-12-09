@@ -148943,9 +148943,21 @@
   "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/": {
    "fa": "2026-12-09T02:46:56.291216+00:00",
    "en": "2026-12-09T02:46:56.291216+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/": {
+   "fa": "2026-12-09T06:04:18.079220+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/": {
+   "title": "APOD: 9 دسامبر 2026 - گایا هزاران سیاره فراخورشیدی بالقوه را کشف کرد",
+   "summary": "APOD Science APOD APOD: 2026 9 دسامبر – Gaia… فهرست ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T05:05:00+00:00",
+   "ts": "2026-12-09T06:04:18.079220+00:00"
+  },
   "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/": {
    "title": "پرسیورنس از «مافوتینی» (Mafotini) برشا ناشی از برخورد، نمای نزدیک گرفت",
    "summary": "شرح مریخ نورد استقامت ناسا این نمای نزدیک از یک هدف صخره ای با نام مستعار \"مافوتینی\" را در 4 اکتبر 2026، 1999مین روز مریخی یا همان روز ماموریت، ثبت کرد. این تصویر توسط دوربین WATSON (حسگر توپوگرافی زاویه باز برای عملیات و مهندسی) گرفته شده است که بر روی برجک در انتهای 7 فوت طول مریخ نورد نصب شده است.",
@@ -150286,15 +150298,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-13T16:39:33+00:00",
    "ts": "2026-11-13T17:53:29.973443+00:00"
-  },
-  "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/": {
-   "title": "عکس های فضانورد Gemini با الهام از برنامه رصد اولیه زمین",
-   "summary": "فضانوردان James A. Lovell Jr. و Edwin E. \"Buzz\" Aldrin Jr. از 11 تا 15 نوامبر 1966 در Gemini XII، آخرین ماموریت برنامه Gemini ناسا، به دور زمین چرخیدند. خدمه علاوه بر انجام موفقیت آمیز مانورهای قرار ملاقات و پیاده روی فضایی، رویه هایی که برای فرستادن فضانوردان آمریکایی به ماه حیاتی هستند، باعث توسعه",
-   "link": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-13T16:05:54+00:00",
-   "ts": "2026-11-13T17:53:29.973443+00:00"
   }
  },
  "news_title_fp": {
@@ -151461,6 +151464,9 @@
   "5de06d939747e7c6": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "0119bd7fd0f2314f": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
