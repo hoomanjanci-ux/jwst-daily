@@ -148842,7 +148842,8 @@
    "en": "2026-12-09T01:29:02.054975+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/": {
-   "fa": "2026-12-09T02:25:34.924107+00:00"
+   "fa": "2026-12-09T02:25:34.924107+00:00",
+   "en": "2026-12-09T02:25:34.924107+00:00"
   }
  },
  "news_archive": {
@@ -151347,7 +151348,8 @@
    "en": "2026-12-09"
   },
   "5b6bfba434744f27": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
@@ -152506,6 +152508,10 @@
   [
    "5b6bfba434744f27",
    "wound healing and lunar construction studies top research schedule"
+  ],
+  [
+   "c2aba0ad82afffe7",
+   "nasa s perseverance views boulder strewn idubi region"
   ]
  ],
  "combo_seen": {
