@@ -148910,7 +148910,8 @@
    "en": "2026-12-09T13:45:20.637819+00:00"
   },
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/": {
-   "fa": "2026-12-09T16:18:37.044575+00:00"
+   "fa": "2026-12-09T16:18:37.044575+00:00",
+   "en": "2026-12-09T16:18:37.044575+00:00"
   }
  },
  "news_archive": {
@@ -151447,7 +151448,8 @@
    "en": "2026-12-09"
   },
   "b5b0286dc5e5edcd": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
@@ -152638,6 +152640,10 @@
   [
    "b5b0286dc5e5edcd",
    "nasa kicks off 2026 2027 antarctic balloon season"
+  ],
+  [
+   "457f07b98eaa3ae2",
+   "nasa s excite balloon mission ready for antarctic flight"
   ]
  ],
  "combo_seen": {
