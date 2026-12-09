@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T20:28:05.492Z",
+ "generated_utc": "2026-12-09T22:38:03.715Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3459,6 +3459,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-typhxm",
+   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "title_fa": null,
+   "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T21:58:09.000Z"
+  },
+  {
+   "slug": "nasa-1jw1rpt",
+   "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
+   "title_fa": null,
+   "summary": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0301241/iss075e0301241~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-09T20:34:54.000Z"
+  },
+  {
    "slug": "nasa-1diys0n",
    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
    "title_fa": null,
@@ -3469,6 +3493,18 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-09T19:47:42.000Z"
+  },
+  {
+   "slug": "science-1ps1skv",
+   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "title_fa": null,
+   "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T19:46:11.000Z"
   },
   {
    "slug": "nasa-jzhupo",
@@ -3543,18 +3579,6 @@
    "date_utc": "2026-12-09T17:29:13.000Z"
   },
   {
-   "slug": "science-15vmvoy",
-   "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-   "title_fa": null,
-   "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png?w=1536&h=900&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T17:28:00.000Z"
-  },
-  {
    "slug": "science-1j8dtf7",
    "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
    "title_fa": null,
@@ -3589,30 +3613,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-09T15:38:28.000Z"
-  },
-  {
-   "slug": "science-6l8os5",
-   "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-   "title_fa": "ماموریت بالون EXCITE ناسا برای پرواز قطب جنوب آماده است",
-   "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-   "summary_fa": "ماموریت بالون علمی EXCITE ناسا آماده سازی برای پرواز چند روزه از قطب جنوب را به پایان رساند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg?w=1280&h=853&fit=clip",
-   "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T15:37:07.000Z"
-  },
-  {
-   "slug": "science-1ryo830",
-   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-   "title_fa": "APOD: 9 دسامبر 2026 - گایا هزاران سیاره فراخورشیدی بالقوه را کشف کرد",
-   "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 9 دسامبر – Gaia… فهرست ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=1024&h=512&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T05:05:00.000Z"
   },
   {
    "slug": "nasa-1phfs2",
@@ -3661,18 +3661,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-07T19:26:19.000Z"
-  },
-  {
-   "slug": "nasa-tpas3h",
-   "title": "Stem and Muscle Cell Observations on Station Advancing Human Health",
-   "title_fa": "مشاهدات سلول های بنیادی و عضلانی در ایستگاه پیشرفت سلامت انسان",
-   "summary": "Space biology and cargo operations wrapped up the week aboard the International Space Station. Expedition 75 peered at stem and muscle cell samples through specialized microscopes, continued unpacking a pair of cargo spacecraft, and maintained scientific hardware aboard the orbital outpost.",
-   "summary_fa": "بیولوژی فضایی و عملیات محموله هفته را در ایستگاه فضایی بین المللی به پایان رساندند. اکسپدیشن 75 از طریق میکروسکوپ‌های تخصصی به نمونه‌های سلول‌های بنیادی و عضلانی نگاه کرد، به باز کردن بسته‌بندی یک جفت فضاپیمای باری ادامه داد و سخت‌افزار علمی را روی پاسگاه مداری نگهداری کرد.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0281361/iss075e0281361~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-04T19:56:41.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
