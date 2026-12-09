@@ -148900,9 +148900,21 @@
   "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/": {
    "fa": "2026-12-09T06:04:18.079220+00:00",
    "en": "2026-12-09T06:04:18.079220+00:00"
+  },
+  "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/": {
+   "fa": "2026-12-09T13:45:20.637819+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/": {
+   "title": "آسمان تاریک، رگه های خیره کننده: راهنمای شما برای جوزاهای 2026",
+   "summary": "برخی از بارش‌های شهابی از آسمان‌نگاران چیزهای زیادی می‌پرسند: زنگ هشدار قبل از سحر، بیرون رفتن از آخرین چراغ خیابان، رقابت با ماه سرزده. جمینیدها سخاوتمندتر هستند. آنها زود می روند، تا سحر می دوند، و تنها چیزی که نیاز دارید یک تکه آسمان صاف است. این قوی‌ترین بارش شهابی سالانه است، با شلوغ‌ترین بارش",
+   "link": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-08T17:19:15+00:00",
+   "ts": "2026-12-09T13:45:20.637819+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/": {
    "title": "APOD: 9 دسامبر 2026 - گایا هزاران سیاره فراخورشیدی بالقوه را کشف کرد",
    "summary": "APOD Science APOD APOD: 2026 9 دسامبر – Gaia… فهرست ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده",
@@ -150243,15 +150255,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-13T18:54:51+00:00",
    "ts": "2026-11-13T21:53:08.813979+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/13/botany-biomedicine-and-cargo-ops-wrap-up-week-aboard-station/": {
-   "title": "پایان هفته گیاه شناسی، زیست پزشکی، و عملیات باربری در ایستگاه",
-   "summary": "تحقیقات گیاه شناسی و زیست پزشکی فضایی برنامه علمی ایستگاه فضایی بین المللی را در پایان هفته پر کرد. اکسپدیشن 75 همچنین به بارگیری یک فضاپیمای باری ایالات متحده قبل از حرکت آتی و بازگشت آن به زمین ادامه می دهد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/13/botany-biomedicine-and-cargo-ops-wrap-up-week-aboard-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-13T18:00:58+00:00",
-   "ts": "2026-11-13T18:49:20.567129+00:00"
   }
  },
  "news_title_fp": {
@@ -151426,6 +151429,9 @@
   "95dc5425e57ad993": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "1c4e3150537ad85d": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
