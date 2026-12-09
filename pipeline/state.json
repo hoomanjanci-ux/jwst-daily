@@ -146264,44 +146264,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-08T20:47:56.007514+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-09T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-     "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
-    ],
-    "en": [
-     "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-     "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
-    ],
-    "mode": "fresh (12 unseen)",
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-08T20:48:25.306176+00:00"
-  },
-  {
    "started_utc": "2026-12-08T21:01:14.278725+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147672,6 +147634,33 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-09T11:08:59.710522+00:00"
+  },
+  {
+   "started_utc": "2026-12-09T11:26:00.004766+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-09T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-09T11:30:12.293417+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
