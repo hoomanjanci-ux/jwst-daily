@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T15:48:05.019Z",
+ "generated_utc": "2026-12-09T16:08:29.506Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3459,6 +3459,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-1ku76ws",
+   "title": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
+   "title_fa": null,
+   "summary": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1. The EXCITE mission is designed to study the atmospheres of exoplanets, or worlds beyond our solar system. The flight now awaits […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/img-1100.jpeg?w=2048",
+   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-09T15:38:28.000Z"
+  },
+  {
+   "slug": "science-6l8os5",
+   "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+   "title_fa": null,
+   "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg?w=1280&h=853&fit=clip",
+   "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-09T15:37:07.000Z"
+  },
+  {
    "slug": "science-1ryo830",
    "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
    "title_fa": "APOD: 9 دسامبر 2026 - گایا هزاران سیاره فراخورشیدی بالقوه را کشف کرد",
@@ -3555,18 +3579,6 @@
    "date_utc": "2026-12-08T17:50:34.000Z"
   },
   {
-   "slug": "science-ecwllk",
-   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-   "title_fa": "پرسیورنس از «مافوتینی» (Mafotini) برشا ناشی از برخورد، نمای نزدیک گرفت",
-   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
-   "summary_fa": "شرح مریخ نورد استقامت ناسا این نمای نزدیک از یک هدف صخره ای با نام مستعار \"مافوتینی\" را در 4 اکتبر 2026، 1999مین روز مریخی یا همان روز ماموریت، ثبت کرد. این تصویر توسط دوربین WATSON (حسگر توپوگرافی زاویه باز برای عملیات و مهندسی) گرفته شده است که بر روی برجک در انتهای 7 فوت طول مریخ نورد نصب شده است.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&h=1221&fit=clip",
-   "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-08T17:49:50.000Z"
-  },
-  {
    "slug": "nasa-nm93yn",
    "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids",
    "title_fa": "آسمان تاریک، رگه های خیره کننده: راهنمای شما برای جوزاهای 2026",
@@ -3625,18 +3637,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-04T00:28:26.000Z"
-  },
-  {
-   "slug": "science-4ch5fs",
-   "title": "Team Investigates Communication Issue with NASA’s EZIE Mission",
-   "title_fa": "تیم در حال بررسی مشکل ارتباط با ماموریت EZIE ناسا است",
-   "summary": "NASA is working to establish communication with one of its three EZIE (Electrojet Zeeman Imaging Explorer) spacecraft, which stopped communicating with ground stations in early October. Team members believe the spacecraft is in safe mode, a protective mode designed to conserve power and maximize opportunities for communication with Earth. The mission’s three CubeSats, small satellites […]",
-   "summary_fa": "ناسا در حال تلاش برای برقراری ارتباط با یکی از سه فضاپیمای EZIE (Electrojet Zeeman Imaging Explorer) است که در اوایل اکتبر ارتباط خود را با ایستگاه های زمینی متوقف کرد. اعضای تیم بر این باورند که فضاپیما در حالت ایمن قرار دارد، یک حالت حفاظتی که برای حفظ نیرو و به حداکثر رساندن فرصت‌ها برای ارتباط با زمین طراحی شده است. سه کیوب ست، ماهواره های کوچک ماموریت",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014500/a014542/2022_EZIE_Still.jpg",
-   "link": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-03T21:03:28.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
