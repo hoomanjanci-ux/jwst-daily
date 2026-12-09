@@ -148912,6 +148912,9 @@
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/": {
    "fa": "2026-12-09T16:18:37.044575+00:00",
    "en": "2026-12-09T16:18:37.044575+00:00"
+  },
+  "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/": {
+   "fa": "2026-12-09T16:18:37.044575+00:00"
   }
  },
  "news_archive": {
@@ -148922,6 +148925,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-09T15:38:28+00:00",
+   "ts": "2026-12-09T16:18:37.044575+00:00"
+  },
+  "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/": {
+   "title": "ماموریت بالون EXCITE ناسا برای پرواز قطب جنوب آماده است",
+   "summary": "ماموریت بالون علمی EXCITE ناسا آماده سازی برای پرواز چند روزه از قطب جنوب را به پایان رساند.",
+   "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T15:37:07+00:00",
    "ts": "2026-12-09T16:18:37.044575+00:00"
   },
   "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/": {
@@ -150255,15 +150267,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-16T18:52:32+00:00",
    "ts": "2026-11-16T20:13:11.203034+00:00"
-  },
-  "https://www.nasa.gov/image-article/thunderbirds-in-formation/": {
-   "title": "شکاری‌های تاندربولد بر فراز مرکز فضایی کندی",
-   "summary": "جت‌های تاندربولد، نمایشگاه هوایی نیروی هوایی آمریکا روز شنبه هفتم نوامبر ۲۰۲۶ در مرکز فضایی کندی فلوریدا از فراز زمین عبور کردند. این رویداد نخستین جشنواره هوایی و فضایی «مکس پاوير» بود که با هدف گرامیداشت پانصدمین سالگرد تأسیس آمریکا برگزار شد.",
-   "link": "https://www.nasa.gov/image-article/thunderbirds-in-formation/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-16T18:34:47+00:00",
-   "ts": "2026-11-16T20:13:11.203034+00:00"
   }
  },
  "news_title_fp": {
@@ -151450,6 +151453,9 @@
   "b5b0286dc5e5edcd": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "457f07b98eaa3ae2": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
