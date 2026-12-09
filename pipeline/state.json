@@ -148844,6 +148844,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/": {
    "fa": "2026-12-09T02:25:34.924107+00:00",
    "en": "2026-12-09T02:25:34.924107+00:00"
+  },
+  "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/": {
+   "fa": "2026-12-09T02:25:34.924107+00:00"
   }
  },
  "news_archive": {
@@ -148854,6 +148857,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-08T20:41:30+00:00",
+   "ts": "2026-12-09T02:25:34.924107+00:00"
+  },
+  "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/": {
+   "title": "استقامت ناسا به منطقه بولدر پراکنده «ایدوبی» می نگرد",
+   "summary": "شرح مریخ نورد Perseverance ناسا این موزاییک را که به سمت یک منطقه صخره ای به نام \"Idubi\" نامیده می شود، ثبت کرده است. این کامپوزیت با استفاده از 88 تصویر که توسط ابزار Mastcam-Z مریخ نورد در 5 فوریه 2026، 1764مین روز مریخی یا همان روز ماموریت گرفته شده است، تولید شد. این یک نسخه با رنگ پیشرفته است که نوارهای رنگی آن برای بهبود کنتراست بصری پردازش شده است",
+   "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-08T17:50:34+00:00",
    "ts": "2026-12-09T02:25:34.924107+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/": {
@@ -150187,15 +150199,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-12T22:07:49+00:00",
    "ts": "2026-11-12T22:53:54.311550+00:00"
-  },
-  "https://www.nasa.gov/general/nasa-ames-stars-of-the-month-november-2026/": {
-   "title": "ستارگان ماه نوامبر ۲۰۲۶ مرکز علمی ناسا معرفی شدند",
-   "summary": "مرکز علمی ناسا در آملز از سه پژوهشگر برگزیدهٔ ماه نوامبر تقدیر کرد: آلیسا ویلانوئِوا، استیو هاوِل و ساموئل لِبَلانک. این پژوهشگران به دلیل تعهد به مأموریت ناسا و نشان دادن روحیهٔ کارآفرینی، تخصص فنی و همکاری گسترده انتخاب شده‌اند.",
-   "link": "https://www.nasa.gov/general/nasa-ames-stars-of-the-month-november-2026/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-12T17:54:32+00:00",
-   "ts": "2026-11-12T22:53:54.311550+00:00"
   }
  },
  "news_title_fp": {
@@ -151350,6 +151353,9 @@
   "5b6bfba434744f27": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "c2aba0ad82afffe7": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
