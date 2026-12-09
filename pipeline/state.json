@@ -148824,7 +148824,8 @@
    "en": "2026-12-08T20:48:01.289283+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/": {
-   "fa": "2026-12-09T01:29:02.054975+00:00"
+   "fa": "2026-12-09T01:29:02.054975+00:00",
+   "en": "2026-12-09T01:29:02.054975+00:00"
   }
  },
  "news_archive": {
@@ -151321,7 +151322,8 @@
    "en": "2026-12-08"
   },
   "18369cffbe06629b": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
@@ -152472,6 +152474,10 @@
   [
    "18369cffbe06629b",
    "nasa italian space agency partner to build launch moon base habitat"
+  ],
+  [
+   "3ce221f2ad692a5a",
+   "nasa selects first vendors for space weather constellation"
   ]
  ],
  "combo_seen": {
