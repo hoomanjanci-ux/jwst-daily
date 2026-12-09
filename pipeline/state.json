@@ -148840,9 +148840,21 @@
   "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/": {
    "fa": "2026-12-09T01:29:02.054975+00:00",
    "en": "2026-12-09T01:29:02.054975+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/": {
+   "fa": "2026-12-09T02:25:34.924107+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/": {
+   "title": "برنامه تحقیقاتی برتر مطالعات ترمیم زخم و ساخت قمری",
+   "summary": "عملیات تحقیقاتی برای بررسی تکنیک‌های ترمیم زخم و ساخت زیستگاه در ماه، روز سه‌شنبه در ایستگاه فضایی بین‌المللی در صدر جدول قرار گرفت. ساکنان اکسپدیشن 75 همچنین برای یک جفت مطالعه در مورد اینکه چگونه زندگی و کار در شرایط بی وزنی بر بدن آنها تأثیر می گذارد از عینک واقعیت مجازی و کاف فشار خون استفاده کردند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-08T20:41:30+00:00",
+   "ts": "2026-12-09T02:25:34.924107+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/": {
    "title": "ناسا، شریک آژانس فضایی ایتالیا برای ساخت، پرتاب زیستگاه پایگاه ماه",
    "summary": "ناسا با امضای اولین قرارداد مشارکت بزرگ از زمان اعلام پایگاه ماه در اوایل سال جاری، قراردادی را با آژانس فضایی ایتالیا (ASI) برای طراحی و توسعه یک ماژول سکونت در ماه امضا کرد. جرد آیزاکمن، مدیر ناسا و ماریو کوسپیتو، کمیسر ویژه و سفیر ASI در روز فضایی ایتالیا، این توافقنامه را امضا کردند.",
@@ -150183,15 +150195,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-12T17:54:32+00:00",
    "ts": "2026-11-12T22:53:54.311550+00:00"
-  },
-  "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/": {
-   "title": "من آرتمیس کیتی اسپایسر هستم",
-   "summary": "برای کیتی اسپایسر، استقبال از فرصت ها و چالش ها منجر به جهش های غول آسا در طول دوران او در ناسا شده است. اکنون که کاوشگر ناسا برای فرودگر Blue Moon Mark 2 شرکت Blue Origin که یکی از سیستم‌های فرود انسانی تجاری ارائه شده برای برنامه Artemis ناسا است، هدایت می‌شود، اسپایسر ردپای خود را در تاریخ خواهد داشت. اسپایسر در",
-   "link": "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-12T20:10:02+00:00",
-   "ts": "2026-11-12T20:57:10.668769+00:00"
   }
  },
  "news_title_fp": {
@@ -151342,6 +151345,9 @@
   "3ce221f2ad692a5a": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "5b6bfba434744f27": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
