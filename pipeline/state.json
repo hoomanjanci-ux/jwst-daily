@@ -148908,9 +148908,21 @@
   "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/": {
    "fa": "2026-12-09T13:45:20.637819+00:00",
    "en": "2026-12-09T13:45:20.637819+00:00"
+  },
+  "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/": {
+   "fa": "2026-12-09T16:18:37.044575+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/": {
+   "title": "ناسا فصل بالون های قطب جنوب 2026-2027 را آغاز می کند",
+   "summary": "محموله بالون علمی EXCITE (تلسکوپ فروسرخ اقلیم EXoplanet) ناسا قبل از پرواز چند روزه از قطب جنوب به عنوان بخشی از کمپین بالون طولانی مدت آژانس که از 1 نوامبر آغاز شد، بررسی آمادگی خود را پشت سر گذاشت. ماموریت EXCITE برای مطالعه جو سیارات فراخورشیدی یا جهان های ما طراحی شده است. پرواز اکنون در انتظار است",
+   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-09T15:38:28+00:00",
+   "ts": "2026-12-09T16:18:37.044575+00:00"
+  },
   "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/": {
    "title": "آسمان تاریک، رگه های خیره کننده: راهنمای شما برای جوزاهای 2026",
    "summary": "برخی از بارش‌های شهابی از آسمان‌نگاران چیزهای زیادی می‌پرسند: زنگ هشدار قبل از سحر، بیرون رفتن از آخرین چراغ خیابان، رقابت با ماه سرزده. جمینیدها سخاوتمندتر هستند. آنها زود می روند، تا سحر می دوند، و تنها چیزی که نیاز دارید یک تکه آسمان صاف است. این قوی‌ترین بارش شهابی سالانه است، با شلوغ‌ترین بارش",
@@ -150251,15 +150263,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-16T18:34:47+00:00",
    "ts": "2026-11-16T20:13:11.203034+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/": {
-   "title": "APOD: 16 نوامبر 2026 - NGC 7129: تشکیل ستاره با جت های وب",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. NGC 7129:",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-16T05:05:00+00:00",
-   "ts": "2026-11-16T09:22:17.971178+00:00"
   }
  },
  "news_title_fp": {
@@ -151442,6 +151445,9 @@
   "e36c0dcec615f022": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "b5b0286dc5e5edcd": {
+   "fa": "2026-12-09"
   }
  },
  "news_title_recent": [
