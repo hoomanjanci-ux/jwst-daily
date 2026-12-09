@@ -148945,7 +148945,8 @@
    "en": "2026-12-09T02:46:56.291216+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/": {
-   "fa": "2026-12-09T06:04:18.079220+00:00"
+   "fa": "2026-12-09T06:04:18.079220+00:00",
+   "en": "2026-12-09T06:04:18.079220+00:00"
   }
  },
  "news_archive": {
@@ -151466,7 +151467,8 @@
    "en": "2026-12-09"
   },
   "0119bd7fd0f2314f": {
-   "fa": "2026-12-09"
+   "fa": "2026-12-09",
+   "en": "2026-12-09"
   }
  },
  "news_title_recent": [
@@ -152641,6 +152643,10 @@
   [
    "0119bd7fd0f2314f",
    "apod 2026 december 9 gaia discovers thousands of potential exoplanets"
+  ],
+  [
+   "95dc5425e57ad993",
+   "perseverance update when hearing hoofbeats think zebras"
   ]
  ],
  "combo_seen": {
