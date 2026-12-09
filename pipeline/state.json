@@ -146352,13 +146352,16 @@
    "sha256": "b913174b76ea403aade88d26dad7c4f24f9914b98768e8c409c6ebb8c75702fb"
   },
   "jw10790214001_03201_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw10790214001_03201_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw10790214001_03201_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   }
  },
  "runs": [
