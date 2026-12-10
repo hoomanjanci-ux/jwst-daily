@@ -148924,9 +148924,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/": {
    "fa": "2026-12-10T04:46:52.693615+00:00",
    "en": "2026-12-10T04:46:52.693615+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/": {
+   "fa": "2026-12-10T06:42:25.972104+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/": {
+   "title": "APOD: 10 دسامبر 2026 - به سمت مرکز کهکشانی روم",
+   "summary": "APOD Science APOD APOD: 2026 10 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز به سوی کهکشان",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-10T05:05:00+00:00",
+   "ts": "2026-12-10T06:42:25.972104+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/": {
    "title": "جوایز ناسا قرارداد پشتیبانی مهندسی حمل و نقل پایگاه ماه",
    "summary": "ناسا a.i را انتخاب کرده است. Solutions Inc. برای ارائه پشتیبانی مهندسی و عملیات ماموریتی به دفتر حمل و نقل پایگاه ماه در مرکز فضایی کندی آژانس در فلوریدا. این دفتر با ارائه دهندگان تجاری برای تحویل تجهیزات و لوازم مورد نیاز برای ساخت و حفظ پایگاه ماه همکاری می کند. جایزه پشتیبانی مهندسی حمل و نقل پایگاه ماه (TENS).",
@@ -150267,15 +150279,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-16T22:05:23+00:00",
    "ts": "2026-11-17T04:39:59.171746+00:00"
-  },
-  "https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/": {
-   "title": "کانون پرساورنس: سنگ‌های سفید و روح‌مانند منطقهٔ ایدوبی",
-   "summary": "کاوشگر پرساورنس در حال بررسی منطقهٔ ایدوبی در ناحیهٔ لک دو شارم، بیرون دهانهٔ کریترینو است. این منطقه بخشایی از پوستهٔ باستانی مریخ است که سنگ‌های بسیار روشنی در آن دیده می‌شود. این سنگ‌ها بازماندگان سیستم‌های آبی دیرینه بر سطح مریخ هستند.",
-   "link": "https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-16T23:12:45+00:00",
-   "ts": "2026-11-17T03:38:37.538704+00:00"
   }
  },
  "news_title_fp": {
@@ -151478,6 +151481,9 @@
   "f189d48b2c82e765": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "140567c960e2566d": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
