@@ -149035,6 +149035,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/": {
    "fa": "2026-12-10T20:21:55.042236+00:00",
    "en": "2026-12-10T20:21:55.042236+00:00"
+  },
+  "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/": {
+   "fa": "2026-12-10T20:21:55.042236+00:00"
   }
  },
  "news_archive": {
@@ -149045,6 +149048,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-10T19:02:24+00:00",
+   "ts": "2026-12-10T20:21:55.042236+00:00"
+  },
+  "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/": {
+   "title": "تحقیقات ایستگاه فضایی ناسا زیرساخت‌های ماه آینده، مریخ را پیش می‌برد",
+   "summary": "رسیدن انسان به ماه و مریخ یک چالش است. ماندن در آنجا روش دیگری است که نیازمند راه‌های جدیدی برای ساختن زیستگاه، ساخت مواد و تعمیر تجهیزات دور از زمین است. ایستگاه فضایی بین‌المللی محیطی منحصربه‌فرد برای آزمایش فناوری خارج از گرانش و جو محافظ زمین فراهم می‌کند و به پیشرفت ابزارها و قابلیت‌هایی که کاشفان آینده خواهند داشت کمک می‌کند.",
+   "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-10T16:30:00+00:00",
    "ts": "2026-12-10T20:21:55.042236+00:00"
   },
   "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/": {
@@ -150378,15 +150390,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T19:16:22+00:00",
    "ts": "2026-11-17T22:42:47.473584+00:00"
-  },
-  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/bps-digital-avatar-challenge/": {
-   "title": "چالش آواتار دیجیتال BPS",
-   "summary": "برنامه زیست شناسی فضایی ناسا در بخش علوم زیستی و فیزیکی (BPS) به بررسی نحوه واکنش سیستم های زنده در سراسر طیف کامل سازمان بیولوژیکی می پردازد تا درک چگونگی واکنش سیستم های زنده به عوامل استرس زا منحصر به فرد اکتشاف فضا - از جمله ریزگرانش، تشعشعات یونیزان، میدان های مغناطیسی کم، و CO2 بالا را افزایش دهد. همانطور که ناسا برای عمق طولانی مدت آماده می شود",
-   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/bps-digital-avatar-challenge/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T20:39:38+00:00",
-   "ts": "2026-11-17T21:38:54.899025+00:00"
   }
  },
  "news_title_fp": {
@@ -151609,6 +151612,9 @@
   "9b10673d9e7d66ad": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "bb946c516cea898c": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
