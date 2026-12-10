@@ -3678,7 +3678,8 @@
    "message_id": 350
   },
   "en": {
-   "status": "sending"
+   "status": "sent",
+   "message_id": 354
   }
  }
 }
