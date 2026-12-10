@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T18:48:22.873Z",
+ "generated_utc": "2026-12-10T19:08:40.376Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3493,6 +3493,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-cez3fv",
+   "title": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
+   "title_fa": null,
+   "summary": "Biomedical research ensuring the Expedition 75 crew stays healthy while living in weightlessness filled the schedule aboard the International Space Station on Thursday. Scientific and life support hardware maintenance rounded out the day for the orbital residents to keep up advanced operations in low Earth orbit.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0301066/iss075e0301066~large.jpg?w=1440&h=1920&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-10T19:02:24.000Z"
+  },
+  {
    "slug": "nasa-1yeluhn",
    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
    "title_fa": null,
@@ -3647,18 +3659,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-08T17:05:20.000Z"
-  },
-  {
-   "slug": "nasa-oivc8i",
-   "title": "Crew Uses Microgravity to Improve Wound and Muscle Treatments",
-   "title_fa": "خدمه از میکروگرانش برای بهبود درمان زخم و عضله استفاده می کنند",
-   "summary": "Expedition 75 began the week researching wound healing techniques and treatments for muscle conditions in weightlessness to observe biomedical phenomena difficult or impossible to achieve in Earth’s gravity. The International Space Station residents also installed a high-powered camera and tested a crew-worn robotics suit.",
-   "summary_fa": "اکسپدیشن ۷۵ هفته را با تحقیق در مورد تکنیک‌ها و درمان‌های ترمیم زخم برای شرایط عضلانی در شرایط بی‌وزنی آغاز کرد تا پدیده‌های زیست‌پزشکی را مشاهده کند که دستیابی به آنها در گرانش زمین دشوار یا غیرممکن است. ساکنان ایستگاه فضایی بین المللی همچنین یک دوربین پرقدرت نصب کردند و یک لباس رباتیک پوشیده خدمه را آزمایش کردند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0266145.jpg?w=1365",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-07T19:26:19.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
