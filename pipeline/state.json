@@ -148945,7 +148945,8 @@
    "en": "2026-12-10T06:42:25.972104+00:00"
   },
   "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/": {
-   "fa": "2026-12-10T06:59:11.941294+00:00"
+   "fa": "2026-12-10T06:59:11.941294+00:00",
+   "en": "2026-12-10T06:59:11.941294+00:00"
   }
  },
  "news_archive": {
@@ -151510,7 +151511,8 @@
    "en": "2026-12-10"
   },
   "50e350c732cb07a4": {
-   "fa": "2026-12-10"
+   "fa": "2026-12-10",
+   "en": "2026-12-10"
   }
  },
  "news_title_recent": [
@@ -152717,6 +152719,10 @@
   [
    "50e350c732cb07a4",
    "nasa s chandra confirms record breaking black hole pair"
+  ],
+  [
+   "d4f6681e532016fb",
+   "texas a m university opens space institute near nasa johnson"
   ]
  ],
  "combo_seen": {
