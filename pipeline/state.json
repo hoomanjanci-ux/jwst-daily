@@ -148957,9 +148957,21 @@
   "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/": {
    "fa": "2026-12-09T17:01:56.887404+00:00",
    "en": "2026-12-09T17:01:56.887404+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/": {
+   "fa": "2026-12-10T04:46:52.693615+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/": {
+   "title": "جوایز ناسا قرارداد پشتیبانی مهندسی حمل و نقل پایگاه ماه",
+   "summary": "ناسا a.i را انتخاب کرده است. Solutions Inc. برای ارائه پشتیبانی مهندسی و عملیات ماموریتی به دفتر حمل و نقل پایگاه ماه در مرکز فضایی کندی آژانس در فلوریدا. این دفتر با ارائه دهندگان تجاری برای تحویل تجهیزات و لوازم مورد نیاز برای ساخت و حفظ پایگاه ماه همکاری می کند. جایزه پشتیبانی مهندسی حمل و نقل پایگاه ماه (TENS).",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T21:58:09+00:00",
+   "ts": "2026-12-10T04:46:52.693615+00:00"
+  },
   "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/": {
    "title": "Nature’s 10: ده نفر که علم را در سال 2026 شکل دادند",
    "summary": "جایزه: Nature’s 10 هر ساله از ده نفری که در سال قبل علم را شکل دادند، تقدیر می کند. اعطا شده به: کلسی یانگ، مدیر علوم قمری آرتمیس دوم، مرکز پرواز فضایی گودارد ناسا در گرین‌بلت، مریلند. یانگ روی ادغام علم با پروازهای فضایی انسانی با تمرکز بر سوالات علمی، ابزارها و ابزارها و مفاهیم عملیاتی که این امکان را فراهم می کند، کار می کند.",
@@ -150300,15 +150312,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-16T22:24:06+00:00",
    "ts": "2026-11-17T03:38:37.538704+00:00"
-  },
-  "https://science.nasa.gov/blogs/cosi/2026/11/16/nasa-payload-to-study-gamma-rays-arrives-at-northrop-grumman/": {
-   "title": "محموله ناسا برای مطالعه اشعه گاما به نورث روپ گرومن می رسد",
-   "summary": "محموله علمی ماموریت آتی COSI ناسا در اوایل این ماه به تاسیسات تولید ماهواره نورثروپ گرومن در استرلینگ ویرجینیا رسید.",
-   "link": "https://science.nasa.gov/blogs/cosi/2026/11/16/nasa-payload-to-study-gamma-rays-arrives-at-northrop-grumman/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-16T18:31:57+00:00",
-   "ts": "2026-11-16T22:20:46.775965+00:00"
   }
  },
  "news_title_fp": {
@@ -151503,6 +151506,9 @@
   "235471c519fc8d93": {
    "fa": "2026-12-09",
    "en": "2026-12-09"
+  },
+  "5fc97c8653183591": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
