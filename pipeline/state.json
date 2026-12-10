@@ -148943,9 +148943,21 @@
   "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/": {
    "fa": "2026-12-10T06:42:25.972104+00:00",
    "en": "2026-12-10T06:42:25.972104+00:00"
+  },
+  "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/": {
+   "fa": "2026-12-10T06:59:11.941294+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/": {
+   "title": "چاندرا ناسا رکورد شکنی جفت سیاهچاله را تایید کرد",
+   "summary": "بر اساس تحقیقات جدیدی که روز چهارشنبه منتشر شد، ستاره شناسان شواهد مستقیمی برای یافتن تنگ ترین جفت سیاهچاله های کلان پرجرم در جهان جوان با استفاده از رصدخانه پرتو ایکس چاندرا ناسا پیدا کردند. به نظر می رسد این غول های کیهانی تنها 570 سال نوری از هم فاصله داشته باشند که این کوچکترین جدایی از هر جفت سیاهچاله تایید شده در فاصله آن است، زمانی که جهان",
+   "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T19:46:11+00:00",
+   "ts": "2026-12-10T06:59:11.941294+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/": {
    "title": "APOD: 10 دسامبر 2026 - به سمت مرکز کهکشانی روم",
    "summary": "APOD Science APOD APOD: 2026 10 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز به سوی کهکشان",
@@ -150286,15 +150298,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T05:05:00+00:00",
    "ts": "2026-11-17T13:00:16.407304+00:00"
-  },
-  "https://science.nasa.gov/earth/earth-observatory/tossing-fireworks-from-cloud-to-cloud/": {
-   "title": "پرتاب آتش بازی از ابر به ابر",
-   "summary": "برای بسیاری از فضانوردان، هنگام نگاه کردن به زمین از ایستگاه فضایی بین‌المللی، منظره دیدنی رعد و برق خودنمایی می‌کند.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/tossing-fireworks-from-cloud-to-cloud/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T05:01:00+00:00",
-   "ts": "2026-11-17T13:00:16.407304+00:00"
   }
  },
  "news_title_fp": {
@@ -151505,6 +151508,9 @@
   "580dda4aa5fc21d6": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "50e350c732cb07a4": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
