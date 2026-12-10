@@ -148959,7 +148959,8 @@
    "en": "2026-12-09T17:01:56.887404+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/": {
-   "fa": "2026-12-10T04:46:52.693615+00:00"
+   "fa": "2026-12-10T04:46:52.693615+00:00",
+   "en": "2026-12-10T04:46:52.693615+00:00"
   }
  },
  "news_archive": {
@@ -151508,7 +151509,8 @@
    "en": "2026-12-09"
   },
   "5fc97c8653183591": {
-   "fa": "2026-12-10"
+   "fa": "2026-12-10",
+   "en": "2026-12-10"
   }
  },
  "news_title_recent": [
@@ -152711,6 +152713,10 @@
   [
    "5fc97c8653183591",
    "nasa awards moon base transportation engineering support contract"
+  ],
+  [
+   "f189d48b2c82e765",
+   "space health cancer treatments lunar construction top research schedule"
   ]
  ],
  "combo_seen": {
