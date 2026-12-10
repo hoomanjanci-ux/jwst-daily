@@ -148961,6 +148961,9 @@
   "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/": {
    "fa": "2026-12-10T04:46:52.693615+00:00",
    "en": "2026-12-10T04:46:52.693615+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/": {
+   "fa": "2026-12-10T04:46:52.693615+00:00"
   }
  },
  "news_archive": {
@@ -148971,6 +148974,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-09T21:58:09+00:00",
+   "ts": "2026-12-10T04:46:52.693615+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/": {
+   "title": "سلامت فضا، درمان سرطان، برنامه تحقیقاتی برتر ساخت ماه",
+   "summary": "اکسپدیشن 75 از ریزگرانش برای مطالعه نظارت بر سلامت پیشرفته، درمان‌های سرطان و تکنیک‌های ساخت ماه در روز چهارشنبه برای ترویج نوآوری در زمین و خارج از آن استفاده کرد.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-09T20:34:54+00:00",
    "ts": "2026-12-10T04:46:52.693615+00:00"
   },
   "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/": {
@@ -150304,15 +150316,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-16T23:12:45+00:00",
    "ts": "2026-11-17T03:38:37.538704+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/16/biotechnology-spacesuit-work-and-dragon-packing-start-week-aboard-station/": {
-   "title": "زیست‌فناوری، آماده‌سازی لباس فضانوردی و بسته‌بندی دراگون؛ آغاز هفته در ایستگاه فضایی",
-   "summary": "تحقیقات زیست‌فناوری از جمله پرورش سلول‌های ریه انسان و مدیریت جریان خون در فضا، یکشنبه منتظر خدمه اکتشاف ۷۵ بود. بررسی لباس‌های فضانوردی، بسته‌بندی محموله و مشاهده زمین نیز برنامه شلوغ اوایل هفته را در ایستگاه فضایی بین‌المللی کامل کرد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/16/biotechnology-spacesuit-work-and-dragon-packing-start-week-aboard-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-16T22:24:06+00:00",
-   "ts": "2026-11-17T03:38:37.538704+00:00"
   }
  },
  "news_title_fp": {
@@ -151511,6 +151514,9 @@
   "5fc97c8653183591": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "f189d48b2c82e765": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
