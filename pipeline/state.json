@@ -148928,6 +148928,9 @@
   "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/": {
    "fa": "2026-12-10T06:42:25.972104+00:00",
    "en": "2026-12-10T06:42:25.972104+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/": {
+   "fa": "2026-12-10T06:42:25.972104+00:00"
   }
  },
  "news_archive": {
@@ -148938,6 +148941,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-10T05:05:00+00:00",
+   "ts": "2026-12-10T06:42:25.972104+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/": {
+   "title": "ناسا رسانه ها را به آزمایش مخزن پشته کوتاه Artemis III دعوت می کند",
+   "summary": "اعتباربخشی رسانه برای فعالیت‌های مربوط به آزمایش مخازن کوتاه آرتمیس III ناسا در مرکز فضایی کندی این آژانس در فلوریدا باز است. این دومین موشک SLS (سیستم پرتاب فضایی) است که ناسا پس از ماموریت موفق آرتمیس II در ماه آوریل به سکوی پرتاب می فرستد. پشته کوتاه از هسته تشکیل شده است",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T19:47:42+00:00",
    "ts": "2026-12-10T06:42:25.972104+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/": {
@@ -150271,15 +150283,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T05:01:00+00:00",
    "ts": "2026-11-17T13:00:16.407304+00:00"
-  },
-  "https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/": {
-   "title": "یک کلاژ که 49 سوراخ حفاری شده توسط مریخ‌نورد کیوریاسیتی ناسا را نشان می‌دهد",
-   "summary": "توضیحات این کلاژ 49 سوراخ حفاری را نشان می‌دهد که توسط مریخ‌نورد کنجکاوی ناسا تا نوامبر 2026 ثبت شده است. هر سوراخ نشان‌دهنده نمونه‌ای است که از سنگ‌های سطح مریخ جمع‌آوری شده است؛ مته مریخ‌نورد کنجکاوی که در انتهای بازوی رباتیک آن قرار دارد، نمونه‌های سنگ پودر شده را به داخل ابزارهایی که در قسمت شکمی آن قرار دارند می‌ریزد تا ترکیب آنها را تجزیه و تحلیل کنند. این تصاویر",
-   "link": "https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-16T22:05:23+00:00",
-   "ts": "2026-11-17T04:39:59.171746+00:00"
   }
  },
  "news_title_fp": {
@@ -151486,6 +151489,9 @@
   "140567c960e2566d": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "580dda4aa5fc21d6": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
