@@ -149033,7 +149033,8 @@
    "en": "2026-12-10T06:59:11.941294+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/": {
-   "fa": "2026-12-10T20:21:55.042236+00:00"
+   "fa": "2026-12-10T20:21:55.042236+00:00",
+   "en": "2026-12-10T20:21:55.042236+00:00"
   }
  },
  "news_archive": {
@@ -151606,7 +151607,8 @@
    "en": "2026-12-10"
   },
   "9b10673d9e7d66ad": {
-   "fa": "2026-12-10"
+   "fa": "2026-12-10",
+   "en": "2026-12-10"
   }
  },
  "news_title_recent": [
@@ -152813,6 +152815,10 @@
   [
    "9b10673d9e7d66ad",
    "heart breath and exercise studies pack crew research schedule on station"
+  ],
+  [
+   "bb946c516cea898c",
+   "nasa s space station research advances future moon mars infrastructure"
   ]
  ],
  "combo_seen": {
