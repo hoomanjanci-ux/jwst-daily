@@ -148947,6 +148947,9 @@
   "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/": {
    "fa": "2026-12-10T06:59:11.941294+00:00",
    "en": "2026-12-10T06:59:11.941294+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/": {
+   "fa": "2026-12-10T06:59:11.941294+00:00"
   }
  },
  "news_archive": {
@@ -148957,6 +148960,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-09T19:46:11+00:00",
+   "ts": "2026-12-10T06:59:11.941294+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/": {
+   "title": "دانشگاه A&M تگزاس موسسه فضایی را در نزدیکی ناسا جانسون افتتاح کرد",
+   "summary": "آینده اکتشافات فضایی در هیوستون در حال شکل گیری است. موسسه فضایی دانشگاه A&M تگزاس در 20 نوامبر در پارک اکتشافی در نزدیکی مرکز فضایی جانسون ناسا افتتاح شد و دانشگاه ها، دولت و شرکای صنعتی را برای پیشبرد پروازهای فضایی انسانی گرد هم می آورد. این مؤسسه اولین ساختمان در پارک اکتشاف است، توسعه ای به مساحت 240 هکتار در خارج از دروازه های جانسون طراحی شده است.",
+   "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-09T19:26:45+00:00",
    "ts": "2026-12-10T06:59:11.941294+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/": {
@@ -150290,15 +150302,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T20:26:17+00:00",
    "ts": "2026-11-17T21:38:54.899025+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora/": {
-   "title": "APOD: 17 نوامبر 2026 - راه شیری در مقابل شفق قطبی",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. کهکشان راه شیری مشروح اصلی",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T05:05:00+00:00",
-   "ts": "2026-11-17T13:00:16.407304+00:00"
   }
  },
  "news_title_fp": {
@@ -151513,6 +151516,9 @@
   "50e350c732cb07a4": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "d4f6681e532016fb": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
