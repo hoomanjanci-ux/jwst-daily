@@ -146279,33 +146279,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-09T13:06:01.471017+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-09T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-09T13:10:09.071509+00:00"
-  },
-  {
    "started_utc": "2026-12-09T13:26:04.217467+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147676,6 +147649,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-10T06:54:08.250407+00:00"
+  },
+  {
+   "started_utc": "2026-12-10T06:59:07.739932+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-10T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+     "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
+    ],
+    "en": [
+     "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+     "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
+    ],
+    "mode": "fresh (5 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-10T06:59:37.370214+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -148949,7 +148960,8 @@
    "en": "2026-12-10T06:59:11.941294+00:00"
   },
   "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/": {
-   "fa": "2026-12-10T06:59:11.941294+00:00"
+   "fa": "2026-12-10T06:59:11.941294+00:00",
+   "en": "2026-12-10T06:59:11.941294+00:00"
   }
  },
  "news_archive": {
@@ -151518,18 +151530,11 @@
    "en": "2026-12-10"
   },
   "d4f6681e532016fb": {
-   "fa": "2026-12-10"
+   "fa": "2026-12-10",
+   "en": "2026-12-10"
   }
  },
  "news_title_recent": [
-  [
-   "0f848975f669d0fc",
-   "nasa s dragonfly completes first simulated flight"
-  ],
-  [
-   "b0aae0f2c99dd5f7",
-   "science release webb measures distance to farthest fast radio burst suggesting o"
-  ],
   [
    "17cc2984963b2a6e",
    "spacewalk preps and advanced biomedical research begin week"
