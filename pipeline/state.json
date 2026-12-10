@@ -146334,33 +146334,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-09T10:26:00.606747+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-09T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-09T10:28:35.217927+00:00"
-  },
-  {
    "started_utc": "2026-12-09T10:45:58.568796+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147706,6 +147679,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-10T04:45:37.810079+00:00"
+  },
+  {
+   "started_utc": "2026-12-10T04:46:48.119069+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-10T09:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/"
+    ],
+    "en": [
+     "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/"
+    ],
+    "mode": "fresh (9 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-10T04:47:15.998189+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -148963,7 +148974,8 @@
    "en": "2026-12-10T04:46:52.693615+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/": {
-   "fa": "2026-12-10T04:46:52.693615+00:00"
+   "fa": "2026-12-10T04:46:52.693615+00:00",
+   "en": "2026-12-10T04:46:52.693615+00:00"
   }
  },
  "news_archive": {
@@ -151516,14 +151528,11 @@
    "en": "2026-12-10"
   },
   "f189d48b2c82e765": {
-   "fa": "2026-12-10"
+   "fa": "2026-12-10",
+   "en": "2026-12-10"
   }
  },
  "news_title_recent": [
-  [
-   "b072b6fc6d80db6b",
-   "blood vessel printing cancer research and spacewalk preps keep crew busy"
-  ],
   [
    "1dac54cb9646acff",
    "two nasa commercial satellite communication demonstrations launch"
