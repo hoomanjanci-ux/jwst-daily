@@ -111194,9 +111194,81 @@
   },
   "jw12517014001_0310a_00004_nrcb1_i2d.fits": {
    "channels": {},
-   "status": "combo_cooldown",
+   "status": "ready",
    "combo": "SDSS J161814.23+000008.6|NIRCAM|F200W",
-   "sha256": "11f257f2c104c735cf59d0ed8fd3ca9886003201aaa6b57a3ff30dcace8e767c"
+   "sha256": "11f257f2c104c735cf59d0ed8fd3ca9886003201aaa6b57a3ff30dcace8e767c",
+   "score": 32.84,
+   "analyzed_utc": "2026-12-10T15:48:02.502014+00:00",
+   "analysis": "analyses/2026/12/10/jw12517014001_0310a_00004_nrcb1_i2d.fits.json",
+   "cand": {
+    "filename": "jw12517014001_0310a_00004_nrcb1_i2d.fits",
+    "size_mb": 4.406,
+    "uri": "mast:JWST/product/jw12517014001_0310a_00004_nrcb1_i2d.fits",
+    "proposal": "12517",
+    "obs_id": "jw12517014001_0310a_00004_nrcb1",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_0310a_00004_nrcb1_i2d.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw12517014001_0310a_00004_nrcb1_i2d.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_0310a_00004_nrcb1_i2d.jpg"
+   },
+   "meta_TARGNAME": "SDSS J161814.23+000008.6",
+   "meta_FILTER": "F200W",
+   "meta_INSTRUME": "NIRCAM",
+   "bytes": 4619520,
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6012,
+      "brightness": 0.6642,
+      "range": 0.9642,
+      "roi": 0.3284,
+      "score": 76.38
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 250,
+      "brightest_quadrant_percent": 99.6,
+      "width": 400,
+      "height": 402,
+      "sample_stride": 1,
+      "sample_count": 157832,
+      "finite_fraction": 0.981542,
+      "median": 1.3085898756980896,
+      "robust_scatter": 1.8981963564299047,
+      "above_5scatter_percent": 0.1584,
+      "p99_above_median_scatter": 2.261,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6012,
+      "brightness": 0.6642,
+      "range": 0.9642,
+      "roi": 0.3284,
+      "score": 76.38
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 250,
+      "brightest_quadrant_percent": 99.6,
+      "width": 400,
+      "height": 402,
+      "sample_stride": 1,
+      "sample_count": 157832,
+      "finite_fraction": 0.981542,
+      "median": 1.3085898756980896,
+      "robust_scatter": 1.8981963564299047,
+      "above_5scatter_percent": 0.1584,
+      "p99_above_median_scatter": 2.261,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-10T15:48:34.331643+00:00"
   },
   "jw12517014001_03104_00001_nrcblong_i2d.fits": {
    "channels": {
@@ -111327,9 +111399,27 @@
   },
   "jw12517014001_0310a_00002_nrcb1_i2d.fits": {
    "channels": {},
-   "status": "combo_cooldown",
+   "status": "analyzed",
    "combo": "SDSS J161814.23+000008.6|NIRCAM|F200W",
-   "sha256": "9c0dd28fe6e68bebbc38965f46807e09d967cd1393c9a08b33cd892acccb37b0"
+   "sha256": "9c0dd28fe6e68bebbc38965f46807e09d967cd1393c9a08b33cd892acccb37b0",
+   "score": 28.41,
+   "analyzed_utc": "2026-12-10T15:48:12.286139+00:00",
+   "analysis": "analyses/2026/12/10/jw12517014001_0310a_00002_nrcb1_i2d.fits.json",
+   "cand": {
+    "filename": "jw12517014001_0310a_00002_nrcb1_i2d.fits",
+    "size_mb": 4.406,
+    "uri": "mast:JWST/product/jw12517014001_0310a_00002_nrcb1_i2d.fits",
+    "proposal": "12517",
+    "obs_id": "jw12517014001_0310a_00002_nrcb1",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_0310a_00002_nrcb1_i2d.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw12517014001_0310a_00002_nrcb1_i2d.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_0310a_00002_nrcb1_i2d.jpg"
+   },
+   "meta_TARGNAME": "SDSS J161814.23+000008.6",
+   "meta_FILTER": "F200W",
+   "meta_INSTRUME": "NIRCAM",
+   "bytes": 4619520,
+   "published_utc": null
   },
   "jw12517014001_03108_00004_nrcb1_i2d.fits": {
    "channels": {
@@ -152805,7 +152895,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-10",
-  "bytes": 884649600
+  "bytes": 898508160
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -158527,7 +158617,7 @@
   "2026-12-10/18": {
    "start": "2026-12-10T14:30:00.000Z",
    "end": "2026-12-10T15:30:00.000Z",
-   "status": "waiting",
+   "status": "missed",
    "product": null,
    "note": "no approved paired reserve",
    "sender": "cloudflare"
@@ -158609,7 +158699,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-10T14:31:06.688703+00:00",
+ "paired_prepare_attempt_utc": "2026-12-10T15:46:03.862441+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
