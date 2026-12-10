@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T21:41:04.011Z",
+ "generated_utc": "2026-12-10T22:02:50.094Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw12537024001-02102-00003-nrcb2-i2d",
+   "product": "jw12537024001_02102_00003_nrcb2_i2d.fits",
+   "published_utc": "2026-12-10T22:02:29.153896+00:00",
+   "target": "C26202",
+   "instrument": "NIRCAM",
+   "detector": "NRCB2",
+   "filter": "F210M",
+   "obs_date": "2026-12-07",
+   "proposal": "12537",
+   "score": 32.51,
+   "quality_score": 75.74,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw12517014001-0310a-00002-nrcb1-i2d",
    "product": "jw12517014001_0310a_00002_nrcb1_i2d.fits",
@@ -3492,6 +3509,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "science-12879fu",
+   "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
+   "title_fa": null,
+   "summary": "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA’s LRO (Lunar Reconnaissance Orbiter), and referencing existing maps that estimate surface ages by counting craters […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/M170605553LR_thumb.png?w=1000&h=1000&fit=clip",
+   "link": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-10T21:11:31.000Z"
+  },
   {
    "slug": "nasa-cez3fv",
    "title": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
