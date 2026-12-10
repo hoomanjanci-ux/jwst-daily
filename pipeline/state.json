@@ -146368,33 +146368,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-10T04:11:04.885483+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 1,
-    "enqueued": 1,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-10T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-10T04:15:09.772922+00:00"
-  },
-  {
    "started_utc": "2026-12-10T04:20:59.925942+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -147756,6 +147729,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-10T20:08:58.794509+00:00"
+  },
+  {
+   "started_utc": "2026-12-10T20:21:51.000654+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-11T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
+     "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
+     "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+    ],
+    "mode": "fresh (4 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-10T20:22:17.805602+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -149037,7 +149048,8 @@
    "en": "2026-12-10T20:21:55.042236+00:00"
   },
   "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/": {
-   "fa": "2026-12-10T20:21:55.042236+00:00"
+   "fa": "2026-12-10T20:21:55.042236+00:00",
+   "en": "2026-12-10T20:21:55.042236+00:00"
   }
  },
  "news_archive": {
@@ -151614,18 +151626,11 @@
    "en": "2026-12-10"
   },
   "bb946c516cea898c": {
-   "fa": "2026-12-10"
+   "fa": "2026-12-10",
+   "en": "2026-12-10"
   }
  },
  "news_title_recent": [
-  [
-   "17cc2984963b2a6e",
-   "spacewalk preps and advanced biomedical research begin week"
-  ],
-  [
-   "780799a033ec3ec3",
-   "photo release webb captures commotion from nebula s stellar jets"
-  ],
   [
    "e69dd6bc53416f51",
    "nasa partners accelerate lander development for 2028 moon missions"
