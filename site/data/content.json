@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T20:28:39.583Z",
+ "generated_utc": "2026-12-10T20:48:28.295Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3493,18 +3493,6 @@
  ],
  "news": [
   {
-   "slug": "nasa-cez3fv",
-   "title": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
-   "title_fa": "مطالعات قلب، تنفس و ورزش برنامه تحقیقاتی خدمه را در ایستگاه بسته بندی می کند",
-   "summary": "Biomedical research ensuring the Expedition 75 crew stays healthy while living in weightlessness filled the schedule aboard the International Space Station on Thursday. Scientific and life support hardware maintenance rounded out the day for the orbital residents to keep up advanced operations in low Earth orbit.",
-   "summary_fa": "تحقیقات زیست پزشکی که تضمین می کند خدمه Expedition 75 در حالی که در شرایط بی وزنی زندگی می کنند سالم می مانند، برنامه ایستگاه فضایی بین المللی را در روز پنجشنبه پر کرد. تعمیر و نگهداری سخت افزار علمی و پشتیبانی حیات، روز را برای ساکنان مداری تکمیل کرد تا عملیات پیشرفته را در مدار پایین زمین ادامه دهند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/sm-iss075e0301066.jpg?w=1365",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-10T19:02:24.000Z"
-  },
-  {
    "slug": "nasa-1yeluhn",
    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
    "title_fa": "تحقیقات ایستگاه فضایی ناسا زیرساخت‌های ماه آینده، مریخ را پیش می‌برد",
@@ -3553,18 +3541,6 @@
    "date_utc": "2026-12-09T21:58:09.000Z"
   },
   {
-   "slug": "nasa-1jw1rpt",
-   "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
-   "title_fa": "سلامت فضا، درمان سرطان، برنامه تحقیقاتی برتر ساخت ماه",
-   "summary": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth.",
-   "summary_fa": "اکسپدیشن 75 از ریزگرانش برای مطالعه نظارت بر سلامت پیشرفته، درمان‌های سرطان و تکنیک‌های ساخت ماه در روز چهارشنبه برای ترویج نوآوری در زمین و خارج از آن استفاده کرد.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0301241/iss075e0301241~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T20:34:54.000Z"
-  },
-  {
    "slug": "nasa-1diys0n",
    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
    "title_fa": "ناسا رسانه ها را به آزمایش مخزن پشته کوتاه Artemis III دعوت می کند",
@@ -3587,78 +3563,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-09T19:46:11.000Z"
-  },
-  {
-   "slug": "science-1j8dtf7",
-   "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
-   "title_fa": null,
-   "summary": "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun. The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and built, on Dec. 5, transmitting a beacon tone indicating that its systems were operating normally. Zooming around the […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/psp/ParkerOrbit30.jpg?w=1511&h=934&fit=clip",
-   "link": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T17:01:29.000Z"
-  },
-  {
-   "slug": "science-kcz1t7",
-   "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
-   "title_fa": "Nature’s 10: ده نفر که علم را در سال 2026 شکل دادند",
-   "summary": "Award: Nature’s 10 annually recognizes ten people who shaped science in the preceding year. Awarded to: Kelsey Young, Artemis II lunar science lead, NASA’s Goddard Space Flight Center in Greenbelt, Maryland. Young works on the integration of science into human spaceflight, focusing on the science questions, tools and instruments, and operational concepts that enable […]",
-   "summary_fa": "جایزه: Nature’s 10 هر ساله از ده نفری که در سال قبل علم را شکل دادند، تقدیر می کند. اعطا شده به: کلسی یانگ، مدیر علوم قمری آرتمیس دوم، مرکز پرواز فضایی گودارد ناسا در گرین‌بلت، مریلند. یانگ روی ادغام علم با پروازهای فضایی انسانی با تمرکز بر سوالات علمی، ابزارها و ابزارها و مفاهیم عملیاتی که این امکان را فراهم می کند، کار می کند.",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e019600/jsc2026e019600~large.jpg?w=1920&h=1536&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T15:50:24.000Z"
-  },
-  {
-   "slug": "nasa-1ku76ws",
-   "title": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
-   "title_fa": "ناسا فصل بالون های قطب جنوب 2026-2027 را آغاز می کند",
-   "summary": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1. The EXCITE mission is designed to study the atmospheres of exoplanets, or worlds beyond our solar system. The flight now awaits […]",
-   "summary_fa": "محموله بالون علمی EXCITE (تلسکوپ فروسرخ اقلیم EXoplanet) ناسا قبل از پرواز چند روزه از قطب جنوب به عنوان بخشی از کمپین بالون طولانی مدت آژانس که از 1 نوامبر آغاز شد، بررسی آمادگی خود را پشت سر گذاشت. ماموریت EXCITE برای مطالعه جو سیارات فراخورشیدی یا جهان های ما طراحی شده است. پرواز اکنون در انتظار است",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/img-1100.jpeg?w=2048",
-   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T15:38:28.000Z"
-  },
-  {
-   "slug": "nasa-1phfs2",
-   "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
-   "title_fa": "برنامه تحقیقاتی برتر مطالعات ترمیم زخم و ساخت قمری",
-   "summary": "Research operations exploring wound healing techniques and lunar habitat construction topped the schedule aboard the International Space Station on Tuesday. The Expedition 75 residents also wore virtual reality goggles and blood pressure cuffs for a pair of studies investigating how living and working in weightlessness is affecting their bodies.",
-   "summary_fa": "عملیات تحقیقاتی برای بررسی تکنیک‌های ترمیم زخم و ساخت زیستگاه در ماه، روز سه‌شنبه در ایستگاه فضایی بین‌المللی در صدر جدول قرار گرفت. ساکنان اکسپدیشن 75 همچنین برای یک جفت مطالعه در مورد اینکه چگونه زندگی و کار در شرایط بی وزنی بر بدن آنها تأثیر می گذارد از عینک واقعیت مجازی و کاف فشار خون استفاده کردند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2024/09/iss071e608978.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T20:41:30.000Z"
-  },
-  {
-   "slug": "nasa-nm93yn",
-   "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids",
-   "title_fa": "آسمان تاریک، رگه های خیره کننده: راهنمای شما برای جوزاهای 2026",
-   "summary": "Some meteor showers ask a lot from skywatchers: a pre-dawn alarm, a drive out past the last streetlight, competing with an intrusive Moon. The Geminids are more generous. They get going early, they run until dawn, and all you need is a clear patch of sky. It’s the strongest annual meteor shower, with its busiest […]",
-   "summary_fa": "برخی از بارش‌های شهابی از آسمان‌نگاران چیزهای زیادی می‌پرسند: زنگ هشدار قبل از سحر، بیرون رفتن از آخرین چراغ خیابان، رقابت با ماه سرزده. جمینیدها سخاوتمندتر هستند. آنها زود می روند، تا سحر می دوند، و تنها چیزی که نیاز دارید یک تکه آسمان صاف است. این قوی‌ترین بارش شهابی سالانه است، با شلوغ‌ترین بارش",
-   "image": "https://www.nasa.gov/wp-content/uploads/2021/12/parkcitymeteor.jpeg?w=1776",
-   "link": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T17:19:15.000Z"
-  },
-  {
-   "slug": "science-ni1pqp",
-   "title": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",
-   "title_fa": "ادیسه مریخ 2001 ناسا فعالیت خود را متوقف کرد، پشتکار به علم بازگشت",
-   "summary": "NASA engineers are continuing to work on separate technical issues that paused science operations aboard the agency’s 2001 Mars Odyssey orbiter and Perseverance Mars rover. The Odyssey orbiter has come to the end of its mission, while the Perseverance rover has returned to science operations. After running numerous tests, the Odyssey team determined the orbiter’s […]",
-   "summary_fa": "مهندسان ناسا به کار بر روی مسائل فنی جداگانه ای ادامه می دهند که عملیات علمی را در مدارگرد مریخ اودیسه 2001 و مریخ نورد Perseverance این آژانس متوقف کرده است. مدارگرد Odyssey به پایان ماموریت خود رسیده است، در حالی که مریخ نورد Perseverance به عملیات علمی بازگشته است. پس از انجام آزمایشات متعدد، تیم Odyssey مدارگرد را تعیین کرد",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mo/spacecraft-illustrations/PIA04244~medium-ODY-16x9.jpg?w=1280&h=720&fit=clip",
-   "link": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T17:05:20.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
