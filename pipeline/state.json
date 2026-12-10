@@ -149031,9 +149031,21 @@
   "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/": {
    "fa": "2026-12-10T06:59:11.941294+00:00",
    "en": "2026-12-10T06:59:11.941294+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/": {
+   "fa": "2026-12-10T20:21:55.042236+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/": {
+   "title": "مطالعات قلب، تنفس و ورزش برنامه تحقیقاتی خدمه را در ایستگاه بسته بندی می کند",
+   "summary": "تحقیقات زیست پزشکی که تضمین می کند خدمه Expedition 75 در حالی که در شرایط بی وزنی زندگی می کنند سالم می مانند، برنامه ایستگاه فضایی بین المللی را در روز پنجشنبه پر کرد. تعمیر و نگهداری سخت افزار علمی و پشتیبانی حیات، روز را برای ساکنان مداری تکمیل کرد تا عملیات پیشرفته را در مدار پایین زمین ادامه دهند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-10T19:02:24+00:00",
+   "ts": "2026-12-10T20:21:55.042236+00:00"
+  },
   "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/": {
    "title": "چاندرا ناسا رکورد شکنی جفت سیاهچاله را تایید کرد",
    "summary": "بر اساس تحقیقات جدیدی که روز چهارشنبه منتشر شد، ستاره شناسان شواهد مستقیمی برای یافتن تنگ ترین جفت سیاهچاله های کلان پرجرم در جهان جوان با استفاده از رصدخانه پرتو ایکس چاندرا ناسا پیدا کردند. به نظر می رسد این غول های کیهانی تنها 570 سال نوری از هم فاصله داشته باشند که این کوچکترین جدایی از هر جفت سیاهچاله تایید شده در فاصله آن است، زمانی که جهان",
@@ -150374,15 +150386,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T20:39:38+00:00",
    "ts": "2026-11-17T21:38:54.899025+00:00"
-  },
-  "https://science.nasa.gov/missions/chandra/new-album-of-baby-star-sounds-shared-by-nasas-chandra/": {
-   "title": "آلبوم جدید Baby Star Sounds به اشتراک گذاشته شده توسط چاندرای ناسا",
-   "summary": "آلبوم جدیدی از رصدخانه پرتو ایکس چاندرا ناسا، عکس‌های فوری از ستاره‌های نوزاد را در سراسر کهکشان و فراتر از آن جمع‌آوری می‌کند و آن داده‌ها را به صدا تبدیل می‌کند. چهار صوت جدید از داده‌های ستاره‌هایی استفاده می‌کنند که به‌طور فعال در حال شکل‌گیری هستند که توسط چاندرا و سایر تلسکوپ‌های ناسا با مطالعه مکان‌هایی در جهان که در آن ستاره‌ها در حال حاضر متولد می‌شوند و",
-   "link": "https://science.nasa.gov/missions/chandra/new-album-of-baby-star-sounds-shared-by-nasas-chandra/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T20:26:17+00:00",
-   "ts": "2026-11-17T21:38:54.899025+00:00"
   }
  },
  "news_title_fp": {
@@ -151601,6 +151604,9 @@
   "d4f6681e532016fb": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "9b10673d9e7d66ad": {
+   "fa": "2026-12-10"
   }
  },
  "news_title_recent": [
