@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T16:28:28.902Z",
+ "generated_utc": "2026-12-10T16:48:42.532Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3493,6 +3493,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-ofh9uc",
+   "title": "Replica Spacesuit at Embassy of Italy",
+   "title_fa": null,
+   "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-10T16:12:40.000Z"
+  },
+  {
    "slug": "science-r0uizz",
    "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
    "title_fa": "APOD: 10 دسامبر 2026 - به سمت مرکز کهکشانی روم",
@@ -3563,18 +3575,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-09T19:26:45.000Z"
-  },
-  {
-   "slug": "nasa-hsmtxl",
-   "title": "A Colorful View from the International Space Station",
-   "title_fa": null,
-   "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T18:50:48.000Z"
   },
   {
    "slug": "science-1j8dtf7",
