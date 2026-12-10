@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T05:33:37.527Z",
+ "generated_utc": "2026-12-10T06:21:11.140Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3459,6 +3459,18 @@
  ],
  "news": [
   {
+   "slug": "science-r0uizz",
+   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-10T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-typhxm",
    "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
    "title_fa": "جوایز ناسا قرارداد پشتیبانی مهندسی حمل و نقل پایگاه ماه",
@@ -3541,30 +3553,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-09T18:14:54.000Z"
-  },
-  {
-   "slug": "nasa-15iaan7",
-   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-   "title_fa": null,
-   "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
-   "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T17:33:54.000Z"
-  },
-  {
-   "slug": "science-1ben89l",
-   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "title_fa": null,
-   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=1536&h=1536&fit=clip",
-   "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-09T17:30:08.000Z"
   },
   {
    "slug": "science-1j8dtf7",
