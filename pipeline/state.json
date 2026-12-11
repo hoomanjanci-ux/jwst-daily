@@ -123889,7 +123889,7 @@
   },
   "jw12525111001_0210g_00001_nrcblong_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "combo": "BD+60 1753|NIRCAM|F322W2",
    "sha256": "40d57aec452b27f8439278c418631a1771d9483e5dce2503ef688b413528b1d3",
    "score": 17.93,
@@ -123909,7 +123909,61 @@
    "meta_FILTER": "F322W2",
    "meta_INSTRUME": "NIRCAM",
    "bytes": 829440,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.3074,
+      "brightness": 0.2987,
+      "range": 0.4752,
+      "roi": 0.1793,
+      "score": 55.44
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 218,
+      "brightest_quadrant_percent": 47.706,
+      "width": 160,
+      "height": 161,
+      "sample_stride": 1,
+      "sample_count": 25730,
+      "finite_fraction": 0.998835,
+      "median": 284.6949157714844,
+      "robust_scatter": 62.511273994445794,
+      "above_5scatter_percent": 0.8473,
+      "p99_above_median_scatter": 4.646,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.3074,
+      "brightness": 0.2987,
+      "range": 0.4752,
+      "roi": 0.1793,
+      "score": 55.44
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 218,
+      "brightest_quadrant_percent": 47.706,
+      "width": 160,
+      "height": 161,
+      "sample_stride": 1,
+      "sample_count": 25730,
+      "finite_fraction": 0.998835,
+      "median": 284.6949157714844,
+      "robust_scatter": 62.511273994445794,
+      "above_5scatter_percent": 0.8473,
+      "p99_above_median_scatter": 4.646,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-11T08:33:39.566381+00:00"
   },
   "jw12525111001_0210g_00001_nrcb4_i2d.fits": {
    "channels": {},
@@ -176133,7 +176187,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-11T08:11:10.011335+00:00",
+ "paired_prepare_attempt_utc": "2026-12-11T08:31:10.907269+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
