@@ -151061,7 +151061,8 @@
    "en": "2026-12-10T20:21:55.042236+00:00"
   },
   "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/": {
-   "fa": "2026-12-11T00:23:20.491368+00:00"
+   "fa": "2026-12-11T00:23:20.491368+00:00",
+   "en": "2026-12-11T00:23:20.491368+00:00"
   }
  },
  "news_archive": {
@@ -153642,7 +153643,8 @@
    "en": "2026-12-10"
   },
   "d358380849b2e49b": {
-   "fa": "2026-12-11"
+   "fa": "2026-12-11",
+   "en": "2026-12-11"
   }
  },
  "news_title_recent": [
@@ -154849,6 +154851,10 @@
   [
    "d358380849b2e49b",
    "rock patterns on moon reveal hidden history nasa scientists find"
+  ],
+  [
+   "f64576abd535ac3a",
+   "replica spacesuit at embassy of italy"
   ]
  ],
  "combo_seen": {
