@@ -166457,9 +166457,21 @@
   "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/": {
    "fa": "2026-12-11T03:49:05.732282+00:00",
    "en": "2026-12-11T03:49:05.732282+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/": {
+   "fa": "2026-12-11T10:40:27.679024+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/": {
+   "title": "APOD: 11 دسامبر 2026 - کهکشان ها در کوره",
+   "summary": "APOD Science APOD APOD: 2026 11 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز کهکشان ها در",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-11T05:05:00+00:00",
+   "ts": "2026-12-11T10:40:27.679024+00:00"
+  },
   "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/": {
    "title": "وویجر 1 ناسا دوباره داده ها را به زمین ارسال می کند",
    "summary": "در 8 دسامبر، وویجر 1 ناسا ارسال داده های مهندسی به زمین را از سر گرفت. فضاپیما به طور غیرمنتظره ای ارسال داده ها را در 14 نوامبر متوقف کرده بود، اما همچنان به ارسال آنچه سیگنال حامل نامیده می شود، سیگنال رادیویی که معمولاً داده های علمی و مهندسی را به آنتن های زمینی می برد، ادامه داد. داده های مهندسی یا تله متری که وویجر 1 در حال بازگرداندن آن است",
@@ -167800,15 +167812,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T18:18:16+00:00",
    "ts": "2026-11-18T03:33:32.534939+00:00"
-  },
-  "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/": {
-   "title": "پایان ماموریت ترا ناسا",
-   "summary": "پس از 27 سال ارائه بینش در مورد جو به هم پیوسته زمین، زمین ها، اقیانوس ها و زیست شناسی، ماهواره Terra ناسا جمع آوری داده های علمی را در 1 دسامبر متوقف خواهد کرد. Terra، اسب کاری سیستم رصد زمین، برای یک ماموریت شش ساله طراحی شده است. پس از بیش از چهار برابر عملیات، سیستم های فضاپیما در حال پیر شدن و مدار آن است",
-   "link": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-17T17:50:37+00:00",
-   "ts": "2026-11-18T03:33:32.534939+00:00"
   }
  },
  "news_title_fp": {
@@ -169051,6 +169054,9 @@
   "bc07594acbb0ef48": {
    "fa": "2026-12-11",
    "en": "2026-12-11"
+  },
+  "c935607425f8f5bb": {
+   "fa": "2026-12-11"
   }
  },
  "news_title_recent": [
