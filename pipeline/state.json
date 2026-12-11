@@ -151063,6 +151063,9 @@
   "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/": {
    "fa": "2026-12-11T00:23:20.491368+00:00",
    "en": "2026-12-11T00:23:20.491368+00:00"
+  },
+  "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/": {
+   "fa": "2026-12-11T00:23:20.491368+00:00"
   }
  },
  "news_archive": {
@@ -151073,6 +151076,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-10T21:11:31+00:00",
+   "ts": "2026-12-11T00:23:20.491368+00:00"
+  },
+  "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/": {
+   "title": "ماکت لباس فضایی در سفارت ایتالیا",
+   "summary": "یک ماکت لباس فضایی در روز فضایی ایتالیا در سفارت ایتالیا در واشنگتن، سه شنبه، 8 دسامبر 2026 مشاهده می شود. مدیر ناسا جارد ایزاکمن و سفیر و کمیسر ویژه آژانس فضایی ایتالیا، ماریو کاسپیتو، در این رویداد، توافق نامه ای را برای ماژول سکونت چندمنظوره امضا کردند و نقش NASA ایتالیا را در حمایت از BasoneSA رسمی کردند.",
+   "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-10T16:12:40+00:00",
    "ts": "2026-12-11T00:23:20.491368+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/": {
@@ -152406,15 +152418,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T21:50:34+00:00",
    "ts": "2026-11-17T23:00:09.114743+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/17/cardiac-research-exercise-studies-on-station-keeping-crews-healthy/": {
-   "title": "تحقیقات قلبی، مطالعات ورزشی در مورد سلامت خدمه ایستگاه",
-   "summary": "تحقیقات قلبی و تمرینات فضایی آزمایش‌های اصلی برای خدمه اکسپدیشن ۷۵ در روز سه‌شنبه بود. ساکنان ایستگاه فضایی بین المللی نیز در حال آماده سازی نمونه های علمی برای بازگشت به زمین هستند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/17/cardiac-research-exercise-studies-on-station-keeping-crews-healthy/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-17T19:28:52+00:00",
-   "ts": "2026-11-17T22:42:47.473584+00:00"
   }
  },
  "news_title_fp": {
@@ -153645,6 +153648,9 @@
   "d358380849b2e49b": {
    "fa": "2026-12-11",
    "en": "2026-12-11"
+  },
+  "f64576abd535ac3a": {
+   "fa": "2026-12-11"
   }
  },
  "news_title_recent": [
