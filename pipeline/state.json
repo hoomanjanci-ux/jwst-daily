@@ -161683,32 +161683,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-10T10:55:59.513158+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-10T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-10T10:56:03.012284+00:00"
-  },
-  {
    "started_utc": "2026-12-10T11:15:58.541487+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -163048,6 +163022,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-11T03:47:52.629548+00:00"
+  },
+  {
+   "started_utc": "2026-12-11T03:48:58.852349+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 3,
+    "next_window": "2026-12-11T09:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+     "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+     "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-11T03:49:29.458081+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -164345,7 +164357,8 @@
    "en": "2026-12-11T03:49:05.732282+00:00"
   },
   "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/": {
-   "fa": "2026-12-11T03:49:05.732282+00:00"
+   "fa": "2026-12-11T03:49:05.732282+00:00",
+   "en": "2026-12-11T03:49:05.732282+00:00"
   }
  },
  "news_archive": {
@@ -166938,18 +166951,11 @@
    "en": "2026-12-11"
   },
   "bc07594acbb0ef48": {
-   "fa": "2026-12-11"
+   "fa": "2026-12-11",
+   "en": "2026-12-11"
   }
  },
  "news_title_recent": [
-  [
-   "0669aecfcc0b6025",
-   "nasa s swift mission ends leaves behind scientific bonanza"
-  ],
-  [
-   "24fa6fb786f1684d",
-   "nasa s swift mission ends ahead of re entry"
-  ],
   [
    "46eec26156f3194d",
    "science release webb provides crash course on planet shattering collisions"
