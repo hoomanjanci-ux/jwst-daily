@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T17:10:06.271Z",
+ "generated_utc": "2026-12-11T17:27:40.054Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3560,6 +3560,30 @@
   }
  ],
  "news": [
+  {
+   "slug": "nasa-dkxeat",
+   "title": "Airplane Parts and Function",
+   "title_fa": null,
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-11T17:02:03.000Z"
+  },
+  {
+   "slug": "nasa-ie7u2r",
+   "title": "Fuselage",
+   "title_fa": null,
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-11T17:01:46.000Z"
+  },
   {
    "slug": "science-2asrle",
    "title": "NASA’s Voyager 1 Sending Data to Earth Again",
