@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T21:27:38.213Z",
+ "generated_utc": "2026-12-11T21:50:08.046Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3561,12 +3561,24 @@
  ],
  "news": [
   {
+   "slug": "nasa-hi32mv",
+   "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
+   "title_fa": null,
+   "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg?w=1920&h=1213&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-11T21:39:41.000Z"
+  },
+  {
    "slug": "nasa-11g3wnu",
    "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
    "title_fa": null,
    "summary": "Muscle health, stem cells, and biocontamination were the primary research objectives aboard the International Space Station at the end of the week. The Expedition 75 crew members also conducted a muscle endurance test and organized spacewalking hardware.",
    "summary_fa": null,
-   "image": "https://images-assets.nasa.gov/image/iss075e0227303/iss075e0227303~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "image": "https://images-assets.nasa.gov/image/iss075e0301359/iss075e0301359~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
    "link": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
