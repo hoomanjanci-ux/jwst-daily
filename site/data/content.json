@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T00:23:51.094Z",
+ "generated_utc": "2026-12-11T00:47:10.404Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,40 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw10202006001-08101-00002-nrcalong-rate",
+   "product": "jw10202006001_08101_00002_nrcalong_rate.fits",
+   "published_utc": "2026-12-11T00:46:42.852517+00:00",
+   "target": null,
+   "instrument": "NIRCAM",
+   "detector": "NRCALONG",
+   "filter": "F356W",
+   "obs_date": "2026-12-02",
+   "proposal": "10202",
+   "score": 58.25,
+   "quality_score": 81,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw10202006001-08101-00002-nrcalong-i2d",
+   "product": "jw10202006001_08101_00002_nrcalong_i2d.fits",
+   "published_utc": "2026-12-11T00:44:44.195552+00:00",
+   "target": null,
+   "instrument": "NIRCAM",
+   "detector": "NRCALONG",
+   "filter": "F356W",
+   "obs_date": "2026-12-02",
+   "proposal": "10202",
+   "score": 41.76,
+   "quality_score": 76.72,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw12537024001-02102-00003-nrcb2-i2d",
    "product": "jw12537024001_02102_00003_nrcb2_i2d.fits",
