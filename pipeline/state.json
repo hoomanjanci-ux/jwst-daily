@@ -166425,7 +166425,8 @@
    "en": "2026-12-11T14:41:06.359806+00:00"
   },
   "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/": {
-   "fa": "2026-12-11T21:19:08.923130+00:00"
+   "fa": "2026-12-11T21:19:08.923130+00:00",
+   "en": "2026-12-11T21:19:08.923130+00:00"
   }
  },
  "news_archive": {
@@ -169030,7 +169031,8 @@
    "en": "2026-12-11"
   },
   "59b4293ec842b9f1": {
-   "fa": "2026-12-11"
+   "fa": "2026-12-11",
+   "en": "2026-12-11"
   }
  },
  "news_title_recent": [
@@ -170237,6 +170239,10 @@
   [
    "59b4293ec842b9f1",
    "airplane parts and function"
+  ],
+  [
+   "5b085782f26ceac6",
+   "fuselage"
   ]
  ],
  "combo_seen": {
