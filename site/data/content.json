@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T18:49:22.037Z",
+ "generated_utc": "2026-12-11T19:09:01.683Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3561,6 +3561,42 @@
  ],
  "news": [
   {
+   "slug": "nasa-11g3wnu",
+   "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
+   "title_fa": null,
+   "summary": "Muscle health, stem cells, and biocontamination were the primary research objectives aboard the International Space Station at the end of the week. The Expedition 75 crew members also conducted a muscle endurance test and organized spacewalking hardware.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0227303/iss075e0227303~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-11T18:47:19.000Z"
+  },
+  {
+   "slug": "science-1j44zgw",
+   "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
+   "title_fa": null,
+   "summary": "NASA’s Nancy Grace Roman Space Telescope has officially arrived at its operational orbit around the second Sun-Earth Lagrange point (L2).",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014500/a014573/RST_ThrusterPush_shot_4k_60_ProRes-00325_print.jpg?w=1024&h=576&fit=clip",
+   "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-11T18:19:04.000Z"
+  },
+  {
+   "slug": "science-mwlukg",
+   "title": "NASA’s Perseverance Returns to Normal Radio Operations",
+   "title_fa": null,
+   "summary": "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities. Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to relay to Earth, did not send the usual series of electronic ping “heartbeats” to its main computer. Following late-November checkouts, […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/Mars_Perseverance_%20Sol-2063_rear-left-hazcam_raw_cap.jpg?w=1280&h=960&fit=clip",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-11T18:00:08.000Z"
+  },
+  {
    "slug": "nasa-dkxeat",
    "title": "Airplane Parts and Function",
    "title_fa": null,
@@ -3667,42 +3703,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-09T15:38:28.000Z"
-  },
-  {
-   "slug": "nasa-1phfs2",
-   "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
-   "title_fa": "برنامه تحقیقاتی برتر مطالعات ترمیم زخم و ساخت قمری",
-   "summary": "Research operations exploring wound healing techniques and lunar habitat construction topped the schedule aboard the International Space Station on Tuesday. The Expedition 75 residents also wore virtual reality goggles and blood pressure cuffs for a pair of studies investigating how living and working in weightlessness is affecting their bodies.",
-   "summary_fa": "عملیات تحقیقاتی برای بررسی تکنیک‌های ترمیم زخم و ساخت زیستگاه در ماه، روز سه‌شنبه در ایستگاه فضایی بین‌المللی در صدر جدول قرار گرفت. ساکنان اکسپدیشن 75 همچنین برای یک جفت مطالعه در مورد اینکه چگونه زندگی و کار در شرایط بی وزنی بر بدن آنها تأثیر می گذارد از عینک واقعیت مجازی و کاف فشار خون استفاده کردند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2024/09/iss071e608978.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T20:41:30.000Z"
-  },
-  {
-   "slug": "nasa-nm93yn",
-   "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids",
-   "title_fa": "آسمان تاریک، رگه های خیره کننده: راهنمای شما برای جوزاهای 2026",
-   "summary": "Some meteor showers ask a lot from skywatchers: a pre-dawn alarm, a drive out past the last streetlight, competing with an intrusive Moon. The Geminids are more generous. They get going early, they run until dawn, and all you need is a clear patch of sky. It’s the strongest annual meteor shower, with its busiest […]",
-   "summary_fa": "برخی از بارش‌های شهابی از آسمان‌نگاران چیزهای زیادی می‌پرسند: زنگ هشدار قبل از سحر، بیرون رفتن از آخرین چراغ خیابان، رقابت با ماه سرزده. جمینیدها سخاوتمندتر هستند. آنها زود می روند، تا سحر می دوند، و تنها چیزی که نیاز دارید یک تکه آسمان صاف است. این قوی‌ترین بارش شهابی سالانه است، با شلوغ‌ترین بارش",
-   "image": "https://www.nasa.gov/wp-content/uploads/2021/12/parkcitymeteor.jpeg?w=1776",
-   "link": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T17:19:15.000Z"
-  },
-  {
-   "slug": "science-ni1pqp",
-   "title": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",
-   "title_fa": "ادیسه مریخ 2001 ناسا فعالیت خود را متوقف کرد، پشتکار به علم بازگشت",
-   "summary": "NASA engineers are continuing to work on separate technical issues that paused science operations aboard the agency’s 2001 Mars Odyssey orbiter and Perseverance Mars rover. The Odyssey orbiter has come to the end of its mission, while the Perseverance rover has returned to science operations. After running numerous tests, the Odyssey team determined the orbiter’s […]",
-   "summary_fa": "مهندسان ناسا به کار بر روی مسائل فنی جداگانه ای ادامه می دهند که عملیات علمی را در مدارگرد مریخ اودیسه 2001 و مریخ نورد Perseverance این آژانس متوقف کرده است. مدارگرد Odyssey به پایان ماموریت خود رسیده است، در حالی که مریخ نورد Perseverance به عملیات علمی بازگشته است. پس از انجام آزمایشات متعدد، تیم Odyssey مدارگرد را تعیین کرد",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mo/spacecraft-illustrations/PIA04244~medium-ODY-16x9.jpg?w=1280&h=720&fit=clip",
-   "link": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-08T17:05:20.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
