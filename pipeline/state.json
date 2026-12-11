@@ -166408,9 +166408,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/": {
    "fa": "2026-12-11T10:40:27.679024+00:00",
    "en": "2026-12-11T10:40:27.679024+00:00"
+  },
+  "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/": {
+   "fa": "2026-12-11T14:41:06.359806+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/": {
+   "title": "کاوشگر سرعت سیم داغ",
+   "summary": "کاوشگر سرعت سیم داغ در برخی از آزمایش‌های تونل باد، این مدل برای ارائه اطلاعات تشخیصی در مورد جریان هوا در اطراف مدل ابزار دقیقی دارد. ابزار دقیق تشخیصی شامل شیرهای فشار استاتیک، شن کش فشار کل، سرعت سنجی داپلر لیزری و پروب های سرعت سیم داغ است. یک تست تشخیصی عملکرد کلی هواپیما را ارائه نمی دهد اما کمک می کند",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-11T14:05:32+00:00",
+   "ts": "2026-12-11T14:41:06.359806+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/": {
    "title": "APOD: 11 دسامبر 2026 - کهکشان ها در کوره",
    "summary": "APOD Science APOD APOD: 2026 11 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز کهکشان ها در",
@@ -167751,15 +167763,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-17T17:00:29+00:00",
    "ts": "2026-11-18T03:55:04.944662+00:00"
-  },
-  "https://www.nasa.gov/missions/station/nicer-status-updates/": {
-   "title": "به روز رسانی وضعیت NICER",
-   "summary": "17 نوامبر 2026 تلسکوپ NICER ناسا به عملیات علمی پایان داد پس از شش سال و نیم مطالعه جهان پس از مأموریت اولیه خود، تلسکوپ NICER (کاوشگر ترکیب داخلی ستاره نوترونی) ناسا در ایستگاه فضایی بین المللی به عملیات علمی پایان داد. تیم‌های ماموریت و ایستگاه فضایی اکنون بر برنامه‌هایی برای نهایی کردن 8 سال NICER متمرکز شده‌اند",
-   "link": "https://www.nasa.gov/missions/station/nicer-status-updates/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T18:18:16+00:00",
-   "ts": "2026-11-18T03:33:32.534939+00:00"
   }
  },
  "news_title_fp": {
@@ -169006,6 +169009,9 @@
   "c935607425f8f5bb": {
    "fa": "2026-12-11",
    "en": "2026-12-11"
+  },
+  "2104cb5ff5f0b218": {
+   "fa": "2026-12-11"
   }
  },
  "news_title_recent": [
