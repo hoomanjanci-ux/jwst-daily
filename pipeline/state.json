@@ -151059,9 +151059,21 @@
   "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/": {
    "fa": "2026-12-10T20:21:55.042236+00:00",
    "en": "2026-12-10T20:21:55.042236+00:00"
+  },
+  "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/": {
+   "fa": "2026-12-11T00:23:20.491368+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/": {
+   "title": "دانشمندان ناسا دریافتند الگوهای سنگی در ماه تاریخچه پنهان را آشکار می کند",
+   "summary": "دانشمندان ناسا نحوه توزیع سنگ ها در دشت های گدازه ای نزدیک ماه را مطالعه کردند تا بفهمند که این الگو چه چیزی را در مورد تاریخ زمین شناسی یک منطقه نشان می دهد. استفاده از تخمین‌های صخره‌ای سطح، بر اساس اندازه‌گیری‌های دمای سطح از LRO (مدارگرد شناسایی ماه) ناسا و ارجاع به نقشه‌های موجود که سن سطح را با شمارش دهانه‌ها تخمین می‌زنند.",
+   "link": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-10T21:11:31+00:00",
+   "ts": "2026-12-11T00:23:20.491368+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/": {
    "title": "مطالعات قلب، تنفس و ورزش برنامه تحقیقاتی خدمه را در ایستگاه بسته بندی می کند",
    "summary": "تحقیقات زیست پزشکی که تضمین می کند خدمه Expedition 75 در حالی که در شرایط بی وزنی زندگی می کنند سالم می مانند، برنامه ایستگاه فضایی بین المللی را در روز پنجشنبه پر کرد. تعمیر و نگهداری سخت افزار علمی و پشتیبانی حیات، روز را برای ساکنان مداری تکمیل کرد تا عملیات پیشرفته را در مدار پایین زمین ادامه دهند.",
@@ -152402,15 +152414,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-17T19:28:52+00:00",
    "ts": "2026-11-17T22:42:47.473584+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/": {
-   "title": "ناسا سی و پنجمین ماموریت تدارکاتی اسپیس ایکس را در مورد خروج ایستگاه فضایی پوشش می دهد",
-   "summary": "ناسا و شرکای بین‌المللی آن قرار است نمونه‌های تحقیقاتی علمی و سخت‌افزار را دریافت کنند، زیرا فضاپیمای SpaceX Dragon زودتر از چهارشنبه ۱۸ نوامبر ایستگاه فضایی بین‌المللی را برای بازگشت به زمین ترک می‌کند. در انتظار شرایط آب و هوایی، فضاپیمای دراگون در ساعت 11:05 صبح به وقت شرق شرق از بندر فضایی ماژول هارمونی خارج می شود.",
-   "link": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T19:16:22+00:00",
-   "ts": "2026-11-17T22:42:47.473584+00:00"
   }
  },
  "news_title_fp": {
@@ -153637,6 +153640,9 @@
   "bb946c516cea898c": {
    "fa": "2026-12-10",
    "en": "2026-12-10"
+  },
+  "d358380849b2e49b": {
+   "fa": "2026-12-11"
   }
  },
  "news_title_recent": [
