@@ -164341,7 +164341,8 @@
    "en": "2026-12-11T00:23:20.491368+00:00"
   },
   "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/": {
-   "fa": "2026-12-11T03:49:05.732282+00:00"
+   "fa": "2026-12-11T03:49:05.732282+00:00",
+   "en": "2026-12-11T03:49:05.732282+00:00"
   }
  },
  "news_archive": {
@@ -166930,7 +166931,8 @@
    "en": "2026-12-11"
   },
   "69e40baaedf6ebba": {
-   "fa": "2026-12-11"
+   "fa": "2026-12-11",
+   "en": "2026-12-11"
   }
  },
  "news_title_recent": [
@@ -168137,6 +168139,10 @@
   [
    "69e40baaedf6ebba",
    "nasa s voyager 1 sending data to earth again"
+  ],
+  [
+   "bc07594acbb0ef48",
+   "nasa s parker solar probe marks 30th solar encounter"
   ]
  ],
  "combo_seen": {
