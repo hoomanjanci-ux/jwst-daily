@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T14:35:31.172Z",
+ "generated_utc": "2026-12-11T14:41:20.996Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3543,30 +3543,6 @@
   }
  ],
  "news": [
-  {
-   "slug": "nasa-1p45bl0",
-   "title": "Hot-Wire Velocity Probe",
-   "title_fa": null,
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hot-Wire Velocity Probe In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Diagnostic instrumentation includes static pressure taps, total pressure rakes, laser Doppler velocimetry, and hot-wire velocity probes. A diagnostic test does not provide overall aircraft performance but helps […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-100105.png?w=1056",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-11T14:05:32.000Z"
-  },
-  {
-   "slug": "nasa-1oynoil",
-   "title": "Laser Doppler Velocimetry – LDV",
-   "title_fa": null,
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Laser Doppler Velocimetry – LDV In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Diagnostic instrumentation includes static pressure taps, total pressure rakes, hot-wire velocity probes, and laser Doppler velocimetry. A diagnostic test does not provide overall aircraft performance […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-16-104400.png?w=1047",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/laser-doppler/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-11T14:04:04.000Z"
-  },
   {
    "slug": "science-2asrle",
    "title": "NASA’s Voyager 1 Sending Data to Earth Again",

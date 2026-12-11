@@ -163720,33 +163720,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-10T23:00:57.491394+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 2,
-    "next_window": "2026-12-11T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-10T23:02:56.074358+00:00"
-  },
-  {
    "started_utc": "2026-12-10T23:20:56.559681+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165105,6 +165078,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-11T14:35:19.242838+00:00"
+  },
+  {
+   "started_utc": "2026-12-11T14:41:01.849085+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": "2026-12-11/18",
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "sent",
+    "ready_pairs": 1,
+    "next_window": "2026-12-12T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/"
+    ],
+    "en": [
+     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-11T14:41:18.232026+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166410,7 +166419,8 @@
    "en": "2026-12-11T10:40:27.679024+00:00"
   },
   "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/": {
-   "fa": "2026-12-11T14:41:06.359806+00:00"
+   "fa": "2026-12-11T14:41:06.359806+00:00",
+   "en": "2026-12-11T14:41:06.359806+00:00"
   }
  },
  "news_archive": {
@@ -169011,14 +169021,11 @@
    "en": "2026-12-11"
   },
   "2104cb5ff5f0b218": {
-   "fa": "2026-12-11"
+   "fa": "2026-12-11",
+   "en": "2026-12-11"
   }
  },
  "news_title_recent": [
-  [
-   "962bd9fdbc95615f",
-   "photo release webb reveals stunning panorama of star formation"
-  ],
   [
    "5e13542ab5ce515b",
    "science release webb reveals dust and water surviving in the extreme environment"
