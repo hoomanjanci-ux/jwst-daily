@@ -161529,32 +161529,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-10T09:15:56.393662+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-10/12",
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 0,
-    "next_window": "2026-12-10T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-10T09:15:59.235618+00:00"
-  },
-  {
    "started_utc": "2026-12-10T09:35:57.607506+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -162900,6 +162874,36 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-11T02:25:13.920252+00:00"
+  },
+  {
+   "started_utc": "2026-12-11T02:31:11.591894+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": "2026-12-11/06",
+    "published": [
+     "jw12517014001_0310a_00004_nrcb1_i2d.fits"
+    ],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "sent",
+    "ready_pairs": 2,
+    "next_window": "2026-12-11T09:00:00+03:30"
+   },
+   "published": [
+    "jw12517014001_0310a_00004_nrcb1_i2d.fits"
+   ],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-11T02:31:19.908663+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
