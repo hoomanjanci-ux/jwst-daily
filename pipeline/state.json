@@ -164343,6 +164343,9 @@
   "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/": {
    "fa": "2026-12-11T03:49:05.732282+00:00",
    "en": "2026-12-11T03:49:05.732282+00:00"
+  },
+  "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/": {
+   "fa": "2026-12-11T03:49:05.732282+00:00"
   }
  },
  "news_archive": {
@@ -164353,6 +164356,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-11T00:44:45+00:00",
+   "ts": "2026-12-11T03:49:05.732282+00:00"
+  },
+  "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/": {
+   "title": "کاوشگر خورشیدی پارکر ناسا سی امین برخورد با خورشید را نشان می دهد",
+   "summary": "در 1 دسامبر، کاوشگر خورشیدی پارکر ناسا سی امین نزدیک شدن نزدیک خود به خورشید را تکمیل کرد. این فضاپیما در 5 دسامبر با کنترلرهای پرواز در آزمایشگاه فیزیک کاربردی جانز هاپکینز، جایی که کاوشگر خورشیدی پارکر نیز طراحی و ساخته شد، بررسی شد و صدایی را مخابره کرد که نشان می‌دهد سیستم‌های آن به طور عادی کار می‌کنند. زوم کردن اطراف",
+   "link": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-09T17:01:29+00:00",
    "ts": "2026-12-11T03:49:05.732282+00:00"
   },
   "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/": {
@@ -165686,15 +165698,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-17T17:50:37+00:00",
    "ts": "2026-11-18T03:33:32.534939+00:00"
-  },
-  "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/": {
-   "title": "ناسا مسابقه دانشجویی سیستم های انرژی هسته ای را راه اندازی کرد",
-   "summary": "چالش ناسا برای کاوش دانش آموزان سه شنبه، 17 نوامبر آغاز شد. چالش علوم، مهندسی، فناوری و ریاضیات (STEM) از دانش آموزان کلاس دوازدهم در ایالات متحده از مهدکودک ها دعوت می کند تا درباره سیستم های انرژی هسته ای فضایی بیاموزند و نشان دهند که چگونه این \"باتری های\" هسته ای می توانند به دید اکتشاف ماه آنها کمک کنند. از دانش آموزان نیز دعوت به نوشتن می شود",
-   "link": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-17T22:02:48+00:00",
-   "ts": "2026-11-17T23:00:09.114743+00:00"
   }
  },
  "news_title_fp": {
@@ -166933,6 +166936,9 @@
   "69e40baaedf6ebba": {
    "fa": "2026-12-11",
    "en": "2026-12-11"
+  },
+  "bc07594acbb0ef48": {
+   "fa": "2026-12-11"
   }
  },
  "news_title_recent": [
