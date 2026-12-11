@@ -140044,82 +140044,27 @@
    "status": "legacy_v01"
   },
   "jw10202006001_08101_00002_nrcalong_rate.fits": {
-   "channels": {},
-   "status": "ready",
+   "channels": {
+    "fa_ai": "sent",
+    "en_ai": "sent"
+   },
+   "status": "published",
    "score": 58.25,
    "analyzed_utc": "2026-12-11T00:46:42.975419+00:00",
    "analysis": "analyses/2026/12/11/jw10202006001_08101_00002_nrcalong_rate.fits.json",
-   "cand": {
-    "filename": "jw10202006001_08101_00002_nrcalong_rate.fits",
-    "size_mb": 80.082,
-    "uri": "mast:JWST/product/jw10202006001_08101_00002_nrcalong_rate.fits",
-    "proposal": "10202",
-    "obs_id": "jw10202006001_08101_00002_nrcalong",
-    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10202006001_08101_00002_nrcalong_rate.fits",
-    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw10202006001_08101_00002_nrcalong_rate.fits",
-    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10202006001_08101_00002_nrcalong_rate.jpg"
-   },
    "meta_TARGNAME": "",
    "meta_FILTER": "F356W",
    "meta_INSTRUME": "NIRCAM",
    "combo": "|NIRCAM|F356W",
    "sha256": "5805bf3b4e3ef9479df728fbffedd70808ccda432f50e9fe887d9823a057a380",
    "bytes": 83972160,
-   "published_utc": null,
+   "published_utc": "2026-12-11T08:30:36.897Z",
    "analysis_revision": 3,
-   "quality_log": {
-    "fa": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.6838,
-      "brightness": 0.5723,
-      "range": 1.0,
-      "roi": 0.5825,
-      "score": 81.0
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 13184,
-      "brightest_quadrant_percent": 35.308,
-      "width": 2048,
-      "height": 2048,
-      "sample_stride": 3,
-      "sample_count": 448954,
-      "finite_fraction": 0.962411,
-      "median": 0.21366480737924576,
-      "robust_scatter": 0.021265010529756545,
-      "above_5scatter_percent": 2.9366,
-      "p99_above_median_scatter": 14.77,
-      "bunit": "DN/s"
-     },
-     "method": "measured-data-analysis-v3"
-    },
-    "en": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.6838,
-      "brightness": 0.5723,
-      "range": 1.0,
-      "roi": 0.5825,
-      "score": 81.0
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 13184,
-      "brightest_quadrant_percent": 35.308,
-      "width": 2048,
-      "height": 2048,
-      "sample_stride": 3,
-      "sample_count": 448954,
-      "finite_fraction": 0.962411,
-      "median": 0.21366480737924576,
-      "robust_scatter": 0.021265010529756545,
-      "above_5scatter_percent": 2.9366,
-      "p99_above_median_scatter": 14.77,
-      "bunit": "DN/s"
-     },
-     "method": "measured-data-analysis-v3"
-    }
-   },
-   "paired_ready_utc": "2026-12-11T00:46:58.402232+00:00"
+   "paired_ready_utc": "2026-12-11T00:46:58.402232+00:00",
+   "analysis_slot": "2026-12-11/12",
+   "research_sha256": "5581b124e7e32beaf0fd4f1b0a0fa8062d24d4dca53b0c7c9f6a2394a22265f6",
+   "site_archive": "ok",
+   "d1_sync": "ok"
   },
   "jw10202006001_08101_00002_nrca1_rate.fits": {
    "channels": {},
@@ -163762,13 +163707,16 @@
    "status": "legacy_v01"
   },
   "jw10046006008_02101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw10046006008_02101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw10046006008_02101_00004_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   }
  },
  "runs": [
@@ -170268,7 +170216,7 @@
   "HD 56161|NIRCAM|F300M": "2026-10-28T14:30:39.589Z",
   "HD 19467|NIRCAM|F250M": "2026-10-29T02:30:38.102Z",
   "|NIRCAM|F150W": "2026-12-05T14:30:36.649Z",
-  "|NIRCAM|F356W": "2026-10-29T08:30:40.014Z",
+  "|NIRCAM|F356W": "2026-12-11T08:30:36.897Z",
   "RXCJ0018+1626|NIRCAM|F115W": "2026-11-13T14:30:38.040Z",
   "RXCJ0018+1626|NIRCAM|F210M": "2026-10-30T02:30:39.354Z",
   "LMC|NIRCAM|F150W": "2026-11-29T02:30:36.072Z",
@@ -176089,9 +176037,35 @@
   "2026-12-11/12": {
    "start": "2026-12-11T08:30:00.000Z",
    "end": "2026-12-11T09:30:00.000Z",
-   "status": "waiting",
-   "product": null,
-   "note": null,
+   "status": "sent",
+   "product": "jw10202006001_08101_00002_nrcalong_rate.fits",
+   "delivery": {
+    "en": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       658,
+       659,
+       660,
+       661
+      ],
+      "utc": "2026-12-11T08:30:36.667Z"
+     }
+    },
+    "fa": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       654,
+       655,
+       656,
+       657
+      ],
+      "utc": "2026-12-11T08:30:35.604Z"
+     }
+    }
+   },
+   "completed_utc": "2026-12-11T08:30:36.897Z",
    "sender": "cloudflare"
   },
   "2026-12-11/09": {
