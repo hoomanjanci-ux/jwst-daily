@@ -161579,6 +161579,81 @@
   "jw10046015021_02101_00004_nrcalong_rate.fits": {
    "channels": {},
    "status": "legacy_v01"
+  },
+  "jw06882063001_04101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882-o063_t028_nircam_clear-f444w_i2d.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw06882063001_04101_00004_nrcalong_rate.fits": {
+   "channels": {}
   }
  },
  "runs": [
@@ -173914,7 +173989,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-11T02:51:08.099810+00:00",
+ "paired_prepare_attempt_utc": "2026-12-11T03:45:59.397861+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
