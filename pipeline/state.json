@@ -148414,33 +148414,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-10T07:30:58.764716+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-10T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-10T07:35:04.929362+00:00"
-  },
-  {
    "started_utc": "2026-12-10T07:50:55.122304+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -149776,6 +149749,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-11T00:21:00.509789+00:00"
+  },
+  {
+   "started_utc": "2026-12-11T00:23:15.455205+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-11T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+     "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+     "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-11T00:23:45.230759+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -151065,7 +151076,8 @@
    "en": "2026-12-11T00:23:20.491368+00:00"
   },
   "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/": {
-   "fa": "2026-12-11T00:23:20.491368+00:00"
+   "fa": "2026-12-11T00:23:20.491368+00:00",
+   "en": "2026-12-11T00:23:20.491368+00:00"
   }
  },
  "news_archive": {
@@ -153650,18 +153662,11 @@
    "en": "2026-12-11"
   },
   "f64576abd535ac3a": {
-   "fa": "2026-12-11"
+   "fa": "2026-12-11",
+   "en": "2026-12-11"
   }
  },
  "news_title_recent": [
-  [
-   "e69dd6bc53416f51",
-   "nasa partners accelerate lander development for 2028 moon missions"
-  ],
-  [
-   "6d184d2ca7672425",
-   "nasa s artemis iii mission to test future moon lander operations"
-  ],
   [
    "0669aecfcc0b6025",
    "nasa s swift mission ends leaves behind scientific bonanza"
