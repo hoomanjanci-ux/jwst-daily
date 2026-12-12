@@ -166363,6 +166363,9 @@
   "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/": {
    "fa": "2026-12-11T21:19:08.923130+00:00",
    "en": "2026-12-11T21:19:08.923130+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/": {
+   "en": "2026-12-12T07:35:24.864613+00:00"
   }
  },
  "news_archive": {
@@ -168973,6 +168976,9 @@
   "5b085782f26ceac6": {
    "fa": "2026-12-11",
    "en": "2026-12-11"
+  },
+  "b2b91a3f177de61c": {
+   "en": "2026-12-12"
   }
  },
  "news_title_recent": [
@@ -170179,6 +170185,10 @@
   [
    "b2b91a3f177de61c",
    "apod 2026 december 12 phaethon s brood"
+  ],
+  [
+   "3fdc1079172529e3",
+   "muscle and stem cell studies on station aim to improve human health"
   ]
  ],
  "combo_seen": {
