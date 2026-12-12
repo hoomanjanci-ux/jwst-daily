@@ -111408,11 +111408,15 @@
   },
   "jw12517014001_0310a_00003_nrcblong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "SDSS J161814.23+000008.6|NIRCAM|F277W",
+   "sha256": "75b110596aff70ac165e446106ed6d1cf1aa51f9493295025ab6b6c3d08d3f98"
   },
   "jw12517014001_03108_00003_nrcblong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "SDSS J161814.23+000008.6|NIRCAM|F277W",
+   "sha256": "e034b8b5356804b323e5967d38a13f604b6bea0f1bf668f064aea665b1d968b8"
   },
   "jw12517014001_0310a_00002_nrcblong_i2d.fits": {
    "channels": {},
@@ -170320,7 +170324,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-12",
-  "bytes": 880416000
+  "bytes": 898894080
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -176125,7 +176129,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-12T16:51:03.309336+00:00",
+ "paired_prepare_attempt_utc": "2026-12-12T17:11:02.089142+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
