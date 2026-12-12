@@ -166374,7 +166374,8 @@
    "en": "2026-12-11T21:19:08.923130+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/": {
-   "en": "2026-12-12T07:35:24.864613+00:00"
+   "en": "2026-12-12T07:35:24.864613+00:00",
+   "fa": "2026-12-12T08:51:21.589240+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/": {
    "fa": "2026-12-12T07:35:24.864613+00:00",
@@ -166382,6 +166383,15 @@
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/": {
+   "title": "APOD: 12 دسامبر 2026 - فرزندان فایتون",
+   "summary": "APOD Science APOD APOD: 2026 12 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تولد فایتون توضیح:",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-12T05:05:00+00:00",
+   "ts": "2026-12-12T08:51:21.589240+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/": {
    "title": "هدف از مطالعات سلول‌های بنیادی و عضلانی در ایستگاه، بهبود سلامت انسان است",
    "summary": "سلامت عضلانی، سلول های بنیادی و آلودگی زیستی اهداف اولیه تحقیقاتی در ایستگاه فضایی بین المللی در پایان هفته بود. اعضای خدمه Expedition 75 همچنین یک تست استقامت عضلانی انجام دادند و سخت افزار پیاده روی فضایی را سازماندهی کردند.",
@@ -167722,15 +167732,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-18T06:44:57+00:00",
    "ts": "2026-11-18T12:53:33.524979+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare/": {
-   "title": "APOD: 18 نوامبر 2026 - یک شراره خورشیدی کلاس M",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. یک سایز متوسط",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T05:05:00+00:00",
-   "ts": "2026-11-18T12:53:33.524979+00:00"
   }
  },
  "news_title_fp": {
@@ -168991,7 +168992,8 @@
    "en": "2026-12-11"
   },
   "b2b91a3f177de61c": {
-   "en": "2026-12-12"
+   "en": "2026-12-12",
+   "fa": "2026-12-12"
   },
   "3fdc1079172529e3": {
    "fa": "2026-12-12",
@@ -170198,6 +170200,10 @@
   [
    "3fdc1079172529e3",
    "muscle and stem cell studies on station aim to improve human health"
+  ],
+  [
+   "16762e55b2a4daa3",
+   "nasa s roman completes orbital insertion burn arrives at l2"
   ]
  ],
  "combo_seen": {
