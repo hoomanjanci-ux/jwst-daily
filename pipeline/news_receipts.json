@@ -3812,6 +3812,9 @@
   "fa": {
    "status": "sent",
    "message_id": 363
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
