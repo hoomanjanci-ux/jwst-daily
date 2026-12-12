@@ -163684,33 +163684,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-11T15:30:58.760292+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-12T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-11T15:37:00.395136+00:00"
-  },
-  {
    "started_utc": "2026-12-11T15:51:01.329265+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165048,6 +165021,45 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-12T07:34:07.033651+00:00"
+  },
+  {
+   "started_utc": "2026-12-12T07:35:21.617178+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-12T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/"
+    ],
+    "mode": "fresh (4 unseen)",
+    "errors": {
+     "https://science.nasa.gov/image-article/apod-2026-december-12:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-12T07:35:41.923373+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166368,7 +166380,8 @@
    "en": "2026-12-12T07:35:24.864613+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/": {
-   "fa": "2026-12-12T07:35:24.864613+00:00"
+   "fa": "2026-12-12T07:35:24.864613+00:00",
+   "en": "2026-12-12T07:35:24.864613+00:00"
   }
  },
  "news_archive": {
@@ -168984,18 +168997,11 @@
    "en": "2026-12-12"
   },
   "3fdc1079172529e3": {
-   "fa": "2026-12-12"
+   "fa": "2026-12-12",
+   "en": "2026-12-12"
   }
  },
  "news_title_recent": [
-  [
-   "23e9d9a80497f743",
-   "photo release lion nebula roars to life for webb"
-  ],
-  [
-   "bc6ec60e83926b4f",
-   "photo release webb uncovers unusual galaxy shaped by cosmic collision"
-  ],
   [
    "dbb33e796a2a1cac",
    "science release webb studies how a planet survived death of its star"
