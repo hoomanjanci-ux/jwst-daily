@@ -163686,32 +163686,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-12T03:25:59.155062+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-12/06",
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 1,
-    "next_window": "2026-12-12T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-12T03:26:02.811906+00:00"
-  },
-  {
    "started_utc": "2026-12-12T04:16:11.309939+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165066,6 +165040,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-12T18:54:41.726418+00:00"
+  },
+  {
+   "started_utc": "2026-12-12T18:59:57.663052+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-13T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-12T19:00:18.268555+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166399,7 +166409,8 @@
    "en": "2026-12-12T11:26:48.106416+00:00"
   },
   "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/": {
-   "fa": "2026-12-12T19:00:01.333069+00:00"
+   "fa": "2026-12-12T19:00:01.333069+00:00",
+   "en": "2026-12-12T19:00:01.333069+00:00"
   }
  },
  "news_archive": {
@@ -169028,14 +169039,11 @@
    "en": "2026-12-12"
   },
   "784b9eadd89f64eb": {
-   "fa": "2026-12-12"
+   "fa": "2026-12-12",
+   "en": "2026-12-12"
   }
  },
  "news_title_recent": [
-  [
-   "467708660da84c2d",
-   "science release webb finds clues to ancient distant origin of comet 3i atlas"
-  ],
   [
    "b420b17213b32887",
    "apod 2026 october 25 dark matter in a simulated universe"
