@@ -166393,9 +166393,21 @@
   "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/": {
    "fa": "2026-12-12T08:51:21.589240+00:00",
    "en": "2026-12-12T08:51:21.589240+00:00"
+  },
+  "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/": {
+   "fa": "2026-12-12T11:26:48.106416+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/": {
+   "title": "استقامت ناسا به عملیات رادیویی عادی برمی گردد",
+   "summary": "مریخ نورد Perseverance ناسا پس از از سرگیری استفاده از رادیو UHF اولیه خود، اکنون در حال برنامه ریزی برای فعالیت های علمی جدید است. عملیات علمی Perseverance زمانی متوقف شد که رادیو UHF اولیه آن، که داده‌ها را به مدارگردهای مریخ می‌فرستد تا به زمین ارسال کنند، سری معمول پینگ‌های الکترونیکی \"تپش قلب\" را به رایانه اصلی خود ارسال نکرد. پس از تسویه‌حساب‌های اواخر نوامبر،",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-11T18:00:08+00:00",
+   "ts": "2026-12-12T11:26:48.106416+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/": {
    "title": "APOD: 12 دسامبر 2026 - فرزندان فایتون",
    "summary": "APOD Science APOD APOD: 2026 12 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تولد فایتون توضیح:",
@@ -167736,15 +167748,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-18T19:09:48+00:00",
    "ts": "2026-11-18T21:17:00.773786+00:00"
-  },
-  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/": {
-   "title": "ناسا چالش موشکی با توان متوسط ​​را برای شرکت های آمریکایی اعلام کرد",
-   "summary": "ناسا رقابت جدیدی را راه‌اندازی کرد که از شرکت‌های آمریکایی دعوت کرد تا نمونه‌های اولیه پیشرانه‌های اثر هال با قدرت متوسط ​​را تولید کنند - نوعی از پیشرانه‌های الکتریکی که برای عملیات‌ها و اکتشافات فضایی آینده بسیار مهم است. رانشگرهای اثر هال از میدان الکتریکی برای شتاب بخشیدن به یک گاز پیشران استفاده می کنند و نیروی رانش کارآمد را برای ماموریت های طولانی مدت تولید می کنند. برای رانش ماهواره ها و عمق استفاده می شود",
-   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T18:12:32+00:00",
-   "ts": "2026-11-18T21:17:00.773786+00:00"
   }
  },
  "news_title_fp": {
@@ -169015,6 +169018,9 @@
   "16762e55b2a4daa3": {
    "fa": "2026-12-12",
    "en": "2026-12-12"
+  },
+  "370bc54f73265b64": {
+   "fa": "2026-12-12"
   }
  },
  "news_title_recent": [
