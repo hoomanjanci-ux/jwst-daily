@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T08:36:13.167Z",
+ "generated_utc": "2026-12-12T08:51:48.014Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3561,6 +3561,18 @@
  ],
  "news": [
   {
+   "slug": "science-12t2y89",
+   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "title_fa": "APOD: 12 دسامبر 2026 - فرزندان فایتون",
+   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+   "summary_fa": "APOD Science APOD APOD: 2026 12 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تولد فایتون توضیح:",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-12T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-11g3wnu",
    "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
    "title_fa": "هدف از مطالعات سلول‌های بنیادی و عضلانی در ایستگاه، بهبود سلامت انسان است",
@@ -3575,9 +3587,9 @@
   {
    "slug": "science-1j44zgw",
    "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
-   "title_fa": null,
+   "title_fa": "رومن ناسا سوختگی درج مداری را کامل می کند، به L2 می رسد",
    "summary": "NASA’s Nancy Grace Roman Space Telescope has officially arrived at its operational orbit around the second Sun-Earth Lagrange point (L2).",
-   "summary_fa": null,
+   "summary_fa": "تلسکوپ فضایی رومی نانسی گریس ناسا رسما به مدار عملیاتی خود حول دومین نقطه لاگرانژ خورشید-زمین (L2) رسید.",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014500/a014573/RST_ThrusterPush_shot_4k_60_ProRes-00325_print.jpg?w=1024&h=576&fit=clip",
    "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
    "source": "NASA Blogs",
@@ -3595,6 +3607,30 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-11T18:00:08.000Z"
+  },
+  {
+   "slug": "nasa-dkxeat",
+   "title": "Airplane Parts and Function",
+   "title_fa": "قطعات و عملکرد هواپیما",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+   "summary_fa": "راهنمای مبتدیان برای هوانوردی قطعات و عملکرد هواپیما این صفحه قطعات یک هواپیما و عملکرد آنها را نشان می دهد. هواپیماها وسایل حمل و نقلی هستند که برای جابجایی افراد و محموله ها از مکانی به مکان دیگر طراحی شده اند. هواپیماها بسته به ماموریت هواپیما در اشکال و اندازه های مختلفی تولید می شوند. هواپیمای نشان داده شده در این اسلاید a",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-11T17:02:03.000Z"
+  },
+  {
+   "slug": "nasa-ie7u2r",
+   "title": "Fuselage",
+   "title_fa": "بدنه",
+   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+   "summary_fa": "راهنمای مبتدیان برای هوانوردی هواپیمای بدنه هواپیماها وسایل حمل و نقلی هستند که برای جابجایی افراد و محموله ها از مکانی به مکان دیگر طراحی شده اند. هواپیماها بسته به ماموریت هواپیما در اشکال و اندازه های مختلفی تولید می شوند. هواپیمای نشان داده شده در این اسلاید یک هواپیمای مسافربری توربین است که به عنوان هواپیمای نماینده انتخاب شده است. بدنه بدنه یا بدنه",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-11T17:01:46.000Z"
   },
   {
    "slug": "science-2asrle",

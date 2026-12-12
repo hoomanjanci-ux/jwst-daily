@@ -163683,33 +163683,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-11T17:25:58.951805+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-12T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-11T17:27:35.732226+00:00"
-  },
-  {
    "started_utc": "2026-12-11T17:46:02.935043+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165057,6 +165030,43 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-12T08:36:11.700826+00:00"
+  },
+  {
+   "started_utc": "2026-12-12T08:51:18.283809+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": "2026-12-12/12",
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "sent",
+    "ready_pairs": 0,
+    "next_window": "2026-12-12T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+     "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-12T08:51:43.666811+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166382,7 +166392,8 @@
    "en": "2026-12-12T07:35:24.864613+00:00"
   },
   "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/": {
-   "fa": "2026-12-12T08:51:21.589240+00:00"
+   "fa": "2026-12-12T08:51:21.589240+00:00",
+   "en": "2026-12-12T08:51:21.589240+00:00"
   }
  },
  "news_archive": {
@@ -169003,14 +169014,11 @@
    "en": "2026-12-12"
   },
   "16762e55b2a4daa3": {
-   "fa": "2026-12-12"
+   "fa": "2026-12-12",
+   "en": "2026-12-12"
   }
  },
  "news_title_recent": [
-  [
-   "dbb33e796a2a1cac",
-   "science release webb studies how a planet survived death of its star"
-  ],
   [
    "d6b53cb0d1fb52af",
    "photo release webb pinpoints millions of stars within cigar galaxy"
