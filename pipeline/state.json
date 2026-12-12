@@ -163683,33 +163683,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-11T20:26:00.062077+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-12T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-11T20:28:03.857391+00:00"
-  },
-  {
    "started_utc": "2026-12-11T20:45:58.546839+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165066,6 +165039,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-12T11:18:08.425895+00:00"
+  },
+  {
+   "started_utc": "2026-12-12T11:26:44.777004+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-12T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-12T11:26:59.255524+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166395,7 +166404,8 @@
    "en": "2026-12-12T08:51:21.589240+00:00"
   },
   "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/": {
-   "fa": "2026-12-12T11:26:48.106416+00:00"
+   "fa": "2026-12-12T11:26:48.106416+00:00",
+   "en": "2026-12-12T11:26:48.106416+00:00"
   }
  },
  "news_archive": {
@@ -169020,14 +169030,11 @@
    "en": "2026-12-12"
   },
   "370bc54f73265b64": {
-   "fa": "2026-12-12"
+   "fa": "2026-12-12",
+   "en": "2026-12-12"
   }
  },
  "news_title_recent": [
-  [
-   "d6b53cb0d1fb52af",
-   "photo release webb pinpoints millions of stars within cigar galaxy"
-  ],
   [
    "467708660da84c2d",
    "science release webb finds clues to ancient distant origin of comet 3i atlas"

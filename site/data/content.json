@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T11:18:11.602Z",
+ "generated_utc": "2026-12-12T11:27:02.915Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3599,9 +3599,9 @@
   {
    "slug": "science-mwlukg",
    "title": "NASA’s Perseverance Returns to Normal Radio Operations",
-   "title_fa": null,
+   "title_fa": "استقامت ناسا به عملیات رادیویی عادی برمی گردد",
    "summary": "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities. Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to relay to Earth, did not send the usual series of electronic ping “heartbeats” to its main computer. Following late-November checkouts, […]",
-   "summary_fa": null,
+   "summary_fa": "مریخ نورد Perseverance ناسا پس از از سرگیری استفاده از رادیو UHF اولیه خود، اکنون در حال برنامه ریزی برای فعالیت های علمی جدید است. عملیات علمی Perseverance زمانی متوقف شد که رادیو UHF اولیه آن، که داده‌ها را به مدارگردهای مریخ می‌فرستد تا به زمین ارسال کنند، سری معمول پینگ‌های الکترونیکی \"تپش قلب\" را به رایانه اصلی خود ارسال نکرد. پس از تسویه‌حساب‌های اواخر نوامبر،",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/Mars_Perseverance_%20Sol-2063_rear-left-hazcam_raw_cap.jpg?w=1280&h=960&fit=clip",
    "link": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
    "source": "NASA Blogs",
