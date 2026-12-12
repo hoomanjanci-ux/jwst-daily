@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T05:31:17.134Z",
+ "generated_utc": "2026-12-12T05:55:12.373Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3560,6 +3560,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "science-12t2y89",
+   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-12T05:05:00.000Z"
+  },
   {
    "slug": "nasa-11g3wnu",
    "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
