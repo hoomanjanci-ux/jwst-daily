@@ -166380,6 +166380,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/": {
    "fa": "2026-12-12T07:35:24.864613+00:00",
    "en": "2026-12-12T07:35:24.864613+00:00"
+  },
+  "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/": {
+   "fa": "2026-12-12T08:51:21.589240+00:00"
   }
  },
  "news_archive": {
@@ -166390,6 +166393,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-12T05:05:00+00:00",
+   "ts": "2026-12-12T08:51:21.589240+00:00"
+  },
+  "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/": {
+   "title": "رومن ناسا سوختگی درج مداری را کامل می کند، به L2 می رسد",
+   "summary": "تلسکوپ فضایی رومی نانسی گریس ناسا رسما به مدار عملیاتی خود حول دومین نقطه لاگرانژ خورشید-زمین (L2) رسید.",
+   "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-11T18:19:04+00:00",
    "ts": "2026-12-12T08:51:21.589240+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/": {
@@ -167723,15 +167735,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-18T18:12:32+00:00",
    "ts": "2026-11-18T21:17:00.773786+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-stand-down-from-dragons-undocking-on-wednesday/": {
-   "title": "ناسا و اسپیس ایکس در روز چهارشنبه از Dragon’s Undocking کنار می روند",
-   "summary": "ناسا و اسپیس ایکس به دلیل شرایط نامساعد جوی در محل‌های سقوط در سواحل کالیفرنیا، از فرصت بازگشایی اژدها از ایستگاه فضایی بین‌المللی در روز چهارشنبه خودداری می‌کنند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-stand-down-from-dragons-undocking-on-wednesday/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-18T06:44:57+00:00",
-   "ts": "2026-11-18T12:53:33.524979+00:00"
   }
  },
  "news_title_fp": {
@@ -168998,6 +169001,9 @@
   "3fdc1079172529e3": {
    "fa": "2026-12-12",
    "en": "2026-12-12"
+  },
+  "16762e55b2a4daa3": {
+   "fa": "2026-12-12"
   }
  },
  "news_title_recent": [
