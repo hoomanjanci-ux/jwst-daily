@@ -163686,45 +163686,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-12T07:35:21.617178+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-12T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/"
-    ],
-    "en": [
-     "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/"
-    ],
-    "mode": "fresh (4 unseen)",
-    "errors": {
-     "https://science.nasa.gov/image-article/apod-2026-december-12:fa": "ValueError: Persian news translation unavailable; held for retry"
-    },
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-12T07:35:41.923373+00:00"
-  },
-  {
    "started_utc": "2026-12-12T07:50:56.029331+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165074,6 +165035,33 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-12T22:29:34.519369+00:00"
+  },
+  {
+   "started_utc": "2026-12-12T22:45:58.829050+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-13T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-12T22:50:05.147665+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
