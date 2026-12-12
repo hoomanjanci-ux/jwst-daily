@@ -166397,9 +166397,21 @@
   "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/": {
    "fa": "2026-12-12T11:26:48.106416+00:00",
    "en": "2026-12-12T11:26:48.106416+00:00"
+  },
+  "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/": {
+   "fa": "2026-12-12T19:00:01.333069+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/": {
+   "title": "ناسا و نورثروپ گرومن برای ضربه اضافی برای آرتمیس تلاش می کنند",
+   "summary": "برای کمک به پیشبرد بازگشت خدمه ناسا به سطح ماه در سال 2028، این آژانس در 12 دسامبر اعلام کرد که در حال همکاری با Northrop Grumman برای ایجاد مرحله ضربه برای ارائه پیشرانه و قابلیت مانور اضافی برای مأموریت های ماه Artemis است. آرتمیس در مورد ایجاد یک مسیر پایدار برای بازگشت به ماه است، و ناسا باید همه چیز را دنبال کند",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-12T15:02:31+00:00",
+   "ts": "2026-12-12T19:00:01.333069+00:00"
+  },
   "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/": {
    "title": "استقامت ناسا به عملیات رادیویی عادی برمی گردد",
    "summary": "مریخ نورد Perseverance ناسا پس از از سرگیری استفاده از رادیو UHF اولیه خود، اکنون در حال برنامه ریزی برای فعالیت های علمی جدید است. عملیات علمی Perseverance زمانی متوقف شد که رادیو UHF اولیه آن، که داده‌ها را به مدارگردهای مریخ می‌فرستد تا به زمین ارسال کنند، سری معمول پینگ‌های الکترونیکی \"تپش قلب\" را به رایانه اصلی خود ارسال نکرد. پس از تسویه‌حساب‌های اواخر نوامبر،",
@@ -167740,15 +167752,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-18T17:36:03+00:00",
    "ts": "2026-11-18T21:38:25.226580+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-prepare-for-dragon-undocking-as-science-packing-continues/": {
-   "title": "ناسا و اسپیس ایکس برای باز کردن اژدها آماده می شوند زیرا بسته بندی علمی ادامه دارد",
-   "summary": "به دلیل آب و هوای نامناسب، ناسا و اسپیس ایکس از فرصت بازگشایی روز چهارشنبه فضاپیمای باری دراگون که در 15 اکتبر به ایستگاه فضایی بین‌المللی رسید، کنار می‌روند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-prepare-for-dragon-undocking-as-science-packing-continues/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-18T19:09:48+00:00",
-   "ts": "2026-11-18T21:17:00.773786+00:00"
   }
  },
  "news_title_fp": {
@@ -169023,6 +169026,9 @@
   "370bc54f73265b64": {
    "fa": "2026-12-12",
    "en": "2026-12-12"
+  },
+  "784b9eadd89f64eb": {
+   "fa": "2026-12-12"
   }
  },
  "news_title_recent": [
