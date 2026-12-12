@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T15:00:18.479Z",
+ "generated_utc": "2026-12-12T15:16:09.903Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3561,6 +3561,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-132d8dz",
+   "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
+   "title_fa": null,
+   "summary": "To help advance NASA’s crewed return to the Moon’s surface in 2028, the agency announced Dec. 12 it is working with Northrop Grumman to develop a kick stage to provide additional propulsion and maneuvering capability for its Artemis lunar missions. “Artemis is about building a sustainable path back to the Moon, and NASA must pursue every […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/iss-blog-nasa-meatball.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-12T15:02:31.000Z"
+  },
+  {
    "slug": "science-12t2y89",
    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
    "title_fa": "APOD: 12 دسامبر 2026 - فرزندان فایتون",
@@ -3703,18 +3715,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-09T15:50:24.000Z"
-  },
-  {
-   "slug": "nasa-1ku76ws",
-   "title": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
-   "title_fa": "ناسا فصل بالون های قطب جنوب 2026-2027 را آغاز می کند",
-   "summary": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1. The EXCITE mission is designed to study the atmospheres of exoplanets, or worlds beyond our solar system. The flight now awaits […]",
-   "summary_fa": "محموله بالون علمی EXCITE (تلسکوپ فروسرخ اقلیم EXoplanet) ناسا قبل از پرواز چند روزه از قطب جنوب به عنوان بخشی از کمپین بالون طولانی مدت آژانس که از 1 نوامبر آغاز شد، بررسی آمادگی خود را پشت سر گذاشت. ماموریت EXCITE برای مطالعه جو سیارات فراخورشیدی یا جهان های ما طراحی شده است. پرواز اکنون در انتظار است",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/img-1100.jpeg?w=2048",
-   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T15:38:28.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
