@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T19:35:38.290Z",
+ "generated_utc": "2026-12-13T19:41:04.471Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3663,6 +3663,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-m21piq",
+   "title": "NASA Wallops to Support December Rocket Launch",
+   "title_fa": null,
+   "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 13-22, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or livestream will be available.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-13T19:30:00.000Z"
+  },
+  {
    "slug": "nasa-1tjiia1",
    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
    "title_fa": "قزاقستان با رسیدن ناسا به سال امضای رکورد به پیمان آرتمیس می‌پیوندد",
@@ -3805,18 +3817,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-09T17:01:29.000Z"
-  },
-  {
-   "slug": "science-kcz1t7",
-   "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
-   "title_fa": "Nature’s 10: ده نفر که علم را در سال 2026 شکل دادند",
-   "summary": "Award: Nature’s 10 annually recognizes ten people who shaped science in the preceding year. Awarded to: Kelsey Young, Artemis II lunar science lead, NASA’s Goddard Space Flight Center in Greenbelt, Maryland. Young works on the integration of science into human spaceflight, focusing on the science questions, tools and instruments, and operational concepts that enable […]",
-   "summary_fa": "جایزه: Nature’s 10 هر ساله از ده نفری که در سال قبل علم را شکل دادند، تقدیر می کند. اعطا شده به: کلسی یانگ، مدیر علوم قمری آرتمیس دوم، مرکز پرواز فضایی گودارد ناسا در گرین‌بلت، مریلند. یانگ روی ادغام علم با پروازهای فضایی انسانی با تمرکز بر سوالات علمی، ابزارها و ابزارها و مفاهیم عملیاتی که این امکان را فراهم می کند، کار می کند.",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e019600/jsc2026e019600~large.jpg?w=1920&h=1536&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T15:50:24.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
