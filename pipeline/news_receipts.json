@@ -3856,6 +3856,9 @@
   "en": {
    "status": "sent",
    "message_id": 372
+  },
+  "fa": {
+   "status": "sending"
   }
  }
 }
