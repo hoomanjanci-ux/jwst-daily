@@ -163852,33 +163852,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-12T17:11:00.963877+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-13T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-12T17:15:10.906389+00:00"
-  },
-  {
    "started_utc": "2026-12-12T17:30:59.632003+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165219,6 +165192,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-13T08:05:10.855534+00:00"
+  },
+  {
+   "started_utc": "2026-12-13T08:14:52.683809+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-13T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {
+     "https://science.nasa.gov/image-article/apod-2026-december-13:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-13T08:15:03.167916+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166554,6 +166563,9 @@
   "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/": {
    "fa": "2026-12-12T19:00:01.333069+00:00",
    "en": "2026-12-12T19:00:01.333069+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/": {
+   "en": "2026-12-13T08:14:55.311043+00:00"
   }
  },
  "news_archive": {
@@ -169184,13 +169196,12 @@
   "784b9eadd89f64eb": {
    "fa": "2026-12-12",
    "en": "2026-12-12"
+  },
+  "11a918f3ba75de61": {
+   "en": "2026-12-13"
   }
  },
  "news_title_recent": [
-  [
-   "b420b17213b32887",
-   "apod 2026 october 25 dark matter in a simulated universe"
-  ],
   [
    "3dd465c090bead20",
    "2026 october 26 m42 the great nebula in orion"
