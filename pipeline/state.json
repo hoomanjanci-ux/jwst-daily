@@ -163852,33 +163852,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-13T04:16:03.160752+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-13T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-13T04:20:38.538228+00:00"
-  },
-  {
    "started_utc": "2026-12-13T04:25:56.664212+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165216,6 +165189,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-13T18:01:06.978037+00:00"
+  },
+  {
+   "started_utc": "2026-12-13T18:20:31.985629+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-14T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    ],
+    "en": [
+     "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-13T18:20:48.680468+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166557,7 +166566,8 @@
    "fa": "2026-12-13T12:58:11.319811+00:00"
   },
   "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/": {
-   "fa": "2026-12-13T18:20:36.196975+00:00"
+   "fa": "2026-12-13T18:20:36.196975+00:00",
+   "en": "2026-12-13T18:20:36.196975+00:00"
   }
  },
  "news_archive": {
@@ -169194,14 +169204,11 @@
    "fa": "2026-12-13"
   },
   "26161a90d8b721e3": {
-   "fa": "2026-12-13"
+   "fa": "2026-12-13",
+   "en": "2026-12-13"
   }
  },
  "news_title_recent": [
-  [
-   "3dd465c090bead20",
-   "2026 october 26 m42 the great nebula in orion"
-  ],
   [
    "dd8b69aefc3c2583",
    "week begins with robotics prep for spacewalk and advanced research"
