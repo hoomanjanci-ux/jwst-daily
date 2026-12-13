@@ -166555,9 +166555,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/": {
    "en": "2026-12-13T08:14:55.311043+00:00",
    "fa": "2026-12-13T12:58:11.319811+00:00"
+  },
+  "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/": {
+   "fa": "2026-12-13T18:20:36.196975+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/": {
+   "title": "قزاقستان با رسیدن ناسا به سال امضای رکورد به پیمان آرتمیس می‌پیوندد",
+   "summary": "جمهوری قزاقستان هفتاد و نهمین امضاکننده توافقنامه آرتمیس روز یکشنبه شد و ائتلاف کشورهای همفکر را که در کنار ایالات متحده برای پیشبرد اکتشافات فضایی ایمن و شفاف کار می کنند، گسترش داد. این امضا تعداد کشورهایی را که در سال 2026 به توافقنامه آرتمیس ملحق شدند به رکورد 20 کشور رساند که بیشترین میزان در یک سال است. قزاقستان",
+   "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-13T16:59:26+00:00",
+   "ts": "2026-12-13T18:20:36.196975+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/": {
    "title": "APOD: 13 دسامبر 2026 - شهاب‌سنگ‌های Geminid بر فراز تلسکوپ‌های MAGIC",
    "summary": "APOD Science APOD APOD: 2026 13 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز شهاب‌سنگ‌های جوزا",
@@ -167898,15 +167910,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-18T16:00:00+00:00",
    "ts": "2026-11-18T22:09:48.360441+00:00"
-  },
-  "https://www.nasa.gov/image-article/empire-state-building-goes-gold-for-voyager/": {
-   "title": "ساختمان امپایر استیت برای وویجر طلا شد",
-   "summary": "ساختمان امپایر استیت برای جشن فضاپیمای وویجر 1 ناسا در حالی که می‌خواست یک روز نوری از زمین بگذرد، با فاصله‌ای که توسط هیچ شیء ساخته‌شده‌ای توسط بشر به آن نمی‌رسید، در 17 نوامبر 2026، با رنگ طلایی روشن شده است. رنگ طلایی نشان‌دهنده رکورد گرامافون مسی با روکش طلا است که در وویجر پرواز می‌کند. رکورد طلایی شامل",
-   "link": "https://www.nasa.gov/image-article/empire-state-building-goes-gold-for-voyager/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T17:50:26+00:00",
-   "ts": "2026-11-18T21:38:25.226580+00:00"
   }
  },
  "news_title_fp": {
@@ -169188,6 +169191,9 @@
   },
   "11a918f3ba75de61": {
    "en": "2026-12-13",
+   "fa": "2026-12-13"
+  },
+  "26161a90d8b721e3": {
    "fa": "2026-12-13"
   }
  },
