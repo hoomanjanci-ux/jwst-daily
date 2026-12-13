@@ -163852,33 +163852,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-12T22:05:59.272623+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-13T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-12T22:08:02.875651+00:00"
-  },
-  {
    "started_utc": "2026-12-12T22:26:02.101552+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165217,6 +165190,40 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-13T12:55:05.475797+00:00"
+  },
+  {
+   "started_utc": "2026-12-13T12:58:07.209316+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-13T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+    ],
+    "en": [],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-13T12:58:23.039276+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166554,10 +166561,20 @@
    "en": "2026-12-12T19:00:01.333069+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/": {
-   "en": "2026-12-13T08:14:55.311043+00:00"
+   "en": "2026-12-13T08:14:55.311043+00:00",
+   "fa": "2026-12-13T12:58:11.319811+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/": {
+   "title": "APOD: 13 دسامبر 2026 - شهاب‌سنگ‌های Geminid بر فراز تلسکوپ‌های MAGIC",
+   "summary": "APOD Science APOD APOD: 2026 13 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز شهاب‌سنگ‌های جوزا",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-13T05:05:00+00:00",
+   "ts": "2026-12-13T12:58:11.319811+00:00"
+  },
   "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/": {
    "title": "ناسا و نورثروپ گرومن برای ضربه اضافی برای آرتمیس تلاش می کنند",
    "summary": "برای کمک به پیشبرد بازگشت خدمه ناسا به سطح ماه در سال 2028، این آژانس در 12 دسامبر اعلام کرد که در حال همکاری با Northrop Grumman برای ایجاد مرحله ضربه برای ارائه پیشرانه و قابلیت مانور اضافی برای مأموریت های ماه Artemis است. آرتمیس در مورد ایجاد یک مسیر پایدار برای بازگشت به ماه است، و ناسا باید همه چیز را دنبال کند",
@@ -167898,15 +167915,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-18T17:50:26+00:00",
    "ts": "2026-11-18T21:38:25.226580+00:00"
-  },
-  "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-moon-base/": {
-   "title": "پایه ماه چیست؟",
-   "summary": "این مقاله برای دانش آموزان است. ناسا در حال بازگرداندن فضانوردان به ماه است - و این بار آنها زمان بیشتری را در سطح ماه می گذرانند. پایگاه ماه اولین پاسگاه ماه بشری است. این مکانی خواهد بود که فضانوردان در آن زندگی، کار و کاوش کنند. ______________________________________________________________________ کلماتی که باید بدانیم پاسگاه: ایستگاه یا پایگاه واقع در",
-   "link": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-moon-base/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T17:36:03+00:00",
-   "ts": "2026-11-18T21:38:25.226580+00:00"
   }
  },
  "news_title_fp": {
@@ -169187,7 +169195,8 @@
    "en": "2026-12-12"
   },
   "11a918f3ba75de61": {
-   "en": "2026-12-13"
+   "en": "2026-12-13",
+   "fa": "2026-12-13"
   }
  },
  "news_title_recent": [
