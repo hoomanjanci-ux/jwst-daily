@@ -3886,6 +3886,9 @@
   "fa": {
    "status": "unverified",
    "error_type": "ConnectionError"
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
