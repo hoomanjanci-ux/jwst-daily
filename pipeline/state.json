@@ -37311,7 +37311,7 @@
   },
   "jw10678075001_02101_00004_nrcalong_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "score": 66.56,
    "analyzed_utc": "2026-11-16T08:10:00.981427+00:00",
    "analysis": "analyses/2026/11/16/jw10678075001_02101_00004_nrcalong_i2d.fits.json",
@@ -37331,7 +37331,61 @@
    "combo": "|NIRCAM|F480M",
    "sha256": "8713776f670e8636508edbabd1873a78cdefa299c2dc10df19deb8f716336064",
    "bytes": 120257280,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.9439,
+      "brightness": 0.9771,
+      "range": 1.0,
+      "roi": 0.6656,
+      "score": 93.52
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 36480,
+      "brightest_quadrant_percent": 31.335,
+      "width": 2075,
+      "height": 2068,
+      "sample_stride": 3,
+      "sample_count": 464202,
+      "finite_fraction": 0.972192,
+      "median": 15.621025562286377,
+      "robust_scatter": 5.956823291015625,
+      "above_5scatter_percent": 7.8586,
+      "p99_above_median_scatter": 48.708,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.9439,
+      "brightness": 0.9771,
+      "range": 1.0,
+      "roi": 0.6656,
+      "score": 93.52
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 36480,
+      "brightest_quadrant_percent": 31.335,
+      "width": 2075,
+      "height": 2068,
+      "sample_stride": 3,
+      "sample_count": 464202,
+      "finite_fraction": 0.972192,
+      "median": 15.621025562286377,
+      "robust_scatter": 5.956823291015625,
+      "above_5scatter_percent": 7.8586,
+      "p99_above_median_scatter": 48.708,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-14T08:45:56.401659+00:00"
   },
   "jw10678075001_02101_00004_nrcb3_i2d.fits": {
    "channels": {},
@@ -176100,7 +176154,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-14T06:51:05.289854+00:00",
+ "paired_prepare_attempt_utc": "2026-12-14T08:41:19.546217+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
