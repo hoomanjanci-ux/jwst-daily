@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T16:55:12.151Z",
+ "generated_utc": "2026-12-14T17:15:23.279Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3663,6 +3663,18 @@
  ],
  "news": [
   {
+   "slug": "science-1ir7hto",
+   "title": "NASA’s Mission to Study Ice Clouds Undergoes Integration",
+   "title_fa": null,
+   "summary": "They’re small but they’re mighty. Two satellites the size of microwaves are gearing up to observe high-altitude clouds made up of frozen crystals in Earth’s atmosphere. Together, these satellites make up NASA’s PolSIR (Polarized Submillimeter Ice-cloud Radiometer) mission. The two identical instruments have now been secured aboard their individual spacecrafts. Earlier this fall, PolSIR team […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/blogs/2026/PolSIR1BCT.jpeg?w=600&h=800&fit=clip",
+   "link": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T16:00:00.000Z"
+  },
+  {
    "slug": "nasa-qz343a",
    "title": "NASA Data to Discovery Challenge",
    "title_fa": "داده های ناسا تا چالش اکتشاف",
@@ -3829,18 +3841,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-09T20:34:54.000Z"
-  },
-  {
-   "slug": "science-1j8dtf7",
-   "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
-   "title_fa": "کاوشگر خورشیدی پارکر ناسا سی امین برخورد با خورشید را نشان می دهد",
-   "summary": "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun. The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and built, on Dec. 5, transmitting a beacon tone indicating that its systems were operating normally. Zooming around the […]",
-   "summary_fa": "در 1 دسامبر، کاوشگر خورشیدی پارکر ناسا سی امین نزدیک شدن نزدیک خود به خورشید را تکمیل کرد. این فضاپیما در 5 دسامبر با کنترلرهای پرواز در آزمایشگاه فیزیک کاربردی جانز هاپکینز، جایی که کاوشگر خورشیدی پارکر نیز طراحی و ساخته شد، بررسی شد و صدایی را مخابره کرد که نشان می‌دهد سیستم‌های آن به طور عادی کار می‌کنند. زوم کردن اطراف",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/psp/ParkerOrbit30.jpg?w=1511&h=934&fit=clip",
-   "link": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T17:01:29.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
