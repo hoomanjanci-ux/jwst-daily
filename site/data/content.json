@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T05:45:14.515Z",
+ "generated_utc": "2026-12-14T05:59:07.648Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3662,6 +3662,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "science-d4ure9",
+   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-14T05:05:00.000Z"
+  },
   {
    "slug": "nasa-m21piq",
    "title": "NASA Wallops to Support December Rocket Launch",
