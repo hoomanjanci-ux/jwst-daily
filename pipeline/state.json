@@ -166581,6 +166581,9 @@
   "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/": {
    "fa": "2026-12-14T22:16:15.397839+00:00",
    "en": "2026-12-14T22:16:15.397839+00:00"
+  },
+  "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/": {
+   "fa": "2026-12-14T22:16:15.397839+00:00"
   }
  },
  "news_archive": {
@@ -166591,6 +166594,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-14T21:57:22+00:00",
+   "ts": "2026-12-14T22:16:15.397839+00:00"
+  },
+  "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/": {
+   "title": "تیم ULA آماده‌سازی‌های اولیه اطلس V را برای بوئینگ استارلاینر-1 ناسا آغاز می‌کند",
+   "summary": "موشک متحد پرتاب اتحاد اطلس V که مأموریت بوئینگ استارلاینر-1 ناسا را ​​پرتاب خواهد کرد، از روز شنبه عملیات جمع آوری را در داخل تأسیسات ادغام عمودی در مجتمع پرتاب فضایی 41 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا آغاز کرد. نقطه عطف شامل انتقال تقویت کننده مرحله اول موشک از مرکز عملیات پیشرفته فضایی نزدیک به سکو بود.",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-14T20:16:19+00:00",
    "ts": "2026-12-14T22:16:15.397839+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/": {
@@ -167924,15 +167936,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-18T20:54:51+00:00",
    "ts": "2026-11-18T22:17:15.784123+00:00"
-  },
-  "https://www.nasa.gov/blogs/smallsatellites/2026/11/18/nasa-completes-prelaunch-instrument-testing-for-hydrosat-osiris/": {
-   "title": "ناسا آزمایش ابزار پیش از پرتاب Hydrosat Osiris را تکمیل کرد",
-   "summary": "ماهواره‌هایی که برای ردیابی دینامیک آب و تغییرات دما در سراسر پرتاب سطح زمین در سال 2027 طراحی شده‌اند",
-   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/11/18/nasa-completes-prelaunch-instrument-testing-for-hydrosat-osiris/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-18T16:37:15+00:00",
-   "ts": "2026-11-18T22:17:15.784123+00:00"
   }
  },
  "news_title_fp": {
@@ -169229,6 +169232,9 @@
   "5d52bf2b6ca1cc38": {
    "fa": "2026-12-14",
    "en": "2026-12-14"
+  },
+  "fcd805bf89b14187": {
+   "fa": "2026-12-14"
   }
  },
  "news_title_recent": [
