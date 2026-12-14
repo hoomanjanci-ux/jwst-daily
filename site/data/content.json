@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T20:35:17.593Z",
+ "generated_utc": "2026-12-14T20:55:05.464Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3663,6 +3663,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1q9dc3r",
+   "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "title_fa": null,
+   "summary": "The United Launch Alliance Atlas V rocket that will launch NASA’s Boeing Starliner-1 mission started stacking operations on Saturday inside the Vertical Integration Facility at Space Launch Complex 41 at Cape Canaveral Space Force Station in Florida. The milestone included transferring the rocket’s first-stage booster from the nearby Advanced Spaceflight Operations Center to the pad […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ula-starliner-1.jpeg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T20:16:19.000Z"
+  },
+  {
    "slug": "science-1ir7hto",
    "title": "NASA’s Mission to Study Ice Clouds Undergoes Integration",
    "title_fa": null,
@@ -3829,18 +3841,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-10T19:02:24.000Z"
-  },
-  {
-   "slug": "nasa-1jw1rpt",
-   "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
-   "title_fa": "سلامت فضا، درمان سرطان، برنامه تحقیقاتی برتر ساخت ماه",
-   "summary": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth.",
-   "summary_fa": "اکسپدیشن 75 از ریزگرانش برای مطالعه نظارت بر سلامت پیشرفته، درمان‌های سرطان و تکنیک‌های ساخت ماه در روز چهارشنبه برای ترویج نوآوری در زمین و خارج از آن استفاده کرد.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0301241/iss075e0301241~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-09T20:34:54.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
