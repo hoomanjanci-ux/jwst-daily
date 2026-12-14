@@ -166579,7 +166579,8 @@
    "en": "2026-12-14T15:01:11.884125+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/": {
-   "fa": "2026-12-14T22:16:15.397839+00:00"
+   "fa": "2026-12-14T22:16:15.397839+00:00",
+   "en": "2026-12-14T22:16:15.397839+00:00"
   }
  },
  "news_archive": {
@@ -169226,7 +169227,8 @@
    "en": "2026-12-14"
   },
   "5d52bf2b6ca1cc38": {
-   "fa": "2026-12-14"
+   "fa": "2026-12-14",
+   "en": "2026-12-14"
   }
  },
  "news_title_recent": [
@@ -170433,6 +170435,10 @@
   [
    "5d52bf2b6ca1cc38",
    "nasa invites media to boeing s starliner launch"
+  ],
+  [
+   "fcd805bf89b14187",
+   "ula team begins early atlas v preps for nasa s boeing starliner 1"
   ]
  ],
  "combo_seen": {
