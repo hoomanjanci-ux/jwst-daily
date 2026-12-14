@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T22:16:42.991Z",
+ "generated_utc": "2026-12-14T22:35:16.236Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3662,6 +3662,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "nasa-1t0blsi",
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "title_fa": "ناسا از رسانه ها برای پرتاب Starliner بوئینگ دعوت می کند",
+   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+   "summary_fa": "اعتبار رسانه ای اکنون برای پرتاب ماموریت بوئینگ استارلاینر-1 ناسا به ایستگاه فضایی بین المللی باز است. ناسا و بوئینگ در حال آماده شدن برای پرواز یک فضاپیمای بدون سرنشین CST-100 Starliner در ژانویه 2027 در یک ماموریت مهندسی به نام Starliner-1 هستند. این ماموریت عملکرد فنی سیستم را ارزیابی خواهد کرد و طراحی مجدد فضاپیماهای برنامه ریزی شده مورد نیاز را اطلاع رسانی خواهد کرد",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-14T21:57:22.000Z"
+  },
   {
    "slug": "nasa-1q9dc3r",
    "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
