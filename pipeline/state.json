@@ -166577,9 +166577,21 @@
   },
   "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/": {
    "en": "2026-12-14T15:01:11.884125+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/": {
+   "fa": "2026-12-14T22:16:15.397839+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/": {
+   "title": "ناسا از رسانه ها برای پرتاب Starliner بوئینگ دعوت می کند",
+   "summary": "اعتبار رسانه ای اکنون برای پرتاب ماموریت بوئینگ استارلاینر-1 ناسا به ایستگاه فضایی بین المللی باز است. ناسا و بوئینگ در حال آماده شدن برای پرواز یک فضاپیمای بدون سرنشین CST-100 Starliner در ژانویه 2027 در یک ماموریت مهندسی به نام Starliner-1 هستند. این ماموریت عملکرد فنی سیستم را ارزیابی خواهد کرد و طراحی مجدد فضاپیماهای برنامه ریزی شده مورد نیاز را اطلاع رسانی خواهد کرد",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-14T21:57:22+00:00",
+   "ts": "2026-12-14T22:16:15.397839+00:00"
+  },
   "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/": {
    "title": "داده های ناسا تا چالش اکتشاف",
    "summary": "چالش داده‌ها برای کشف ناسا از محققان دعوت می‌کند تا این داده‌ها را به کار گیرند. شرکت‌کنندگان داده‌های OSDR موجود را استخراج، ادغام و تفسیر خواهند کرد تا یافته‌های قابل انتشار جدیدی تولید کنند که به محافظت از سلامت خدمه و حفظ سیستم‌های غذایی برای Artemis و ماموریت‌های ماه و مریخ آینده کمک می‌کند.",
@@ -167920,15 +167932,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-18T16:37:15+00:00",
    "ts": "2026-11-18T22:17:15.784123+00:00"
-  },
-  "https://science.nasa.gov/get-involved/citizen-science/thank-you-for-doing-nasa-science/": {
-   "title": "با تشکر از شما برای انجام علم ناسا!",
-   "summary": "زمان شکرگزاری است و ما از شما برای انجام علم ناسا با ما تشکر می کنیم! شما و سایر داوطلبان ناسا با گرفتن داده ها، تجزیه و تحلیل داده ها، نوشتن کد، نوشتن مقالات و حتی اختراع پروژه های علمی خود، ضیافت باورنکردنی از اکتشافات را امکان پذیر کرده اید. چه شما یک شرکت کننده متخصص باشید یا فردی که به تازگی سفر علمی خود را آغاز کرده است،",
-   "link": "https://science.nasa.gov/get-involved/citizen-science/thank-you-for-doing-nasa-science/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T17:32:52+00:00",
-   "ts": "2026-11-18T22:09:48.360441+00:00"
   }
  },
  "news_title_fp": {
@@ -169221,6 +169224,9 @@
   },
   "6c2319ace21ae50d": {
    "en": "2026-12-14"
+  },
+  "5d52bf2b6ca1cc38": {
+   "fa": "2026-12-14"
   }
  },
  "news_title_recent": [
