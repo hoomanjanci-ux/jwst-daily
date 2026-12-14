@@ -3878,7 +3878,8 @@
    "message_id": 370
   },
   "en": {
-   "status": "sending"
+   "status": "unverified",
+   "error_type": "ConnectionError"
   }
  }
 }
