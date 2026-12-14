@@ -166568,9 +166568,21 @@
   "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/": {
    "fa": "2026-12-13T18:20:36.196975+00:00",
    "en": "2026-12-13T18:20:36.196975+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/": {
+   "fa": "2026-12-14T15:01:11.884125+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/": {
+   "title": "داده های ناسا تا چالش اکتشاف",
+   "summary": "چالش داده‌ها برای کشف ناسا از محققان دعوت می‌کند تا این داده‌ها را به کار گیرند. شرکت‌کنندگان داده‌های OSDR موجود را استخراج، ادغام و تفسیر خواهند کرد تا یافته‌های قابل انتشار جدیدی تولید کنند که به محافظت از سلامت خدمه و حفظ سیستم‌های غذایی برای Artemis و ماموریت‌های ماه و مریخ آینده کمک می‌کند.",
+   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-14T14:44:48+00:00",
+   "ts": "2026-12-14T15:01:11.884125+00:00"
+  },
   "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/": {
    "title": "قزاقستان با رسیدن ناسا به سال امضای رکورد به پیمان آرتمیس می‌پیوندد",
    "summary": "جمهوری قزاقستان هفتاد و نهمین امضاکننده توافقنامه آرتمیس روز یکشنبه شد و ائتلاف کشورهای همفکر را که در کنار ایالات متحده برای پیشبرد اکتشافات فضایی ایمن و شفاف کار می کنند، گسترش داد. این امضا تعداد کشورهایی را که در سال 2026 به توافقنامه آرتمیس ملحق شدند به رکورد 20 کشور رساند که بیشترین میزان در یک سال است. قزاقستان",
@@ -167911,15 +167923,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-18T17:32:52+00:00",
    "ts": "2026-11-18T22:09:48.360441+00:00"
-  },
-  "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/": {
-   "title": "داده های ناسا اولین ادغام ستاره ای در نوع خود را انجام می دهد",
-   "summary": "محققان اخیراً اولین مورد از این نوع را شناسایی کرده‌اند: ستاره‌ای با جرم کمی کمتر از خورشید در حومه کهکشان همسایه ما، آندرومدا، به مارپیچ وارد شد و با یک ستاره ابرغول پف‌دار ادغام شد. آنها به ستاره تازه مجرد و بالقوه \"جوان شده\" بائو لقب دادند. کشف آنها توسط ناسا توسط مشاهدات چرخشی سریع جیمز وب ناسا تقویت شد.",
-   "link": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T16:00:00+00:00",
-   "ts": "2026-11-18T22:09:48.360441+00:00"
   }
  },
  "news_title_fp": {
@@ -169206,6 +169209,9 @@
   "26161a90d8b721e3": {
    "fa": "2026-12-13",
    "en": "2026-12-13"
+  },
+  "ff85e20deb8f7771": {
+   "fa": "2026-12-14"
   }
  },
  "news_title_recent": [
