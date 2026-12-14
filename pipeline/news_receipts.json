@@ -3888,7 +3888,8 @@
    "error_type": "ConnectionError"
   },
   "en": {
-   "status": "sending"
+   "status": "sent",
+   "message_id": 374
   }
  }
 }
