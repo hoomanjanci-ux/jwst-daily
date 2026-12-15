@@ -167006,9 +167006,21 @@
   "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/": {
    "fa": "2026-12-15T16:37:21.014279+00:00",
    "en": "2026-12-15T16:37:21.014279+00:00"
+  },
+  "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/": {
+   "fa": "2026-12-15T21:52:15.735049+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/": {
+   "title": "MUSE ناسا اواخر سال 2027 پرتاب می شود، ابزارهای کلیدی را مونتاژ می کند",
+   "summary": "ناسا زودتر از اواخر سال 2027 برای پرتاب مأموریت MUSE (کاوشگر خورشیدی چند شکاف) این آژانس را هدف قرار داده است. این تیم اخیراً یک نقطه عطف توسعه بزرگ را با مونتاژ ابزار فضاپیما و تمرکز موفقیت‌آمیز طیف‌نگار مأموریت به پایان رسانده است.",
+   "link": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-15T18:43:15+00:00",
+   "ts": "2026-12-15T21:52:15.735049+00:00"
+  },
   "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/": {
    "title": "چند رسانه ای: ناسا ساختارهای جدیدی در لبه منظومه شمسی پیدا می کند",
    "summary": "IMAP (کاوشگر نقشه برداری و شتاب بین ستاره ای) ناسا در شش ماه اول ماموریت خود، ساختارها و جزئیات جدیدی در مورد شکل هلیوسفر پیدا کرد - حباب غول پیکر به شکل جوراب بادی که توسط خورشید ایجاد شده و از منظومه شمسی ما در برابر تشعشعات خطرناک آسیب زننده DNA و ذراتی که کیهان را پر می کند، محافظت می کند. داده های پرده برداری ساختار مانند",
@@ -168349,15 +168361,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-19T18:51:54+00:00",
    "ts": "2026-11-19T20:23:11.360995+00:00"
-  },
-  "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/": {
-   "title": "داده های علمی ناسا روش جدیدی را برای کشف تپ اخترهای سخت پیدا می کند",
-   "summary": "داده های باز ماموریت فرمی ناسا به یک تیم بین المللی از دانشمندان کمک کرد تا روشی را برای یافتن تپ اخترها در حدود یک میلیون برابر سریعتر از قبل توسعه دهند.",
-   "link": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-19T15:33:55+00:00",
-   "ts": "2026-11-19T19:38:50.585340+00:00"
   }
  },
  "news_title_fp": {
@@ -169678,6 +169681,9 @@
   "a9fc0de0c85a330a": {
    "fa": "2026-12-15",
    "en": "2026-12-15"
+  },
+  "294c7f6f3da42144": {
+   "fa": "2026-12-15"
   }
  },
  "news_title_recent": [
