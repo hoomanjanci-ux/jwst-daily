@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T13:45:15.852Z",
+ "generated_utc": "2026-12-15T14:05:15.031Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3765,6 +3765,18 @@
  ],
  "news": [
   {
+   "slug": "science-19g0ac4",
+   "title": "Hubble Reveals the Darker Side of Star Formation",
+   "title_fa": null,
+   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-15T13:25:33.000Z"
+  },
+  {
    "slug": "science-e613u2",
    "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
    "title_fa": "APOD: 2026 15 دسامبر - رشته ها در خورشید چرخان",
@@ -3895,18 +3907,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-12T15:02:31.000Z"
-  },
-  {
-   "slug": "science-12t2y89",
-   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-   "title_fa": "APOD: 12 دسامبر 2026 - فرزندان فایتون",
-   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 12 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تولد فایتون توضیح:",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-12T05:05:00.000Z"
   },
   {
    "slug": "nasa-11g3wnu",
