@@ -164257,33 +164257,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-15T05:15:57.007597+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-15T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-15T05:20:02.998513+00:00"
-  },
-  {
    "started_utc": "2026-12-15T05:35:07.675292+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -165629,6 +165602,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-15T21:44:53.041333+00:00"
+  },
+  {
+   "started_utc": "2026-12-15T21:52:09.861325+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 3,
+    "next_window": "2026-12-16T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
+     "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
+     "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-15T21:52:38.614765+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167012,7 +167025,8 @@
    "en": "2026-12-15T21:52:15.735049+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/": {
-   "fa": "2026-12-15T21:52:15.735049+00:00"
+   "fa": "2026-12-15T21:52:15.735049+00:00",
+   "en": "2026-12-15T21:52:15.735049+00:00"
   }
  },
  "news_archive": {
@@ -169691,18 +169705,11 @@
    "en": "2026-12-15"
   },
   "365a4feacb9002e2": {
-   "fa": "2026-12-15"
+   "fa": "2026-12-15",
+   "en": "2026-12-15"
   }
  },
  "news_title_recent": [
-  [
-   "b3e91bfaf77df9e8",
-   "apod 2026 october 27 noctilucent clouds over sweden"
-  ],
-  [
-   "25344e8bb7f9ba37",
-   "how a johnson mentor shapes the next generation of nasa talent"
-  ],
   [
    "6e1ef4c354d75811",
    "nasa s neo surveyor sunshade"
