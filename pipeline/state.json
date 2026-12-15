@@ -166591,6 +166591,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/": {
    "fa": "2026-12-15T02:14:00.049104+00:00",
    "en": "2026-12-15T02:14:00.049104+00:00"
+  },
+  "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/": {
+   "fa": "2026-12-15T02:14:00.049104+00:00"
   }
  },
  "news_archive": {
@@ -166601,6 +166604,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-14T23:09:06+00:00",
+   "ts": "2026-12-15T02:14:00.049104+00:00"
+  },
+  "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/": {
+   "title": "ماموریت ناسا برای مطالعه ابرهای یخی در حال ادغام است",
+   "summary": "آنها کوچک هستند اما قدرتمند هستند. دو ماهواره به اندازه امواج مایکروویو برای مشاهده ابرهای مرتفع مرتفع از کریستال های یخ زده در جو زمین آماده می شوند. این ماهواره ها با هم مأموریت PolSIR (رادیومتر یخ ابری زیر میلی متری قطبی شده) ناسا را ​​تشکیل می دهند. این دو ابزار یکسان اکنون روی فضاپیمای جداگانه آنها ایمن شده اند. اوایل پاییز امسال، تیم PolSIR",
+   "link": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-14T16:00:00+00:00",
    "ts": "2026-12-15T02:14:00.049104+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/": {
@@ -167934,15 +167946,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-19T01:37:26+00:00",
    "ts": "2026-11-19T02:51:22.854584+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/": {
-   "title": "ناسا پوشش خبری پرتاب CRS-25 نورثروپ گرومن و مراحل قبل از پرتاب را فراهم می‌کند",
-   "summary": "ناسا، نورثروپ گرومن و اسپیس‌اکس قصد دارند زودتر از ساعت 10:47 صبح به وقت استاندارد شرقی، یکشنبه 29 نوامبر، پرتاب بعدی را انجام دهند که در آن تحقیقات علمی، تدارکات و تجهیزات به ایستگاه فضایی بین‌المللی ارسال می‌شود. این سازمان همچنین روز دوشنبه 23 نوامبر یک کنفرانس تلفنی رسانه‌ای قبل از پرتاب برگزار خواهد کرد. فضاپیمای Cygnus شرکت نورثروپ گرومن که تقریباً 11,000 پوند محموله در آن بارگیری شده است",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-18T22:19:17+00:00",
-   "ts": "2026-11-19T02:51:22.854584+00:00"
   }
  },
  "news_title_fp": {
@@ -169247,6 +169250,9 @@
   "2a4f59cbb6140076": {
    "fa": "2026-12-15",
    "en": "2026-12-15"
+  },
+  "22beffa55b9a21bf": {
+   "fa": "2026-12-15"
   }
  },
  "news_title_recent": [
