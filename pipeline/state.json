@@ -166881,9 +166881,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/": {
    "fa": "2026-12-15T12:16:31.517411+00:00",
    "en": "2026-12-15T12:16:31.517411+00:00"
+  },
+  "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/": {
+   "fa": "2026-12-15T16:37:21.014279+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/": {
+   "title": "چند رسانه ای: ناسا ساختارهای جدیدی در لبه منظومه شمسی پیدا می کند",
+   "summary": "IMAP (کاوشگر نقشه برداری و شتاب بین ستاره ای) ناسا در شش ماه اول ماموریت خود، ساختارها و جزئیات جدیدی در مورد شکل هلیوسفر پیدا کرد - حباب غول پیکر به شکل جوراب بادی که توسط خورشید ایجاد شده و از منظومه شمسی ما در برابر تشعشعات خطرناک آسیب زننده DNA و ذراتی که کیهان را پر می کند، محافظت می کند. داده های پرده برداری ساختار مانند",
+   "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-15T14:49:30+00:00",
+   "ts": "2026-12-15T16:37:21.014279+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/": {
    "title": "APOD: 2026 15 دسامبر - رشته ها در خورشید چرخان",
    "summary": "APOD Science APOD APOD: 2026 15 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر رشته های روز در",
@@ -168224,15 +168236,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-19T15:32:39+00:00",
    "ts": "2026-11-19T19:38:50.585340+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/": {
-   "title": "APOD: 19 نوامبر 2026 - سحابی های سر اسب و شعله",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. توضیحات اصلی",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-19T05:05:00+00:00",
-   "ts": "2026-11-19T11:28:24.669478+00:00"
   }
  },
  "news_title_fp": {
@@ -169545,6 +169548,9 @@
   "3c33440aeb86333c": {
    "fa": "2026-12-15",
    "en": "2026-12-15"
+  },
+  "e3156eb3d4180cfb": {
+   "fa": "2026-12-15"
   }
  },
  "news_title_recent": [
