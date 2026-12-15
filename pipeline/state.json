@@ -166885,6 +166885,9 @@
   "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/": {
    "fa": "2026-12-15T16:37:21.014279+00:00",
    "en": "2026-12-15T16:37:21.014279+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/": {
+   "fa": "2026-12-15T16:37:21.014279+00:00"
   }
  },
  "news_archive": {
@@ -166895,6 +166898,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-15T14:49:30+00:00",
+   "ts": "2026-12-15T16:37:21.014279+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/": {
+   "title": "هابل سمت تاریک تشکیل ستاره ها را آشکار می کند",
+   "summary": "این تصویر هابل یک مکان به ندرت دیده شده از تشکیل ستاره، سحابی کولسک را نشان می دهد.",
+   "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-15T13:25:33+00:00",
    "ts": "2026-12-15T16:37:21.014279+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/": {
@@ -168228,15 +168240,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-19T15:33:55+00:00",
    "ts": "2026-11-19T19:38:50.585340+00:00"
-  },
-  "https://www.nasa.gov/image-article/lake-pelku/": {
-   "title": "دریاچه پلکو",
-   "summary": "یک فضانورد در ایستگاه فضایی بین المللی این عکس را از دریاچه پلکو (نزدیک مرکز) در حالی که ایستگاه در بالای آسیا در حال چرخش است، گرفته است. ایستگاه فضایی بین المللی به عنوان یک پلت فرم منحصر به فرد برای رصد زمین با تجهیزات دستی و خودکار عمل می کند. اعضای خدمه ایستگاه صدها هزار تصویر تولید کرده اند. این تصاویر پدیده ها را به صورت واقعی ثبت می کنند",
-   "link": "https://www.nasa.gov/image-article/lake-pelku/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-19T15:32:39+00:00",
-   "ts": "2026-11-19T19:38:50.585340+00:00"
   }
  },
  "news_title_fp": {
@@ -169553,6 +169556,9 @@
   "e3156eb3d4180cfb": {
    "fa": "2026-12-15",
    "en": "2026-12-15"
+  },
+  "a9fc0de0c85a330a": {
+   "fa": "2026-12-15"
   }
  },
  "news_title_recent": [
