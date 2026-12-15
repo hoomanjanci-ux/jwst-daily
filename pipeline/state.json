@@ -166587,9 +166587,21 @@
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/": {
    "fa": "2026-12-14T22:16:15.397839+00:00",
    "en": "2026-12-14T22:16:15.397839+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/": {
+   "fa": "2026-12-15T02:14:00.049104+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/": {
+   "title": "بیوتکنولوژی، تجهیزات پیاده‌روی فضایی هفته را برای مأموریت 75 آغاز می‌کنند",
+   "summary": "اکسپدیشن 75 هفته را با ادامه تحقیقات بیوتکنولوژی و پیکربندی انواع سخت افزارهای راهپیمایی فضایی ناسا و روسکوسموس آغاز کرد. ساکنان مداری همچنین به نگهداری تجهیزات علمی و سیستم های پشتیبانی حیات در ایستگاه فضایی بین المللی ادامه دادند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-14T23:09:06+00:00",
+   "ts": "2026-12-15T02:14:00.049104+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/": {
    "title": "ناسا از رسانه ها برای پرتاب Starliner بوئینگ دعوت می کند",
    "summary": "اعتبار رسانه ای اکنون برای پرتاب ماموریت بوئینگ استارلاینر-1 ناسا به ایستگاه فضایی بین المللی باز است. ناسا و بوئینگ در حال آماده شدن برای پرواز یک فضاپیمای بدون سرنشین CST-100 Starliner در ژانویه 2027 در یک ماموریت مهندسی به نام Starliner-1 هستند. این ماموریت عملکرد فنی سیستم را ارزیابی خواهد کرد و طراحی مجدد فضاپیماهای برنامه ریزی شده مورد نیاز را اطلاع رسانی خواهد کرد",
@@ -167930,15 +167942,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-18T22:19:17+00:00",
    "ts": "2026-11-19T02:51:22.854584+00:00"
-  },
-  "https://science.nasa.gov/blogs/science-news/2026/11/18/nasa-scientists-find-clues-to-ancient-ice-beyond-neptune/": {
-   "title": "دانشمندان ناسا سرنخ هایی از یخ های باستانی آن سوی نپتون پیدا کردند",
-   "summary": "مطالعه جدید ناسا در مورد ذرات غبار فضایی ردیابی شده در کمربند کویپر قوی ترین شواهد را برای مخزن باستانی یخ غنی شده با ایزوتوپ های اکسیژن سنگین تر ارائه می دهد. این یافته ها به دانشمندان کمک می کند تا حرکت مواد در منظومه شمسی اولیه و فرآیندهایی را که شکل گیری سیاره ها را شکل داده اند، بهتر درک کنند.",
-   "link": "https://science.nasa.gov/blogs/science-news/2026/11/18/nasa-scientists-find-clues-to-ancient-ice-beyond-neptune/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-18T20:54:51+00:00",
-   "ts": "2026-11-18T22:17:15.784123+00:00"
   }
  },
  "news_title_fp": {
@@ -169239,6 +169242,9 @@
   "fcd805bf89b14187": {
    "fa": "2026-12-14",
    "en": "2026-12-14"
+  },
+  "2a4f59cbb6140076": {
+   "fa": "2026-12-15"
   }
  },
  "news_title_recent": [
