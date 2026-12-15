@@ -166589,7 +166589,8 @@
    "en": "2026-12-14T22:16:15.397839+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/": {
-   "fa": "2026-12-15T02:14:00.049104+00:00"
+   "fa": "2026-12-15T02:14:00.049104+00:00",
+   "en": "2026-12-15T02:14:00.049104+00:00"
   }
  },
  "news_archive": {
@@ -169244,7 +169245,8 @@
    "en": "2026-12-14"
   },
   "2a4f59cbb6140076": {
-   "fa": "2026-12-15"
+   "fa": "2026-12-15",
+   "en": "2026-12-15"
   }
  },
  "news_title_recent": [
@@ -170451,6 +170453,10 @@
   [
    "2a4f59cbb6140076",
    "biotechnology spacewalk gear start the week for expedition 75"
+  ],
+  [
+   "22beffa55b9a21bf",
+   "nasa s mission to study ice clouds undergoes integration"
   ]
  ],
  "combo_seen": {
