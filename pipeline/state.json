@@ -164141,33 +164141,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-15T00:11:12.054464+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-15T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-15T00:15:17.337308+00:00"
-  },
-  {
    "started_utc": "2026-12-15T00:31:10.341254+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165512,6 +165485,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-15T16:28:38.699331+00:00"
+  },
+  {
+   "started_utc": "2026-12-15T16:37:15.800420+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-16T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+     "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+    ],
+    "en": [
+     "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+     "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-15T16:37:43.977023+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166887,7 +166898,8 @@
    "en": "2026-12-15T16:37:21.014279+00:00"
   },
   "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/": {
-   "fa": "2026-12-15T16:37:21.014279+00:00"
+   "fa": "2026-12-15T16:37:21.014279+00:00",
+   "en": "2026-12-15T16:37:21.014279+00:00"
   }
  },
  "news_archive": {
@@ -169558,18 +169570,11 @@
    "en": "2026-12-15"
   },
   "a9fc0de0c85a330a": {
-   "fa": "2026-12-15"
+   "fa": "2026-12-15",
+   "en": "2026-12-15"
   }
  },
  "news_title_recent": [
-  [
-   "c6dd49107842faac",
-   "neo surveyor s sunshade gets inspected"
-  ],
-  [
-   "388056213b89ea02",
-   "solar cells inspected on nasa s neo surveyor"
-  ],
   [
    "b3e91bfaf77df9e8",
    "apod 2026 october 27 noctilucent clouds over sweden"
