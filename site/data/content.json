@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T06:35:11.856Z",
+ "generated_utc": "2026-12-15T06:56:32.408Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,57 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw06882063001-10101-00001-nrca3-i2d",
+   "product": "jw06882063001_10101_00001_nrca3_i2d.fits",
+   "published_utc": "2026-12-15T06:55:39.114853+00:00",
+   "target": "RXCJ0949+1707",
+   "instrument": "NIRCAM",
+   "detector": "NRCA3",
+   "filter": "F210M",
+   "obs_date": "2026-11-27",
+   "proposal": "6882",
+   "score": 51.29,
+   "quality_score": 72.39,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw06882063001-10101-00001-nrcb1-i2d",
+   "product": "jw06882063001_10101_00001_nrcb1_i2d.fits",
+   "published_utc": "2026-12-15T06:55:13.473963+00:00",
+   "target": "RXCJ0949+1707",
+   "instrument": "NIRCAM",
+   "detector": "NRCB1",
+   "filter": "F210M",
+   "obs_date": "2026-11-27",
+   "proposal": "6882",
+   "score": 37.68,
+   "quality_score": 71.45,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw06882063001-10101-00001-nrcb2-i2d",
+   "product": "jw06882063001_10101_00001_nrcb2_i2d.fits",
+   "published_utc": "2026-12-15T06:54:49.832949+00:00",
+   "target": "RXCJ0949+1707",
+   "instrument": "NIRCAM",
+   "detector": "NRCB2",
+   "filter": "F210M",
+   "obs_date": "2026-11-27",
+   "proposal": "6882",
+   "score": 29.19,
+   "quality_score": 68.85,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw10678075001-02101-00004-nrcalong-i2d",
    "product": "jw10678075001_02101_00004_nrcalong_i2d.fits",
@@ -3675,6 +3726,18 @@
    "date_utc": "2026-12-15T05:05:00.000Z"
   },
   {
+   "slug": "nasa-gabaxz",
+   "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
+   "title_fa": "بیوتکنولوژی، تجهیزات پیاده‌روی فضایی هفته را برای مأموریت 75 آغاز می‌کنند",
+   "summary": "Expedition 75 began the week continuing a busy slate of biotechnology research and configuring a variety of NASA and Roscosmos spacewalking hardware. The orbital residents also kept up the maintenance of scientific equipment and life support systems aboard the International Space Station.",
+   "summary_fa": "اکسپدیشن 75 هفته را با ادامه تحقیقات بیوتکنولوژی و پیکربندی انواع سخت افزارهای راهپیمایی فضایی ناسا و روسکوسموس آغاز کرد. ساکنان مداری همچنین به نگهداری تجهیزات علمی و سیستم های پشتیبانی حیات در ایستگاه فضایی بین المللی ادامه دادند.",
+   "image": "https://images-assets.nasa.gov/image/jsc2026e037778/jsc2026e037778~large.jpg?w=1920&h=1439&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T23:09:06.000Z"
+  },
+  {
    "slug": "nasa-1t0blsi",
    "title": "NASA Invites Media to Boeing’s Starliner Launch",
    "title_fa": "ناسا از رسانه ها برای پرتاب Starliner بوئینگ دعوت می کند",
@@ -3853,18 +3916,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-10T21:11:31.000Z"
-  },
-  {
-   "slug": "nasa-cez3fv",
-   "title": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
-   "title_fa": "مطالعات قلب، تنفس و ورزش برنامه تحقیقاتی خدمه را در ایستگاه بسته بندی می کند",
-   "summary": "Biomedical research ensuring the Expedition 75 crew stays healthy while living in weightlessness filled the schedule aboard the International Space Station on Thursday. Scientific and life support hardware maintenance rounded out the day for the orbital residents to keep up advanced operations in low Earth orbit.",
-   "summary_fa": "تحقیقات زیست پزشکی که تضمین می کند خدمه Expedition 75 در حالی که در شرایط بی وزنی زندگی می کنند سالم می مانند، برنامه ایستگاه فضایی بین المللی را در روز پنجشنبه پر کرد. تعمیر و نگهداری سخت افزار علمی و پشتیبانی حیات، روز را برای ساکنان مداری تکمیل کرد تا عملیات پیشرفته را در مدار پایین زمین ادامه دهند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/sm-iss075e0301066.jpg?w=1365",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-10T19:02:24.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
