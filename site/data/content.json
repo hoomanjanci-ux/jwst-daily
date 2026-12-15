@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T17:48:16.040Z",
+ "generated_utc": "2026-12-15T18:39:02.411Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3764,6 +3764,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "nasa-9ba07o",
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "title_fa": null,
+   "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-15T18:21:41.000Z"
+  },
   {
    "slug": "nasa-1x46mgr",
    "title": "Great Egret at NASA Kennedy",
