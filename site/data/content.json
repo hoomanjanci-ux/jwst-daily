@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T16:50:17.108Z",
+ "generated_utc": "2026-12-15T17:08:16.183Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3765,6 +3765,54 @@
  ],
  "news": [
   {
+   "slug": "nasa-1x46mgr",
+   "title": "Great Egret at NASA Kennedy",
+   "title_fa": null,
+   "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-15T16:32:13.000Z"
+  },
+  {
+   "slug": "science-1hx6u79",
+   "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+   "title_fa": "چند رسانه ای: ناسا ساختارهای جدیدی در لبه منظومه شمسی پیدا می کند",
+   "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+   "summary_fa": "IMAP (کاوشگر نقشه برداری و شتاب بین ستاره ای) ناسا در شش ماه اول ماموریت خود، ساختارها و جزئیات جدیدی در مورد شکل هلیوسفر پیدا کرد - حباب غول پیکر به شکل جوراب بادی که توسط خورشید ایجاد شده و از منظومه شمسی ما در برابر تشعشعات خطرناک آسیب زننده DNA و ذراتی که کیهان را پر می کند، محافظت می کند. داده های پرده برداری ساختار مانند",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip",
+   "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-15T14:49:30.000Z"
+  },
+  {
+   "slug": "science-19g0ac4",
+   "title": "Hubble Reveals the Darker Side of Star Formation",
+   "title_fa": "هابل سمت تاریک تشکیل ستاره ها را آشکار می کند",
+   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+   "summary_fa": "این تصویر هابل یک مکان به ندرت دیده شده از تشکیل ستاره، سحابی کولسک را نشان می دهد.",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-15T13:25:33.000Z"
+  },
+  {
+   "slug": "science-e613u2",
+   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+   "title_fa": "APOD: 2026 15 دسامبر - رشته ها در خورشید چرخان",
+   "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+   "summary_fa": "APOD Science APOD APOD: 2026 15 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر رشته های روز در",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-15T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-gabaxz",
    "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
    "title_fa": "بیوتکنولوژی، تجهیزات پیاده‌روی فضایی هفته را برای مأموریت 75 آغاز می‌کنند",
@@ -3775,6 +3823,18 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-14T23:09:06.000Z"
+  },
+  {
+   "slug": "nasa-1t0blsi",
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "title_fa": "ناسا از رسانه ها برای پرتاب Starliner بوئینگ دعوت می کند",
+   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+   "summary_fa": "اعتبار رسانه ای اکنون برای پرتاب ماموریت بوئینگ استارلاینر-1 ناسا به ایستگاه فضایی بین المللی باز است. ناسا و بوئینگ در حال آماده شدن برای پرواز یک فضاپیمای بدون سرنشین CST-100 Starliner در ژانویه 2027 در یک ماموریت مهندسی به نام Starliner-1 هستند. این ماموریت عملکرد فنی سیستم را ارزیابی خواهد کرد و طراحی مجدد فضاپیماهای برنامه ریزی شده مورد نیاز را اطلاع رسانی خواهد کرد",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-14T21:57:22.000Z"
   },
   {
    "slug": "nasa-1q9dc3r",
@@ -3799,6 +3859,30 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-14T16:00:00.000Z"
+  },
+  {
+   "slug": "nasa-qz343a",
+   "title": "NASA Data to Discovery Challenge",
+   "title_fa": "داده های ناسا تا چالش اکتشاف",
+   "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+   "summary_fa": "چالش داده‌ها برای کشف ناسا از محققان دعوت می‌کند تا این داده‌ها را به کار گیرند. شرکت‌کنندگان داده‌های OSDR موجود را استخراج، ادغام و تفسیر خواهند کرد تا یافته‌های قابل انتشار جدیدی تولید کنند که به محافظت از سلامت خدمه و حفظ سیستم‌های غذایی برای Artemis و ماموریت‌های ماه و مریخ آینده کمک می‌کند.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
+   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-14T14:44:48.000Z"
+  },
+  {
+   "slug": "science-d4ure9",
+   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-14T05:05:00.000Z"
   },
   {
    "slug": "nasa-m21piq",
