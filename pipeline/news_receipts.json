@@ -3918,7 +3918,8 @@
    "message_id": 373
   },
   "en": {
-   "status": "sending"
+   "status": "sent",
+   "message_id": 377
   }
  }
 }
