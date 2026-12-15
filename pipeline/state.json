@@ -166883,7 +166883,8 @@
    "en": "2026-12-15T12:16:31.517411+00:00"
   },
   "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/": {
-   "fa": "2026-12-15T16:37:21.014279+00:00"
+   "fa": "2026-12-15T16:37:21.014279+00:00",
+   "en": "2026-12-15T16:37:21.014279+00:00"
   }
  },
  "news_archive": {
@@ -169550,7 +169551,8 @@
    "en": "2026-12-15"
   },
   "e3156eb3d4180cfb": {
-   "fa": "2026-12-15"
+   "fa": "2026-12-15",
+   "en": "2026-12-15"
   }
  },
  "news_title_recent": [
@@ -170757,6 +170759,10 @@
   [
    "e3156eb3d4180cfb",
    "multimedia nasa finds new structures at solar system s edge"
+  ],
+  [
+   "a9fc0de0c85a330a",
+   "hubble reveals the darker side of star formation"
   ]
  ],
  "combo_seen": {
