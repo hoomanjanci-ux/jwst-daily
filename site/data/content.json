@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T21:23:48.798Z",
+ "generated_utc": "2026-12-15T21:44:55.847Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3816,10 +3816,34 @@
  ],
  "news": [
   {
+   "slug": "nasa-hq06yl",
+   "title": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
+   "title_fa": null,
+   "summary": "A cosmic particle detector installed on the International Space Station and spacesuit maintenance were the focus for the Expedition 75 crew on Tuesday. The orbital residents also treated muscle cell samples and set up lightning imaging hardware. NASA flight engineers Jessica Watkins and Luke Delaney studied tools related to the Alpha-Magnetic Spectrometer-2 (AMS-02) which has […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0302068.jpg?w=1536",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-15T20:53:43.000Z"
+  },
+  {
+   "slug": "science-1g3v9ki",
+   "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
+   "title_fa": null,
+   "summary": "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE (Multi-slit Solar Explorer) mission. The team recently completed a major development milestone by assembling the spacecraft’s instruments and successfully focusing the mission’s spectrograph, a critical step in calibrating the observatory to ensure it can capture exceptionally sharp images of the […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/muse/MUSE%20Spectrograph.jpg?w=975&h=533&fit=clip",
+   "link": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-15T18:43:15.000Z"
+  },
+  {
    "slug": "nasa-9ba07o",
    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
    "title_fa": null,
-   "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
+   "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
    "summary_fa": null,
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
    "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
@@ -4006,30 +4030,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-11T18:00:08.000Z"
-  },
-  {
-   "slug": "science-2asrle",
-   "title": "NASA’s Voyager 1 Sending Data to Earth Again",
-   "title_fa": "وویجر 1 ناسا دوباره داده ها را به زمین ارسال می کند",
-   "summary": "On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and engineering data to ground antennas. The engineering data, or telemetry, that Voyager 1 is returning now […]",
-   "summary_fa": "در 8 دسامبر، وویجر 1 ناسا ارسال داده های مهندسی به زمین را از سر گرفت. فضاپیما به طور غیرمنتظره ای ارسال داده ها را در 14 نوامبر متوقف کرده بود، اما همچنان به ارسال آنچه سیگنال حامل نامیده می شود، سیگنال رادیویی که معمولاً داده های علمی و مهندسی را به آنتن های زمینی می برد، ادامه داد. داده های مهندسی یا تله متری که وویجر 1 در حال بازگرداندن آن است",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/one-light-day/1LD-Voyager-One-Light-Day-Social-Graphics_Shine-Bright--Web-Hero-copy%202-thumbnail.jpg?w=2000&h=1125&fit=clip",
-   "link": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-11T00:44:45.000Z"
-  },
-  {
-   "slug": "science-12879fu",
-   "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
-   "title_fa": "دانشمندان ناسا دریافتند الگوهای سنگی در ماه تاریخچه پنهان را آشکار می کند",
-   "summary": "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA’s LRO (Lunar Reconnaissance Orbiter), and referencing existing maps that estimate surface ages by counting craters […]",
-   "summary_fa": "دانشمندان ناسا نحوه توزیع سنگ ها در دشت های گدازه ای نزدیک ماه را مطالعه کردند تا بفهمند که این الگو چه چیزی را در مورد تاریخ زمین شناسی یک منطقه نشان می دهد. استفاده از تخمین‌های صخره‌ای سطح، بر اساس اندازه‌گیری‌های دمای سطح از LRO (مدارگرد شناسایی ماه) ناسا و ارجاع به نقشه‌های موجود که سن سطح را با شمارش دهانه‌ها تخمین می‌زنند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/M170605553LR_thumb.png?w=1000&h=1000&fit=clip",
-   "link": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-10T21:11:31.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
