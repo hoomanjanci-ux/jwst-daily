@@ -167010,6 +167010,9 @@
   "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/": {
    "fa": "2026-12-15T21:52:15.735049+00:00",
    "en": "2026-12-15T21:52:15.735049+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/": {
+   "fa": "2026-12-15T21:52:15.735049+00:00"
   }
  },
  "news_archive": {
@@ -167020,6 +167023,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-15T18:43:15+00:00",
+   "ts": "2026-12-15T21:52:15.735049+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/": {
+   "title": "ناسا برای جابجایی ایستگاه فضایی خدمه-13 دراگون پوشش می دهد",
+   "summary": "یادداشت سردبیر: این توصیه در 15 دسامبر 2026 برای تصحیح تعداد جابجایی‌های بندر دراگون در ایستگاه فضایی بین‌المللی به‌روزرسانی شد. چهار خدمه در ایستگاه فضایی بین‌المللی، روز دوشنبه، 21 دسامبر، فضاپیمای دراگون خود را به بندر دیگری منتقل می‌کنند و درگاه جلوی ماژول هارمونی را برای عملیات‌های آینده فضاپیما پاک می‌کنند.",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-15T18:21:41+00:00",
    "ts": "2026-12-15T21:52:15.735049+00:00"
   },
   "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/": {
@@ -168353,15 +168365,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-19T19:34:20+00:00",
    "ts": "2026-11-19T20:23:11.360995+00:00"
-  },
-  "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/": {
-   "title": "تیم‌های استقامت، اودیسه ناسا مسائل فنی را بررسی می‌کنند",
-   "summary": "تیم‌های ناسا که از مریخ‌نورد Perseverance و مأموریت‌های مدارگرد مریخ اودیسه ۲۰۰۱ حمایت می‌کنند، در حال بررسی مسائل فنی جداگانه‌ای هستند که بر عملیات علمی در این دو مأموریت تأثیر می‌گذارد. به دلیل احتیاط فراوان، فعالیت‌های علمی برای مریخ‌نورد Perseverance در مریخ موقتاً متوقف می‌شوند در حالی که تیم‌های زمینی روی مشکلات مربوط به دو رادیوی UHF استفاده شده آن کار می‌کنند.",
-   "link": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-19T18:51:54+00:00",
-   "ts": "2026-11-19T20:23:11.360995+00:00"
   }
  },
  "news_title_fp": {
@@ -169686,6 +169689,9 @@
   "294c7f6f3da42144": {
    "fa": "2026-12-15",
    "en": "2026-12-15"
+  },
+  "365a4feacb9002e2": {
+   "fa": "2026-12-15"
   }
  },
  "news_title_recent": [

@@ -3976,6 +3976,9 @@
   "fa": {
    "status": "sent",
    "message_id": 379
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
