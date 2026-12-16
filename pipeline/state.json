@@ -166936,7 +166936,8 @@
    "en": "2026-12-16T20:00:15.452884+00:00"
   },
   "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/": {
-   "fa": "2026-12-16T21:54:18.073742+00:00"
+   "fa": "2026-12-16T21:54:18.073742+00:00",
+   "en": "2026-12-16T21:54:18.073742+00:00"
   }
  },
  "news_archive": {
@@ -169647,7 +169648,8 @@
    "en": "2026-12-16"
   },
   "fbc9bb6e5d3bcae3": {
-   "fa": "2026-12-16"
+   "fa": "2026-12-16",
+   "en": "2026-12-16"
   }
  },
  "news_title_recent": [
@@ -170854,6 +170856,10 @@
   [
    "fbc9bb6e5d3bcae3",
    "nasa s roman space telescope unveils its first images next week and you can clai"
+  ],
+  [
+   "66cf078995f5cd69",
+   "x ray telescope ends operations crew works science and spacesuits"
   ]
  ],
  "combo_seen": {
