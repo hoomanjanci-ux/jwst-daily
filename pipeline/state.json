@@ -166925,9 +166925,21 @@
   "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/": {
    "fa": "2026-12-16T18:50:09.277514+00:00",
    "en": "2026-12-16T18:50:09.277514+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/": {
+   "fa": "2026-12-16T20:00:15.452884+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/": {
+   "title": "هابل ناسا یک ستاره در حال انفجار را می گیرد",
+   "summary": "این تصویر هابل بر اساس یکی از میراث های علمی تعیین کننده این ماموریت است: اندازه گیری نرخ انبساط جهان یا ثابت هابل.",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T13:06:22+00:00",
+   "ts": "2026-12-16T20:00:15.452884+00:00"
+  },
   "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/": {
    "title": "OSIRIS-APEX زمین را از دور می بیند",
    "summary": "OSIRIS-APEX ناسا در 23 سپتامبر 2025 از زمین در حالی که حدود 2100 مایل از سطح سیاره عبور می کرد تصویربرداری کرد. در مقایسه، ماهواره هایی که در مدار پایین زمین قرار دارند، معمولاً در ارتفاعات تا حدود 1200 مایل (2000 کیلومتر) قرار دارند. این تصویر که توسط تصویربردار StowCam فضاپیما گرفته شده است، عرشه ابزار OSIRIS-APEX را در پیش‌زمینه نشان می‌دهد و در عین حال نمایی ارائه می‌دهد.",
@@ -168267,15 +168279,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-20T17:08:20+00:00",
-   "ts": "2026-11-20T18:03:51.023047+00:00"
-  },
-  "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-prepares-to-depart-station-for-earth-return/": {
-   "title": "اژدها برای بازگشت به زمین برای عزیمت به ایستگاه آماده می شود",
-   "summary": "فضاپیمای SpaceX Dragon بدون خلبان تقریباً در ساعت 12:05 بعد از ظهر از فرودگاه خارج می شود. EST از درگاه فضایی ماژول هارمونی ایستگاه خارج می شود و رانشگرهای آن را آتش می زنند تا با خیال راحت از مجموعه مداری دور شوند.",
-   "link": "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-prepares-to-depart-station-for-earth-return/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-20T16:47:19+00:00",
    "ts": "2026-11-20T18:03:51.023047+00:00"
   }
  },
@@ -169629,6 +169632,9 @@
   "2db9911c9146c64d": {
    "fa": "2026-12-16",
    "en": "2026-12-16"
+  },
+  "8f2129c91523f5c4": {
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
