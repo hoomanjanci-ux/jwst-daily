@@ -164108,33 +164108,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-16T06:06:01.518044+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-16/09",
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 1,
-    "next_window": "2026-12-16T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-16T06:08:45.659039+00:00"
-  },
-  {
    "started_utc": "2026-12-16T06:10:01.538557+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -165521,6 +165494,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-16T21:48:10.770847+00:00"
+  },
+  {
+   "started_utc": "2026-12-16T21:54:14.145785+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-17T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/"
+    ],
+    "en": [
+     "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-16T21:54:42.130997+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166940,7 +166953,8 @@
    "en": "2026-12-16T21:54:18.073742+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/": {
-   "fa": "2026-12-16T21:54:18.073742+00:00"
+   "fa": "2026-12-16T21:54:18.073742+00:00",
+   "en": "2026-12-16T21:54:18.073742+00:00"
   }
  },
  "news_archive": {
@@ -169655,18 +169669,11 @@
    "en": "2026-12-16"
   },
   "66cf078995f5cd69": {
-   "fa": "2026-12-16"
+   "fa": "2026-12-16",
+   "en": "2026-12-16"
   }
  },
  "news_title_recent": [
-  [
-   "09db61db6718e323",
-   "nasa selects 19 new citizen science proposals in 2026"
-  ],
-  [
-   "ff37724565af9db8",
-   "webb sees turbulent star nursery"
-  ],
   [
    "8a1d2e891ed8f10e",
    "nasa s lucy reaches trojan asteroid region 5 years after launch"
