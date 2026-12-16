@@ -166908,7 +166908,8 @@
    "fa": "2026-12-16T07:56:52.646471+00:00"
   },
   "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/": {
-   "fa": "2026-12-16T18:50:09.277514+00:00"
+   "fa": "2026-12-16T18:50:09.277514+00:00",
+   "en": "2026-12-16T18:50:09.277514+00:00"
   }
  },
  "news_archive": {
@@ -169607,7 +169608,8 @@
    "fa": "2026-12-16"
   },
   "04101cca6758fdfc": {
-   "fa": "2026-12-16"
+   "fa": "2026-12-16",
+   "en": "2026-12-16"
   }
  },
  "news_title_recent": [
@@ -170814,6 +170816,10 @@
   [
    "04101cca6758fdfc",
    "osiris apex sees earth from a distance"
+  ],
+  [
+   "2db9911c9146c64d",
+   "distant view of earth s shining oceans aids nasa habitable world hunt"
   ]
  ],
  "combo_seen": {
