@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T20:00:32.616Z",
+ "generated_utc": "2026-12-16T20:06:16.967Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3816,6 +3816,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-c2bx4j",
+   "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
+   "title_fa": null,
+   "summary": "An X-ray observatory has completed operations and the Expedition 75 crew is busy studying space biology midweek aboard the International Space Station. The orbital residents also configured spacewalking gear, inspected SpaceX Dragon flight suits, and conducted a fitness test.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss072e487911/iss072e487911~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-16T19:46:19.000Z"
+  },
+  {
+   "slug": "science-1e4ajxk",
+   "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+   "title_fa": null,
+   "summary": "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of engineers and technicians performed critical rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. These […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/Rotor.png?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-16T19:15:55.000Z"
+  },
+  {
    "slug": "nasa-1ki43la",
    "title": "OSIRIS-APEX Sees Earth from a Distance",
    "title_fa": "OSIRIS-APEX زمین را از دور می بیند",
@@ -4018,30 +4042,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-11T18:47:19.000Z"
-  },
-  {
-   "slug": "science-1j44zgw",
-   "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
-   "title_fa": "رومن ناسا سوختگی درج مداری را کامل می کند، به L2 می رسد",
-   "summary": "NASA’s Nancy Grace Roman Space Telescope has officially arrived at its operational orbit around the second Sun-Earth Lagrange point (L2).",
-   "summary_fa": "تلسکوپ فضایی رومی نانسی گریس ناسا رسما به مدار عملیاتی خود حول دومین نقطه لاگرانژ خورشید-زمین (L2) رسید.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014500/a014573/RST_ThrusterPush_shot_4k_60_ProRes-00325_print.jpg?w=1024&h=576&fit=clip",
-   "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-11T18:19:04.000Z"
-  },
-  {
-   "slug": "science-mwlukg",
-   "title": "NASA’s Perseverance Returns to Normal Radio Operations",
-   "title_fa": "استقامت ناسا به عملیات رادیویی عادی برمی گردد",
-   "summary": "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities. Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to relay to Earth, did not send the usual series of electronic ping “heartbeats” to its main computer. Following late-November checkouts, […]",
-   "summary_fa": "مریخ نورد Perseverance ناسا پس از از سرگیری استفاده از رادیو UHF اولیه خود، اکنون در حال برنامه ریزی برای فعالیت های علمی جدید است. عملیات علمی Perseverance زمانی متوقف شد که رادیو UHF اولیه آن، که داده‌ها را به مدارگردهای مریخ می‌فرستد تا به زمین ارسال کنند، سری معمول پینگ‌های الکترونیکی \"تپش قلب\" را به رایانه اصلی خود ارسال نکرد. پس از تسویه‌حساب‌های اواخر نوامبر،",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/Mars_Perseverance_%20Sol-2063_rear-left-hazcam_raw_cap.jpg?w=1280&h=960&fit=clip",
-   "link": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-11T18:00:08.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
