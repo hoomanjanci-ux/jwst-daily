@@ -166938,6 +166938,9 @@
   "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/": {
    "fa": "2026-12-16T21:54:18.073742+00:00",
    "en": "2026-12-16T21:54:18.073742+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/": {
+   "fa": "2026-12-16T21:54:18.073742+00:00"
   }
  },
  "news_archive": {
@@ -166948,6 +166951,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-16T21:08:26+00:00",
+   "ts": "2026-12-16T21:54:18.073742+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/": {
+   "title": "تلسکوپ اشعه ایکس به عملیات پایان می دهد، علم کار خدمه و لباس فضایی",
+   "summary": "یک رصدخانه اشعه ایکس عملیات خود را به پایان رسانده است و خدمه Expedition 75 در اواسط هفته در ایستگاه فضایی بین المللی مشغول مطالعه زیست شناسی فضایی هستند. ساکنان مداری همچنین تجهیزات پیاده‌روی فضایی را پیکربندی کردند، لباس‌های پرواز SpaceX Dragon را بررسی کردند و یک تست تناسب اندام انجام دادند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-16T19:46:19+00:00",
    "ts": "2026-12-16T21:54:18.073742+00:00"
   },
   "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/": {
@@ -168280,15 +168292,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-20T16:27:46+00:00",
-   "ts": "2026-11-20T19:54:40.053216+00:00"
-  },
-  "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/": {
-   "title": "مریخ نورد کنجکاوی ناسا نمونه هایی را جمع آوری می کند",
-   "summary": "این کلاژ 16 نوامبر 49 سوراخ حفاری را نشان می دهد که توسط مریخ نورد کنجکاوی ناسا تا نوامبر 2026 ثبت شده است. هر سوراخ نشان دهنده نمونه ای است که از سنگ های سطح مریخ جمع آوری شده است. مته کنجکاوی که در انتهای بازوی رباتیک آن قرار دارد، نمونه‌های سنگ پودر شده را درون ابزاری در شکم خود می‌ریزد که ترکیب آن‌ها را تجزیه و تحلیل می‌کند. بیشتر بدانید",
-   "link": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-20T15:53:24+00:00",
    "ts": "2026-11-20T19:54:40.053216+00:00"
   }
  },
@@ -169650,6 +169653,9 @@
   "fbc9bb6e5d3bcae3": {
    "fa": "2026-12-16",
    "en": "2026-12-16"
+  },
+  "66cf078995f5cd69": {
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
