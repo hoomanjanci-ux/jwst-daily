@@ -166945,7 +166945,8 @@
    "en": "2026-12-16T01:30:15.288541+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/": {
-   "fa": "2026-12-16T06:10:04.916383+00:00"
+   "fa": "2026-12-16T06:10:04.916383+00:00",
+   "en": "2026-12-16T06:10:04.916383+00:00"
   }
  },
  "news_archive": {
@@ -169636,7 +169637,8 @@
    "en": "2026-12-16"
   },
   "58785c5cf330c9d1": {
-   "fa": "2026-12-16"
+   "fa": "2026-12-16",
+   "en": "2026-12-16"
   }
  },
  "news_title_recent": [
@@ -170843,6 +170845,10 @@
   [
    "58785c5cf330c9d1",
    "apod 2026 december 16 lbn 777 the baby eagle nebula"
+  ],
+  [
+   "545606a5e79d4bff",
+   "aqua satellite eyes punjab fires"
   ]
  ],
  "combo_seen": {
