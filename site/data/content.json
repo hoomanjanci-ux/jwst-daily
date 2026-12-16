@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T18:48:58.552Z",
+ "generated_utc": "2026-12-16T18:50:35.576Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3818,9 +3818,9 @@
   {
    "slug": "nasa-1ki43la",
    "title": "OSIRIS-APEX Sees Earth from a Distance",
-   "title_fa": null,
+   "title_fa": "OSIRIS-APEX زمین را از دور می بیند",
    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
-   "summary_fa": null,
+   "summary_fa": "OSIRIS-APEX ناسا در 23 سپتامبر 2025 از زمین در حالی که حدود 2100 مایل از سطح سیاره عبور می کرد تصویربرداری کرد. در مقایسه، ماهواره هایی که در مدار پایین زمین قرار دارند، معمولاً در ارتفاعات تا حدود 1200 مایل (2000 کیلومتر) قرار دارند. این تصویر که توسط تصویربردار StowCam فضاپیما گرفته شده است، عرشه ابزار OSIRIS-APEX را در پیش‌زمینه نشان می‌دهد و در عین حال نمایی ارائه می‌دهد.",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
    "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
    "source": "NASA",
@@ -3830,9 +3830,9 @@
   {
    "slug": "science-cwfice",
    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-   "title_fa": null,
+   "title_fa": "نمای دور از اقیانوس های درخشان زمین به شکار جهان قابل سکونت ناسا کمک می کند",
    "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
-   "summary_fa": null,
+   "summary_fa": "دانشمندانی که به دنبال نشانه‌هایی از قابلیت سکونت در سیارات دوردست هستند، ممکن است بتوانند اقیانوس‌های فرازمینی را با مشاهده نور منعکس شده از سطح مایع آنها پیدا کنند. محققان این تکنیک را با چرخاندن نگاه روباتیک OSIRIS-APEX متصل به سیارک ناسا (منشا، تفسیر طیفی، شناسایی منابع و امنیت - آپوفیس کاوشگر) به سمت زمین آزمایش کردند. یافته ها در دسامبر منتشر شد.",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&h=1944&fit=clip",
    "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
    "source": "NASA",

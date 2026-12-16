@@ -164108,36 +164108,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-16T02:31:09.678041+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-16/06",
-    "published": [
-     "jw06882063001_02101_00002_nrca2_i2d.fits"
-    ],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 2,
-    "next_window": "2026-12-16T09:00:00+03:30"
-   },
-   "published": [
-    "jw06882063001_02101_00002_nrca2_i2d.fits"
-   ],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-16T02:31:17.669239+00:00"
-  },
-  {
    "started_utc": "2026-12-16T02:50:58.912236+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165505,6 +165475,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-16T18:48:54.260538+00:00"
+  },
+  {
+   "started_utc": "2026-12-16T18:50:05.104028+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-17T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+     "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+     "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-16T18:50:32.465373+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166912,7 +166922,8 @@
    "en": "2026-12-16T18:50:09.277514+00:00"
   },
   "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/": {
-   "fa": "2026-12-16T18:50:09.277514+00:00"
+   "fa": "2026-12-16T18:50:09.277514+00:00",
+   "en": "2026-12-16T18:50:09.277514+00:00"
   }
  },
  "news_archive": {
@@ -169615,18 +169626,11 @@
    "en": "2026-12-16"
   },
   "2db9911c9146c64d": {
-   "fa": "2026-12-16"
+   "fa": "2026-12-16",
+   "en": "2026-12-16"
   }
  },
  "news_title_recent": [
-  [
-   "7fd5e85e46d36d87",
-   "apod 2026 october 28 the mutual occultation of ganymede and io"
-  ],
-  [
-   "98e8d026050b9179",
-   "curiosity blog sols 5043 5049 preparing to drill at nazca"
-  ],
   [
    "656177bb7e220867",
    "astronauts are go for thursday s power upgrade spacewalk"
