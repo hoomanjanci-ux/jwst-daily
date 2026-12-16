@@ -167037,9 +167037,21 @@
   "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/": {
    "fa": "2026-12-15T21:52:15.735049+00:00",
    "en": "2026-12-15T21:52:15.735049+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/": {
+   "fa": "2026-12-16T01:30:15.288541+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/": {
+   "title": "تأثیرگذاری: جانسون کارآموزان و مربیان پاییز 2026 را به رسمیت می شناسد",
+   "summary": "از طریق دفتر تعامل STEM ناسا، کارآموزان در پروژه‌های آژانس مشارکت می‌کنند و در عین حال از مربیان ناسا یاد می‌گیرند و مهارت‌های فنی و تجربه عملی مورد نیاز برای دنبال کردن مشاغل در اکتشاف فضا را کسب می‌کنند. جایزه JSC Intern Impact Award و Inspiring Mentor Award کارآموزانی را که ابتکار، خلاقیت و تخصص فنی را نشان می دهند و همچنین مربیانی که",
+   "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T00:30:35+00:00",
+   "ts": "2026-12-16T01:30:15.288541+00:00"
+  },
   "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/": {
    "title": "MUSE ناسا اواخر سال 2027 پرتاب می شود، ابزارهای کلیدی را مونتاژ می کند",
    "summary": "ناسا زودتر از اواخر سال 2027 برای پرتاب مأموریت MUSE (کاوشگر خورشیدی چند شکاف) این آژانس را هدف قرار داده است. این تیم اخیراً یک نقطه عطف توسعه بزرگ را با مونتاژ ابزار فضاپیما و تمرکز موفقیت‌آمیز طیف‌نگار مأموریت به پایان رسانده است.",
@@ -168380,15 +168392,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-19T14:31:15+00:00",
    "ts": "2026-11-19T22:17:39.879294+00:00"
-  },
-  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/": {
-   "title": "چالش: ورودی عمومی در مورد زندگی و جهان در سال 2075",
-   "summary": "ابزارها و فناوری‌های تحول‌آفرین ناسا (TTT) در حال جمع‌آوری دیدگاه‌های عمومی درباره زندگی امروز و چگونگی تغییر جهان تا سال 2075 است. این چالش ایده‌های مفهومی درباره زندگی در سال 2075 را در چهار موضوع چالشی می‌خواهد. ایده ها باید بررسی کنند که چگونه سیستم های هوانوردی یا هوافضا آینده می توانند: ایده ها باید مفهومی باشند تا فنی. جایزه: 20000 دلار",
-   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-19T19:34:20+00:00",
-   "ts": "2026-11-19T20:23:11.360995+00:00"
   }
  },
  "news_title_fp": {
@@ -169717,6 +169720,9 @@
   "365a4feacb9002e2": {
    "fa": "2026-12-15",
    "en": "2026-12-15"
+  },
+  "3a1fc8f71c225338": {
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
