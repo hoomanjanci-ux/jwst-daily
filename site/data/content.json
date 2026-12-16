@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T13:50:18.522Z",
+ "generated_utc": "2026-12-16T14:08:45.009Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3826,6 +3826,18 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-16T13:16:11.000Z"
+  },
+  {
+   "slug": "science-1w8c0it",
+   "title": "NASA’s Hubble Catches an Exploding Star",
+   "title_fa": null,
+   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-16T13:06:22.000Z"
   },
   {
    "slug": "science-1scavfq",
