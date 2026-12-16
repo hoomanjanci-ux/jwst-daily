@@ -164163,33 +164163,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-15T16:46:05.824898+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 2,
-    "next_window": "2026-12-16T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-15T16:50:14.192362+00:00"
-  },
-  {
    "started_utc": "2026-12-15T17:06:02.457534+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165554,6 +165527,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-16T07:49:36.978954+00:00"
+  },
+  {
+   "started_utc": "2026-12-16T07:56:48.580117+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-16T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+    ],
+    "en": [],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-16T07:57:01.096426+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -166953,10 +166962,20 @@
    "en": "2026-12-16T06:10:04.916383+00:00"
   },
   "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/": {
-   "en": "2026-12-16T06:10:04.916383+00:00"
+   "en": "2026-12-16T06:10:04.916383+00:00",
+   "fa": "2026-12-16T07:56:52.646471+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/": {
+   "title": "ماهواره آکوا، آتش‌سوزی‌های پنجاب را رصد می‌کند",
+   "summary": "تغییر مدار این ماهواره کهنسال، نمایی غیرمعمول از آتش‌سوزی‌های محصولات کشاورزی در اواخر بعدازظهر در شمال هند ارائه کرد.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T05:01:00+00:00",
+   "ts": "2026-12-16T07:56:52.646471+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/": {
    "title": "APOD: 16 دسامبر 2026 - LBN 777: سحابی بچه عقاب",
    "summary": "APOD Science APOD APOD: 2026 16 دسامبر - LBN… فهرست ارسالی بایگانی APOD امروز جستجوی تقویم آموزش RSS درباره بحث درباره APOD نجوم تصویر روز LBN 777:",
@@ -168296,15 +168315,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-19T21:18:36+00:00",
-   "ts": "2026-11-19T22:24:10.694528+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/19/science-and-suits-fill-schedule-as-crew-preps-for-cargo-missions/": {
-   "title": "برنامه علمی و لباس‌ها به عنوان آماده‌سازی خدمه برای ماموریت‌های باربری",
-   "summary": "خدمه اکسپدیشن 75 روز پنجشنبه را در تحقیقات مختلفی از جمله مطالعه تمرین و تحقیق فیزیک فضایی و سرویس لباس های فضایی صرف کردند. ساکنان مداری همچنین در حال آماده شدن برای انواع ماموریت های باری هستند که در این ماه از ایستگاه فضایی بین المللی حرکت می کنند و به سمت آن پرتاب می شوند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/19/science-and-suits-fill-schedule-as-crew-preps-for-cargo-missions/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-19T21:02:23+00:00",
    "ts": "2026-11-19T22:24:10.694528+00:00"
   }
  },
@@ -169648,7 +169658,8 @@
    "en": "2026-12-16"
   },
   "545606a5e79d4bff": {
-   "en": "2026-12-16"
+   "en": "2026-12-16",
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
