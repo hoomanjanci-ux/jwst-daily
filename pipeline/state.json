@@ -166910,6 +166910,9 @@
   "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/": {
    "fa": "2026-12-16T18:50:09.277514+00:00",
    "en": "2026-12-16T18:50:09.277514+00:00"
+  },
+  "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/": {
+   "fa": "2026-12-16T18:50:09.277514+00:00"
   }
  },
  "news_archive": {
@@ -166920,6 +166923,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-16T16:45:01+00:00",
+   "ts": "2026-12-16T18:50:09.277514+00:00"
+  },
+  "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/": {
+   "title": "نمای دور از اقیانوس های درخشان زمین به شکار جهان قابل سکونت ناسا کمک می کند",
+   "summary": "دانشمندانی که به دنبال نشانه‌هایی از قابلیت سکونت در سیارات دوردست هستند، ممکن است بتوانند اقیانوس‌های فرازمینی را با مشاهده نور منعکس شده از سطح مایع آنها پیدا کنند. محققان این تکنیک را با چرخاندن نگاه روباتیک OSIRIS-APEX متصل به سیارک ناسا (منشا، تفسیر طیفی، شناسایی منابع و امنیت - آپوفیس کاوشگر) به سمت زمین آزمایش کردند. یافته ها در دسامبر منتشر شد.",
+   "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T16:00:54+00:00",
    "ts": "2026-12-16T18:50:09.277514+00:00"
   },
   "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/": {
@@ -168253,15 +168265,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-20T16:47:19+00:00",
    "ts": "2026-11-20T18:03:51.023047+00:00"
-  },
-  "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/": {
-   "title": "طوفانی جنوب غربی اقیانوس آرام",
-   "summary": "طوفان استوایی خاویر فصل طوفان حوضه را با صدای بلندی آغاز کرد.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-20T05:01:00+00:00",
-   "ts": "2026-11-20T09:14:51.347202+00:00"
   }
  },
  "news_title_fp": {
@@ -169610,6 +169613,9 @@
   "04101cca6758fdfc": {
    "fa": "2026-12-16",
    "en": "2026-12-16"
+  },
+  "2db9911c9146c64d": {
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
