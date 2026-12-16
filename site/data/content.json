@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T21:54:47.787Z",
+ "generated_utc": "2026-12-16T22:08:26.141Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3816,6 +3816,18 @@
  ],
  "news": [
   {
+   "slug": "science-1g6ixpu",
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "title_fa": "تلسکوپ فضایی رومی ناسا اولین تصاویر خود را هفته آینده رونمایی می کند - و شما می توانید یک پیکسل را ادعا کنید!",
+   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
+   "summary_fa": "خلاصه سریع: برای اولین تصاویر رومن اینجا را کلیک کنید!! مناظر جدید خارق‌العاده: مناظر جدید رومن با میدان دید گسترده‌اش، کیهان را با جزئیات پانورامایی خیره‌کننده و هرگز دیده نشده نشان می‌دهد. فشار دادن مرزهای کیهانی: اولین تصاویر با کیفیت علمی تلسکوپ قدرت آن را در کشف اسرار از انرژی تاریک تا جهان های دور به نمایش می گذارد. بررسی و آماده: رومن دارد",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip",
+   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-16T21:08:26.000Z"
+  },
+  {
    "slug": "nasa-c2bx4j",
    "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
    "title_fa": "تلسکوپ اشعه ایکس به عملیات پایان می دهد، علم کار خدمه و لباس فضایی",
@@ -3958,18 +3970,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-15T18:21:41.000Z"
-  },
-  {
-   "slug": "nasa-1x46mgr",
-   "title": "Great Egret at NASA Kennedy",
-   "title_fa": "اگرت بزرگ در ناسا کندی",
-   "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-   "summary_fa": "یک گوزن بزرگ در 24 نوامبر 2026 بر فراز تالاب های پناهگاه حیات وحش جزیره مریت پرواز می کند. این پناهگاه با مرکز فضایی کندی ناسا در فلوریدا مرز مشترک دارد. پرندگان موج سواری که معمولاً دیده می شوند مانند مرغ ماهی خوار بزرگ، مرغ برفی و حواصیل از بیش از 330 گونه پرنده بومی و مهاجر هستند، 25",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-15T16:32:13.000Z"
   },
   {
    "slug": "nasa-gabaxz",
