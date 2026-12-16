@@ -166934,9 +166934,21 @@
   "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/": {
    "fa": "2026-12-16T20:00:15.452884+00:00",
    "en": "2026-12-16T20:00:15.452884+00:00"
+  },
+  "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/": {
+   "fa": "2026-12-16T21:54:18.073742+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/": {
+   "title": "تلسکوپ فضایی رومی ناسا اولین تصاویر خود را هفته آینده رونمایی می کند - و شما می توانید یک پیکسل را ادعا کنید!",
+   "summary": "خلاصه سریع: برای اولین تصاویر رومن اینجا را کلیک کنید!! مناظر جدید خارق‌العاده: مناظر جدید رومن با میدان دید گسترده‌اش، کیهان را با جزئیات پانورامایی خیره‌کننده و هرگز دیده نشده نشان می‌دهد. فشار دادن مرزهای کیهانی: اولین تصاویر با کیفیت علمی تلسکوپ قدرت آن را در کشف اسرار از انرژی تاریک تا جهان های دور به نمایش می گذارد. بررسی و آماده: رومن دارد",
+   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T21:08:26+00:00",
+   "ts": "2026-12-16T21:54:18.073742+00:00"
+  },
   "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/": {
    "title": "هابل ناسا یک ستاره در حال انفجار را می گیرد",
    "summary": "این تصویر هابل بر اساس یکی از میراث های علمی تعیین کننده این ماموریت است: اندازه گیری نرخ انبساط جهان یا ثابت هابل.",
@@ -168277,15 +168289,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-20T15:53:24+00:00",
    "ts": "2026-11-20T19:54:40.053216+00:00"
-  },
-  "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/": {
-   "title": "اژدها از ایستگاه مملو از علم و محموله باز می شود",
-   "summary": "ساعت 12:05 بعد از ظهر EST، فضاپیمای SpaceX Dragon بدون خلبان از بندر رو به فضا ماژول هارمونی ایستگاه فضایی بین‌المللی به دنبال دستور کنترل‌کننده‌های زمینی SpaceX باز شد.",
-   "link": "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-20T17:08:20+00:00",
-   "ts": "2026-11-20T18:03:51.023047+00:00"
   }
  },
  "news_title_fp": {
@@ -169642,6 +169645,9 @@
   "8f2129c91523f5c4": {
    "fa": "2026-12-16",
    "en": "2026-12-16"
+  },
+  "fbc9bb6e5d3bcae3": {
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
