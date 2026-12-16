@@ -166906,9 +166906,21 @@
   "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/": {
    "en": "2026-12-16T06:10:04.916383+00:00",
    "fa": "2026-12-16T07:56:52.646471+00:00"
+  },
+  "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/": {
+   "fa": "2026-12-16T18:50:09.277514+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/": {
+   "title": "OSIRIS-APEX زمین را از دور می بیند",
+   "summary": "OSIRIS-APEX ناسا در 23 سپتامبر 2025 از زمین در حالی که حدود 2100 مایل از سطح سیاره عبور می کرد تصویربرداری کرد. در مقایسه، ماهواره هایی که در مدار پایین زمین قرار دارند، معمولاً در ارتفاعات تا حدود 1200 مایل (2000 کیلومتر) قرار دارند. این تصویر که توسط تصویربردار StowCam فضاپیما گرفته شده است، عرشه ابزار OSIRIS-APEX را در پیش‌زمینه نشان می‌دهد و در عین حال نمایی ارائه می‌دهد.",
+   "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T16:45:01+00:00",
+   "ts": "2026-12-16T18:50:09.277514+00:00"
+  },
   "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/": {
    "title": "ماهواره آکوا، آتش‌سوزی‌های پنجاب را رصد می‌کند",
    "summary": "تغییر مدار این ماهواره کهنسال، نمایی غیرمعمول از آتش‌سوزی‌های محصولات کشاورزی در اواخر بعدازظهر در شمال هند ارائه کرد.",
@@ -168249,15 +168261,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-20T05:01:00+00:00",
    "ts": "2026-11-20T09:14:51.347202+00:00"
-  },
-  "https://science.nasa.gov/blogs/planetary-expeditions/2026/11/19/nasa-arizona-field-investigations-advance-planetary-science/": {
-   "title": "تحقیقات میدانی ناسا آریزونا، علم سیاره‌ای را پیش می‌برد",
-   "summary": "برای درک بهتر فرآیندهایی که زمین، ماه، مریخ و جهان‌های فراتر از آن را شکل می‌دهند، تیم میدان ابزار گودارد ناسا به فلگ استاف، آریزونا رفت.",
-   "link": "https://science.nasa.gov/blogs/planetary-expeditions/2026/11/19/nasa-arizona-field-investigations-advance-planetary-science/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-19T21:18:36+00:00",
-   "ts": "2026-11-19T22:24:10.694528+00:00"
   }
  },
  "news_title_fp": {
@@ -169601,6 +169604,9 @@
   },
   "545606a5e79d4bff": {
    "en": "2026-12-16",
+   "fa": "2026-12-16"
+  },
+  "04101cca6758fdfc": {
    "fa": "2026-12-16"
   }
  },
