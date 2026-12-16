@@ -167041,6 +167041,9 @@
   "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/": {
    "fa": "2026-12-16T01:30:15.288541+00:00",
    "en": "2026-12-16T01:30:15.288541+00:00"
+  },
+  "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/": {
+   "fa": "2026-12-16T01:30:15.288541+00:00"
   }
  },
  "news_archive": {
@@ -167051,6 +167054,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-16T00:30:35+00:00",
+   "ts": "2026-12-16T01:30:15.288541+00:00"
+  },
+  "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/": {
+   "title": "اگرت بزرگ در ناسا کندی",
+   "summary": "یک گوزن بزرگ در 24 نوامبر 2026 بر فراز تالاب های پناهگاه حیات وحش جزیره مریت پرواز می کند. این پناهگاه با مرکز فضایی کندی ناسا در فلوریدا مرز مشترک دارد. پرندگان موج سواری که معمولاً دیده می شوند مانند مرغ ماهی خوار بزرگ، مرغ برفی و حواصیل از بیش از 330 گونه پرنده بومی و مهاجر هستند، 25",
+   "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-15T16:32:13+00:00",
    "ts": "2026-12-16T01:30:15.288541+00:00"
   },
   "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/": {
@@ -168384,15 +168396,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-19T14:44:39+00:00",
    "ts": "2026-11-19T22:17:39.879294+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/": {
-   "title": "وویجر 1 ناسا با رسیدن به یک روز نوری از زمین به تاریخ می پردازد",
-   "summary": "کاوشگر وویجر 1 ناسا، دورترین فضاپیمای بشریت، پس از بیش از 49 سال سفر مداوم، یک روز نوری از زمین فاصله گرفت. یک روز نوری مسافتی است که نور در 24 ساعت طی می کند که برابر با 16.1 میلیارد مایل (25.9 میلیارد کیلومتر) است. این فضاپیما در ساعت 2:16 بامداد به وقت شرقی (5:16 صبح به وقت شرقی) 18 نوامبر به نقطه عطف دست یافت. تیم وویجر",
-   "link": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-19T14:31:15+00:00",
-   "ts": "2026-11-19T22:17:39.879294+00:00"
   }
  },
  "news_title_fp": {
@@ -169725,6 +169728,9 @@
   "3a1fc8f71c225338": {
    "fa": "2026-12-16",
    "en": "2026-12-16"
+  },
+  "5c54f34cb40c70e7": {
+   "fa": "2026-12-16"
   }
  },
  "news_title_recent": [
