@@ -167028,9 +167028,21 @@
   "https://www.nasa.gov/image-article/northern-coalsack-nebula/": {
    "fa": "2026-12-17T18:57:21.129452+00:00",
    "en": "2026-12-17T18:57:21.129452+00:00"
+  },
+  "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/": {
+   "fa": "2026-12-17T20:38:56.841835+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/": {
+   "title": "ناسا معماری اکتشاف را برای همسویی با سیاست فضایی به روز می کند",
+   "summary": "ناسا اسناد کلیدی را روز پنجشنبه منتشر کرد که معماری اکتشاف انسانی ناسا را ​​با اولویت های سیاست فضایی ملی هماهنگ می کند. این اسناد نیاز به صنعت، شرکای بین‌المللی و دانشگاهیان برای سرمایه‌گذاری‌های تحقیقاتی، فناوری و قابلیت‌ها را نشان می‌دهد، زیرا ناسا حضور پایدار انسانی را در سطح ماه ایجاد می‌کند و بر اساس اولین مأموریت خدمه به مریخ استوار می‌شود.",
+   "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-17T16:52:46+00:00",
+   "ts": "2026-12-17T20:38:56.841835+00:00"
+  },
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/": {
    "title": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
    "summary": "برنامه مدار پایین زمین ناسا و بوئینگ اولین بخش از بررسی آمادگی پرواز را در 16 دسامبر برای ماموریت Starliner-1 آغاز کردند. پرتاب استارلاینر بوئینگ در یک ماموریت ارزیابی مهندسی اکنون زودتر از ساعت 2:35 بعدازظهر هدف قرار می گیرد. EST سه شنبه، 19 ژانویه، در موشک Atlas V اتحاد پرتاب متحد (ULA) از Space Launch Complex-41",
@@ -168371,15 +168383,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-23T05:01:00+00:00",
    "ts": "2026-11-23T13:44:11.298193+00:00"
-  },
-  "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/": {
-   "title": "65 سال پرواز فضایی انسان در ناسا جانسون",
-   "summary": "به مدت 65 سال، مرکز فضایی جانسون ناسا در هیوستون به شکل‌گیری پرواز فضایی انسان کمک کرده است، از مأموریت‌های جمینی که تکنیک‌های قرار ملاقات و اتصال مورد نیاز برای آپولو را نشان می‌داد تا تحقیقات انجام‌شده در ایستگاه فضایی بین‌المللی، که بیش از 26 سال از حضور مداوم انسان پشتیبانی می‌کند. امروز تیم های جانسون در حال آماده سازی خدمه و",
-   "link": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-22T19:13:25+00:00",
-   "ts": "2026-11-22T22:35:36.030987+00:00"
   }
  },
  "news_title_fp": {
@@ -169768,6 +169771,9 @@
   "3515a0dd24634fe2": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "2e391ed811ff689b": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
