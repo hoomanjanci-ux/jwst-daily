@@ -167118,9 +167118,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/": {
    "fa": "2026-12-16T21:54:18.073742+00:00",
    "en": "2026-12-16T21:54:18.073742+00:00"
+  },
+  "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/": {
+   "fa": "2026-12-17T00:51:26.902730+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/": {
+   "title": "به روز رسانی پشتکار: سی دانشمند، دو نقشه، یک لبه دهانه",
+   "summary": "نوشته شده توسط Margaret Deahn، Ph.D. کاندیدای دانشگاه پردو در 7 دسامبر 2026 در آگوست 2024، مریخ نورد مریخ 2020 ناسا پیمودن لبه دهانه جیزرو را آغاز کرد. اما قبل از اینکه مریخ نورد بتواند صعود خود را آغاز کند، تیم به یک نقشه زمینه برای کمک به شناسایی اهداف مورد علاقه برای بررسی توسط مریخ نورد نیاز داشت. حدود یکی",
+   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-16T23:03:19+00:00",
+   "ts": "2026-12-17T00:51:26.902730+00:00"
+  },
   "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/": {
    "title": "تلسکوپ فضایی رومی ناسا اولین تصاویر خود را هفته آینده رونمایی می کند - و شما می توانید یک پیکسل را ادعا کنید!",
    "summary": "خلاصه سریع: برای اولین تصاویر رومن اینجا را کلیک کنید!! مناظر جدید خارق‌العاده: مناظر جدید رومن با میدان دید گسترده‌اش، کیهان را با جزئیات پانورامایی خیره‌کننده و هرگز دیده نشده نشان می‌دهد. فشار دادن مرزهای کیهانی: اولین تصاویر با کیفیت علمی تلسکوپ قدرت آن را در کشف اسرار از انرژی تاریک تا جهان های دور به نمایش می گذارد. بررسی و آماده: رومن دارد",
@@ -168461,15 +168473,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-20T20:46:14+00:00",
    "ts": "2026-11-20T21:18:52.623844+00:00"
-  },
-  "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/": {
-   "title": "مراسم اهدای جوایز افتخاری ناسا از کارکنان مرکز فضایی استنیس قدردانی کرد",
-   "summary": "کارمندانی که در مأموریت ناسا در مرکز فضایی استنیس آژانس در نزدیکی خلیج سنت لوئیس، می سی سی پی، در مراسم اهدای جوایز افتخار مرکز در 18 نوامبر مورد تقدیر قرار گرفتند. کریستین پاول، مدیر مرکز استنیس ناسا، و جرمی پارسونز، مسئول ابتکار عمل آرتمیس آژانس، مسئول ابتکارات مدیریت NA و مدیر برنامه های آرتمیس، اهدا کنندگان جوایز بودند.",
-   "link": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-20T16:27:46+00:00",
-   "ts": "2026-11-20T19:54:40.053216+00:00"
   }
  },
  "news_title_fp": {
@@ -169834,6 +169837,9 @@
   "66cf078995f5cd69": {
    "fa": "2026-12-16",
    "en": "2026-12-16"
+  },
+  "1e762aa19b444780": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
