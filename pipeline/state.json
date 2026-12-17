@@ -167029,6 +167029,9 @@
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/": {
    "fa": "2026-12-17T18:57:21.129452+00:00",
    "en": "2026-12-17T18:57:21.129452+00:00"
+  },
+  "https://www.nasa.gov/image-article/northern-coalsack-nebula/": {
+   "fa": "2026-12-17T18:57:21.129452+00:00"
   }
  },
  "news_archive": {
@@ -167039,6 +167042,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-17T17:23:51+00:00",
+   "ts": "2026-12-17T18:57:21.129452+00:00"
+  },
+  "https://www.nasa.gov/image-article/northern-coalsack-nebula/": {
+   "title": "سحابی کوالساک شمالی",
+   "summary": "این تصویر جدید از تلسکوپ فضایی هابل ناسا/ESA که در 15 دسامبر 2026 منتشر شد، یک مکان به ندرت از تشکیل ستاره را نشان می دهد. این منظره تاریک و غبارآلود که برای اولین بار در تصاویر هابل شناسایی شد، در صورت فلکی ماکیان (قو) قرار دارد و دو غلظت قابل توجه گاز و غبار در بالای و سمت راست آن ساکن هستند.",
+   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-17T17:13:58+00:00",
    "ts": "2026-12-17T18:57:21.129452+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/": {
@@ -168372,15 +168384,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-22T19:13:25+00:00",
    "ts": "2026-11-22T22:35:36.030987+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/": {
-   "title": "APOD: 22 نوامبر 2026 - چرخش و رنگ در مشتری از جونو",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. چرخش و رنگ",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-22T05:05:00+00:00",
-   "ts": "2026-11-22T08:12:56.077882+00:00"
   }
  },
  "news_title_fp": {
@@ -169765,6 +169768,9 @@
   "8d3e8d1622248f8e": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "3515a0dd24634fe2": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
