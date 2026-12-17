@@ -167031,7 +167031,8 @@
    "en": "2026-12-17T00:51:26.902730+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/": {
-   "fa": "2026-12-17T08:37:38.308347+00:00"
+   "fa": "2026-12-17T08:37:38.308347+00:00",
+   "en": "2026-12-17T08:37:38.308347+00:00"
   }
  },
  "news_archive": {
@@ -169758,7 +169759,8 @@
    "en": "2026-12-17"
   },
   "40a3d5eb09e4f48e": {
-   "fa": "2026-12-17"
+   "fa": "2026-12-17",
+   "en": "2026-12-17"
   }
  },
  "news_title_recent": [
@@ -170965,6 +170967,10 @@
   [
    "40a3d5eb09e4f48e",
    "apod 2026 december 17 geminids between winter walnut trees"
+  ],
+  [
+   "42c2c8aacae59bb3",
+   "terra s parting shot"
   ]
  ],
  "combo_seen": {
