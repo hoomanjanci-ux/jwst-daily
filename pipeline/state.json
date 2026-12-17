@@ -167029,9 +167029,21 @@
   "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/": {
    "fa": "2026-12-17T00:51:26.902730+00:00",
    "en": "2026-12-17T00:51:26.902730+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/": {
+   "fa": "2026-12-17T08:37:38.308347+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/": {
+   "title": "APOD: 17 دسامبر 2026 - جوزا بین درختان گردوی زمستانی",
+   "summary": "APOD علم APOD APOD: 17 دسامبر 2026 –… APOD امروز آرشیو آثار ارسالی فهرست جستجو تقویم RSS آموزش درباره بحث APOD تصویر نجومی روز شهاب‌های جویباری بین زمستان",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-17T05:05:00+00:00",
+   "ts": "2026-12-17T08:37:38.308347+00:00"
+  },
   "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/": {
    "title": "به روز رسانی پشتکار: سی دانشمند، دو نقشه، یک لبه دهانه",
    "summary": "نوشته شده توسط Margaret Deahn، Ph.D. کاندیدای دانشگاه پردو در 7 دسامبر 2026 در آگوست 2024، مریخ نورد مریخ 2020 ناسا پیمودن لبه دهانه جیزرو را آغاز کرد. اما قبل از اینکه مریخ نورد بتواند صعود خود را آغاز کند، تیم به یک نقشه زمینه برای کمک به شناسایی اهداف مورد علاقه برای بررسی توسط مریخ نورد نیاز داشت. حدود یکی",
@@ -168372,15 +168384,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-21T05:05:00+00:00",
    "ts": "2026-11-21T07:46:09.695896+00:00"
-  },
-  "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/": {
-   "title": "کنجکاوی ابرهای شناور غروب را مشاهده می‌کند",
-   "summary": "توضیحات مریخ‌نورد کنجکاوی ناسا این ابرهای در حال حرکت را در 31 اکتبر 2026، 5061مین روز مریخی یا سول مأموریت، ثبت کرد. این مریخ‌نورد از دوربین‌های ناوبری خود برای ثبت ابرهای پس از غروب خورشید، که ابرهای گرگ‌ومیش نامیده می‌شوند، استفاده می‌کند. این ابرها هر پاییز فقط برای مدت کوتاهی بر فراز دهانه گیل ظاهر می‌شوند، دهانه‌ای که مریخ‌نورد بیش از ... سال است که در حال کاوش در آن است.",
-   "link": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-20T22:27:05+00:00",
-   "ts": "2026-11-21T00:22:02.076033+00:00"
   }
  },
  "news_title_fp": {
@@ -169753,6 +169756,9 @@
   "a63b612dd8c618a9": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "40a3d5eb09e4f48e": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
