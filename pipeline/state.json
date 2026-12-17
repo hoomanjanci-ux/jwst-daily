@@ -167033,6 +167033,9 @@
   "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/": {
    "fa": "2026-12-17T08:37:38.308347+00:00",
    "en": "2026-12-17T08:37:38.308347+00:00"
+  },
+  "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/": {
+   "fa": "2026-12-17T08:37:38.308347+00:00"
   }
  },
  "news_archive": {
@@ -167043,6 +167046,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-17T05:05:00+00:00",
+   "ts": "2026-12-17T08:37:38.308347+00:00"
+  },
+  "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/": {
+   "title": "شات فراق ترا",
+   "summary": "ماهواره ناسا برای آخرین بار از دلتای رودخانه می سی سی پی تصویربرداری کرد و نزدیک به 27 سال رصد زمین، اقیانوس ها و جو زمین را به پایان رساند.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-17T05:00:00+00:00",
    "ts": "2026-12-17T08:37:38.308347+00:00"
   },
   "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/": {
@@ -168376,15 +168388,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-21T22:10:07+00:00",
    "ts": "2026-11-22T00:29:04.852687+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/": {
-   "title": "APOD: 21 نوامبر 2026 - نپتون وویجر",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. توضیح نپتون وویجر:",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-21T05:05:00+00:00",
-   "ts": "2026-11-21T07:46:09.695896+00:00"
   }
  },
  "news_title_fp": {
@@ -169761,6 +169764,9 @@
   "40a3d5eb09e4f48e": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "42c2c8aacae59bb3": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
