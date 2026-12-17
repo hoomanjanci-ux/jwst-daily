@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T21:34:48.480Z",
+ "generated_utc": "2026-12-17T21:53:27.970Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "science-1ut3l2m",
+   "title": "NASA Scientist Steve Howell Awarded Bruce Medal",
+   "title_fa": null,
+   "summary": "Award: The Astronomical Society of the Pacific’s Catherine Wolfe Bruce Gold Medal is awarded annually to a professional astronomer in recognition of a lifetime of outstanding achievement and contributions to astrophysics research. The Bruce Medal, established in 1898, is one of astronomy’s longest-standing honors for scientific achievement. Awarded to: Dr. Steve B. Howell, senior research […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/organization-and-staff/Steve_Howell_Kepler.jpg?w=989&h=1280&fit=clip",
+   "link": "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T20:43:48.000Z"
+  },
+  {
    "slug": "nasa-1qi8l2k",
    "title": "NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1",
    "title_fa": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
@@ -4069,18 +4081,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-14T16:00:00.000Z"
-  },
-  {
-   "slug": "nasa-m21piq",
-   "title": "NASA Wallops to Support December Rocket Launch",
-   "title_fa": null,
-   "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 13-22, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or livestream will be available.",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-13T19:30:00.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
