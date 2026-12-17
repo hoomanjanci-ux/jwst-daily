@@ -164284,42 +164284,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-16T07:56:48.580117+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-16T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
-    ],
-    "en": [],
-    "mode": "fresh (1 unseen)",
-    "errors": {},
-    "quality_held": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
-    ]
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-16T07:57:01.096426+00:00"
-  },
-  {
    "started_utc": "2026-12-16T08:06:01.824372+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165697,6 +165661,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-17T00:50:13.588275+00:00"
+  },
+  {
+   "started_utc": "2026-12-17T00:51:21.921410+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-17T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+     "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+     "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-17T00:51:49.124222+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167124,7 +167128,8 @@
    "en": "2026-12-17T00:51:26.902730+00:00"
   },
   "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/": {
-   "fa": "2026-12-17T00:51:26.902730+00:00"
+   "fa": "2026-12-17T00:51:26.902730+00:00",
+   "en": "2026-12-17T00:51:26.902730+00:00"
   }
  },
  "news_archive": {
@@ -169847,18 +169852,11 @@
    "en": "2026-12-17"
   },
   "a63b612dd8c618a9": {
-   "fa": "2026-12-17"
+   "fa": "2026-12-17",
+   "en": "2026-12-17"
   }
  },
  "news_title_recent": [
-  [
-   "8a1d2e891ed8f10e",
-   "nasa s lucy reaches trojan asteroid region 5 years after launch"
-  ],
-  [
-   "15b195b02f8a93fb",
-   "artemis iii sls core stage joins boosters at kennedy"
-  ],
   [
    "0d8cc0f0de44b8fd",
    "nasa welcomes vietnam as newest artemis accords signatory"
