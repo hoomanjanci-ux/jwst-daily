@@ -167025,9 +167025,21 @@
   "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/": {
    "fa": "2026-12-17T08:37:38.308347+00:00",
    "en": "2026-12-17T08:37:38.308347+00:00"
+  },
+  "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/": {
+   "fa": "2026-12-17T18:57:21.129452+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/": {
+   "title": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
+   "summary": "برنامه مدار پایین زمین ناسا و بوئینگ اولین بخش از بررسی آمادگی پرواز را در 16 دسامبر برای ماموریت Starliner-1 آغاز کردند. پرتاب استارلاینر بوئینگ در یک ماموریت ارزیابی مهندسی اکنون زودتر از ساعت 2:35 بعدازظهر هدف قرار می گیرد. EST سه شنبه، 19 ژانویه، در موشک Atlas V اتحاد پرتاب متحد (ULA) از Space Launch Complex-41",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-17T17:23:51+00:00",
+   "ts": "2026-12-17T18:57:21.129452+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/": {
    "title": "APOD: 17 دسامبر 2026 - جوزا بین درختان گردوی زمستانی",
    "summary": "APOD علم APOD APOD: 17 دسامبر 2026 –… APOD امروز آرشیو آثار ارسالی فهرست جستجو تقویم RSS آموزش درباره بحث APOD تصویر نجومی روز شهاب‌های جویباری بین زمستان",
@@ -168368,15 +168380,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-22T05:05:00+00:00",
    "ts": "2026-11-22T08:12:56.077882+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/": {
-   "title": "اژدها مملو از علم و محموله به زمین باز می گردد",
-   "summary": "در ساعت 2:03 بعد از ظهر PST، فضاپیمای SpaceX Dragon بدون خلبان در اقیانوس آرام در نزدیکی لس آنجلس پاشیده شد و سی و پنجمین ماموریت خدمات بازرسان تجاری SpaceX ناسا را ​​به ایستگاه فضایی بین‌المللی تکمیل کرد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-21T22:10:07+00:00",
-   "ts": "2026-11-22T00:29:04.852687+00:00"
   }
  },
  "news_title_fp": {
@@ -169757,6 +169760,9 @@
   "42c2c8aacae59bb3": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "8d3e8d1622248f8e": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
