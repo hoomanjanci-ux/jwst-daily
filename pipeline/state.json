@@ -167122,6 +167122,9 @@
   "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/": {
    "fa": "2026-12-17T00:51:26.902730+00:00",
    "en": "2026-12-17T00:51:26.902730+00:00"
+  },
+  "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/": {
+   "fa": "2026-12-17T00:51:26.902730+00:00"
   }
  },
  "news_archive": {
@@ -167132,6 +167135,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-16T23:03:19+00:00",
+   "ts": "2026-12-17T00:51:26.902730+00:00"
+  },
+  "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/": {
+   "title": "ماموریت SkyFall ناسا آزمایش اولیه روتور تونل باد را تکمیل کرد",
+   "summary": "ماموریت SkyFall ناسا با نشان دادن قابلیت‌های جدید برای اکتشاف هوایی خودمختار در مریخ وارد فاز بعدی توسعه خود شده است. در طول چند هفته در ماه های اکتبر و نوامبر، یک تیم چند نهادی متشکل از مهندسان و تکنسین ها، آزمایش های حیاتی تونل باد روتورکرافت را در داخل تونل دینامیک Transonic در مرکز تحقیقات لانگلی ناسا در همپتون، ویرجینیا انجام دادند. اینها",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-16T19:15:55+00:00",
    "ts": "2026-12-17T00:51:26.902730+00:00"
   },
   "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/": {
@@ -168465,15 +168477,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-20T22:27:05+00:00",
    "ts": "2026-11-21T00:22:02.076033+00:00"
-  },
-  "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/": {
-   "title": "تامین مالی جدید ناسا، کسب و کارهای کوچک را برای نوآوری آغاز می کند",
-   "summary": "جوایز کسب‌وکارهای کوچک در سراسر کشور برخی از حیاتی‌ترین نیازهای فناوری ناسا برای اکتشاف ماه و مریخ را برطرف می‌کند و در عین حال به اقتصاد فضایی ایالات متحده کمک می‌کند. برنامه تحقیقات نوآوری در کسب و کارهای کوچک ناسا / انتقال فناوری کسب و کارهای کوچک (SBIR/STTR) اخیراً 302 پروژه نوآورانه را برای سرمایه گذاری کل 171 میلیون دلار در بذر انتخاب کرده است.",
-   "link": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-20T20:46:14+00:00",
-   "ts": "2026-11-20T21:18:52.623844+00:00"
   }
  },
  "news_title_fp": {
@@ -169842,6 +169845,9 @@
   "1e762aa19b444780": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "a63b612dd8c618a9": {
+   "fa": "2026-12-17"
   }
  },
  "news_title_recent": [
