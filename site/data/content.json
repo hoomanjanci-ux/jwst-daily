@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T17:18:55.633Z",
+ "generated_utc": "2026-12-17T17:35:23.278Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-oxvu1p",
+   "title": "Northern Coalsack Nebula",
+   "title_fa": null,
+   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-17T17:13:58.000Z"
+  },
+  {
    "slug": "nasa-qs0m9u",
    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
    "title_fa": null,
@@ -3985,18 +3997,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-16T13:16:11.000Z"
-  },
-  {
-   "slug": "science-1w8c0it",
-   "title": "NASA’s Hubble Catches an Exploding Star",
-   "title_fa": "هابل ناسا یک ستاره در حال انفجار را می گیرد",
-   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-   "summary_fa": "این تصویر هابل بر اساس یکی از میراث های علمی تعیین کننده این ماموریت است: اندازه گیری نرخ انبساط جهان یا ثابت هابل.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-16T13:06:22.000Z"
   },
   {
    "slug": "nasa-hq06yl",
