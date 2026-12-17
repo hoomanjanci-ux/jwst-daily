@@ -164174,37 +164174,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-17T05:46:43.060154+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-17/09",
-    "published": [
-     "jw09296002001_02103_00002_nrcb2_rate.fits"
-    ],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 0,
-    "next_window": "2026-12-17T12:00:00+03:30"
-   },
-   "published": [
-    "jw09296002001_02103_00002_nrcb2_rate.fits"
-   ],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-17T05:49:45.128152+00:00"
-  },
-  {
    "started_utc": "2026-12-17T05:50:59.525679+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165583,6 +165552,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-17T20:36:28.815618+00:00"
+  },
+  {
+   "started_utc": "2026-12-17T20:38:53.426468+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-18T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+    ],
+    "en": [
+     "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-17T20:39:07.371049+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167030,7 +167037,8 @@
    "en": "2026-12-17T18:57:21.129452+00:00"
   },
   "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/": {
-   "fa": "2026-12-17T20:38:56.841835+00:00"
+   "fa": "2026-12-17T20:38:56.841835+00:00",
+   "en": "2026-12-17T20:38:56.841835+00:00"
   }
  },
  "news_archive": {
@@ -169773,14 +169781,11 @@
    "en": "2026-12-17"
   },
   "2e391ed811ff689b": {
-   "fa": "2026-12-17"
+   "fa": "2026-12-17",
+   "en": "2026-12-17"
   }
  },
  "news_title_recent": [
-  [
-   "79b4cb1f180d6332",
-   "astronauts suit up to prepare for power upgrade spacewalk"
-  ],
   [
    "42c762b572157cfb",
    "env a tu nombre a tit n a bordo de la misi n dragonfly de la nasa"
