@@ -167027,7 +167027,8 @@
    "en": "2026-12-17T08:37:38.308347+00:00"
   },
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/": {
-   "fa": "2026-12-17T18:57:21.129452+00:00"
+   "fa": "2026-12-17T18:57:21.129452+00:00",
+   "en": "2026-12-17T18:57:21.129452+00:00"
   }
  },
  "news_archive": {
@@ -169762,7 +169763,8 @@
    "en": "2026-12-17"
   },
   "8d3e8d1622248f8e": {
-   "fa": "2026-12-17"
+   "fa": "2026-12-17",
+   "en": "2026-12-17"
   }
  },
  "news_title_recent": [
@@ -170969,6 +170971,10 @@
   [
    "8d3e8d1622248f8e",
    "nasa boeing programs evaluate starliner readiness during review for starliner 1"
+  ],
+  [
+   "3515a0dd24634fe2",
+   "northern coalsack nebula"
   ]
  ],
  "combo_seen": {
