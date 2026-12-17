@@ -167120,7 +167120,8 @@
    "en": "2026-12-16T21:54:18.073742+00:00"
   },
   "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/": {
-   "fa": "2026-12-17T00:51:26.902730+00:00"
+   "fa": "2026-12-17T00:51:26.902730+00:00",
+   "en": "2026-12-17T00:51:26.902730+00:00"
   }
  },
  "news_archive": {
@@ -169839,7 +169840,8 @@
    "en": "2026-12-16"
   },
   "1e762aa19b444780": {
-   "fa": "2026-12-17"
+   "fa": "2026-12-17",
+   "en": "2026-12-17"
   }
  },
  "news_title_recent": [
@@ -171046,6 +171048,10 @@
   [
    "1e762aa19b444780",
    "perseverance update thirty scientists two maps one crater rim"
+  ],
+  [
+   "a63b612dd8c618a9",
+   "nasa s skyfall mission completes initial wind tunnel rotor testing"
   ]
  ],
  "combo_seen": {
