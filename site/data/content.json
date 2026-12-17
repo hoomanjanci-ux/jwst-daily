@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T22:48:50.195Z",
+ "generated_utc": "2026-12-17T23:03:40.603Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "science-z0omny",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "title_fa": null,
+   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-17T22:05:52.000Z"
+  },
+  {
    "slug": "science-1ut3l2m",
    "title": "NASA Scientist Steve Howell Awarded Bruce Medal",
    "title_fa": null,
@@ -4009,18 +4021,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-16T16:00:54.000Z"
-  },
-  {
-   "slug": "nasa-bwpalu",
-   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-   "title_fa": null,
-   "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
-   "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-16T13:16:11.000Z"
   },
   {
    "slug": "nasa-hq06yl",
