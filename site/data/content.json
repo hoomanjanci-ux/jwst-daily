@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T19:44:01.031Z",
+ "generated_utc": "2026-12-17T19:51:17.093Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1qi8l2k",
+   "title": "NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1",
+   "title_fa": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
+   "summary": "NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier than 2:35 p.m. EST Tuesday, Jan. 19, on a United Launch Alliance (ULA) Atlas V rocket from Space Launch Complex-41 […]",
+   "summary_fa": "برنامه مدار پایین زمین ناسا و بوئینگ اولین بخش از بررسی آمادگی پرواز را در 16 دسامبر برای ماموریت Starliner-1 آغاز کردند. پرتاب استارلاینر بوئینگ در یک ماموریت ارزیابی مهندسی اکنون زودتر از ساعت 2:35 بعدازظهر هدف قرار می گیرد. EST سه شنبه، 19 ژانویه، در موشک Atlas V اتحاد پرتاب متحد (ULA) از Space Launch Complex-41",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T17:23:51.000Z"
+  },
+  {
    "slug": "nasa-oxvu1p",
    "title": "Northern Coalsack Nebula",
    "title_fa": "سحابی کوالساک شمالی",
@@ -3939,6 +3951,30 @@
    "date_utc": "2026-12-16T21:08:26.000Z"
   },
   {
+   "slug": "nasa-c2bx4j",
+   "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
+   "title_fa": "تلسکوپ اشعه ایکس به عملیات پایان می دهد، علم کار خدمه و لباس فضایی",
+   "summary": "An X-ray observatory has completed operations and the Expedition 75 crew is busy studying space biology midweek aboard the International Space Station. The orbital residents also configured spacewalking gear, inspected SpaceX Dragon flight suits, and conducted a fitness test.",
+   "summary_fa": "یک رصدخانه اشعه ایکس عملیات خود را به پایان رسانده است و خدمه Expedition 75 در اواسط هفته در ایستگاه فضایی بین المللی مشغول مطالعه زیست شناسی فضایی هستند. ساکنان مداری همچنین تجهیزات پیاده‌روی فضایی را پیکربندی کردند، لباس‌های پرواز SpaceX Dragon را بررسی کردند و یک تست تناسب اندام انجام دادند.",
+   "image": "https://images-assets.nasa.gov/image/iss072e487911/iss072e487911~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-16T19:46:19.000Z"
+  },
+  {
+   "slug": "science-1e4ajxk",
+   "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+   "title_fa": "ماموریت SkyFall ناسا آزمایش اولیه روتور تونل باد را تکمیل کرد",
+   "summary": "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of engineers and technicians performed critical rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. These […]",
+   "summary_fa": "ماموریت SkyFall ناسا با نشان دادن قابلیت‌های جدید برای اکتشاف هوایی خودمختار در مریخ وارد فاز بعدی توسعه خود شده است. در طول چند هفته در ماه های اکتبر و نوامبر، یک تیم چند نهادی متشکل از مهندسان و تکنسین ها، آزمایش های حیاتی تونل باد روتورکرافت را در داخل تونل دینامیک Transonic در مرکز تحقیقات لانگلی ناسا در همپتون، ویرجینیا انجام دادند. اینها",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/Rotor.png?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-16T19:15:55.000Z"
+  },
+  {
    "slug": "nasa-1ki43la",
    "title": "OSIRIS-APEX Sees Earth from a Distance",
    "title_fa": "OSIRIS-APEX زمین را از دور می بیند",
@@ -3973,6 +4009,78 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-16T13:16:11.000Z"
+  },
+  {
+   "slug": "nasa-hq06yl",
+   "title": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
+   "title_fa": null,
+   "summary": "A cosmic particle detector installed on the International Space Station and spacesuit maintenance were the focus for the Expedition 75 crew on Tuesday. The orbital residents also treated muscle cell samples and set up lightning imaging hardware. NASA flight engineers Jessica Watkins and Luke Delaney studied tools related to the Alpha-Magnetic Spectrometer-2 (AMS-02) which has […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0302068.jpg?w=1536",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-15T20:53:43.000Z"
+  },
+  {
+   "slug": "science-1g3v9ki",
+   "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
+   "title_fa": "MUSE ناسا اواخر سال 2027 پرتاب می شود، ابزارهای کلیدی را مونتاژ می کند",
+   "summary": "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE (Multi-slit Solar Explorer) mission. The team recently completed a major development milestone by assembling the spacecraft’s instruments and successfully focusing the mission’s spectrograph, a critical step in calibrating the observatory to ensure it can capture exceptionally sharp images of the […]",
+   "summary_fa": "ناسا زودتر از اواخر سال 2027 برای پرتاب مأموریت MUSE (کاوشگر خورشیدی چند شکاف) این آژانس را هدف قرار داده است. این تیم اخیراً یک نقطه عطف توسعه بزرگ را با مونتاژ ابزار فضاپیما و تمرکز موفقیت‌آمیز طیف‌نگار مأموریت به پایان رسانده است.",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/muse/MUSE%20Spectrograph.jpg?w=975&h=533&fit=clip",
+   "link": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-15T18:43:15.000Z"
+  },
+  {
+   "slug": "nasa-gabaxz",
+   "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
+   "title_fa": "بیوتکنولوژی، تجهیزات پیاده‌روی فضایی هفته را برای مأموریت 75 آغاز می‌کنند",
+   "summary": "Expedition 75 began the week continuing a busy slate of biotechnology research and configuring a variety of NASA and Roscosmos spacewalking hardware. The orbital residents also kept up the maintenance of scientific equipment and life support systems aboard the International Space Station.",
+   "summary_fa": "اکسپدیشن 75 هفته را با ادامه تحقیقات بیوتکنولوژی و پیکربندی انواع سخت افزارهای راهپیمایی فضایی ناسا و روسکوسموس آغاز کرد. ساکنان مداری همچنین به نگهداری تجهیزات علمی و سیستم های پشتیبانی حیات در ایستگاه فضایی بین المللی ادامه دادند.",
+   "image": "https://images-assets.nasa.gov/image/jsc2026e037778/jsc2026e037778~large.jpg?w=1920&h=1439&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T23:09:06.000Z"
+  },
+  {
+   "slug": "nasa-1q9dc3r",
+   "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "title_fa": "تیم ULA آماده‌سازی‌های اولیه اطلس V را برای بوئینگ استارلاینر-1 ناسا آغاز می‌کند",
+   "summary": "The United Launch Alliance Atlas V rocket that will launch NASA’s Boeing Starliner-1 mission started stacking operations on Saturday inside the Vertical Integration Facility at Space Launch Complex 41 at Cape Canaveral Space Force Station in Florida. The milestone included transferring the rocket’s first-stage booster from the nearby Advanced Spaceflight Operations Center to the pad […]",
+   "summary_fa": "موشک متحد پرتاب اتحاد اطلس V که مأموریت بوئینگ استارلاینر-1 ناسا را ​​پرتاب خواهد کرد، از روز شنبه عملیات جمع آوری را در داخل تأسیسات ادغام عمودی در مجتمع پرتاب فضایی 41 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا آغاز کرد. نقطه عطف شامل انتقال تقویت کننده مرحله اول موشک از مرکز عملیات پیشرفته فضایی نزدیک به سکو بود.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ula-starliner-1.jpeg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T20:16:19.000Z"
+  },
+  {
+   "slug": "science-1ir7hto",
+   "title": "NASA’s Mission to Study Ice Clouds Undergoes Integration",
+   "title_fa": "ماموریت ناسا برای مطالعه ابرهای یخی در حال ادغام است",
+   "summary": "They’re small but they’re mighty. Two satellites the size of microwaves are gearing up to observe high-altitude clouds made up of frozen crystals in Earth’s atmosphere. Together, these satellites make up NASA’s PolSIR (Polarized Submillimeter Ice-cloud Radiometer) mission. The two identical instruments have now been secured aboard their individual spacecrafts. Earlier this fall, PolSIR team […]",
+   "summary_fa": "آنها کوچک هستند اما قدرتمند هستند. دو ماهواره به اندازه امواج مایکروویو برای مشاهده ابرهای مرتفع مرتفع از کریستال های یخ زده در جو زمین آماده می شوند. این ماهواره ها با هم مأموریت PolSIR (رادیومتر یخ ابری زیر میلی متری قطبی شده) ناسا را ​​تشکیل می دهند. این دو ابزار یکسان اکنون روی فضاپیمای جداگانه آنها ایمن شده اند. اوایل پاییز امسال، تیم PolSIR",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/blogs/2026/PolSIR1BCT.jpeg?w=600&h=800&fit=clip",
+   "link": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T16:00:00.000Z"
+  },
+  {
+   "slug": "nasa-m21piq",
+   "title": "NASA Wallops to Support December Rocket Launch",
+   "title_fa": null,
+   "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 13-22, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or livestream will be available.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-13T19:30:00.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
