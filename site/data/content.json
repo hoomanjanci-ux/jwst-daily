@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T17:35:23.278Z",
+ "generated_utc": "2026-12-17T17:52:55.136Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1qi8l2k",
+   "title": "NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1",
+   "title_fa": null,
+   "summary": "NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier than 2:35 p.m. EST Tuesday, Jan. 19, on a United Launch Alliance (ULA) Atlas V rocket from Space Launch Complex-41 […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T17:23:51.000Z"
+  },
+  {
    "slug": "nasa-oxvu1p",
    "title": "Northern Coalsack Nebula",
    "title_fa": null,
@@ -4069,18 +4081,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-13T19:30:00.000Z"
-  },
-  {
-   "slug": "nasa-132d8dz",
-   "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
-   "title_fa": "ناسا و نورثروپ گرومن برای ضربه اضافی برای آرتمیس تلاش می کنند",
-   "summary": "To help advance NASA’s crewed return to the Moon’s surface in 2028, the agency announced Dec. 12 it is working with Northrop Grumman to develop a kick stage to provide additional propulsion and maneuvering capability for its Artemis lunar missions. “Artemis is about building a sustainable path back to the Moon, and NASA must pursue every […]",
-   "summary_fa": "برای کمک به پیشبرد بازگشت خدمه ناسا به سطح ماه در سال 2028، این آژانس در 12 دسامبر اعلام کرد که در حال همکاری با Northrop Grumman برای ایجاد مرحله ضربه برای ارائه پیشرانه و قابلیت مانور اضافی برای مأموریت های ماه Artemis است. آرتمیس در مورد ایجاد یک مسیر پایدار برای بازگشت به ماه است، و ناسا باید همه چیز را دنبال کند",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/iss-blog-nasa-meatball.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-12T15:02:31.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
