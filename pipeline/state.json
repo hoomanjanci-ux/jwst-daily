@@ -167131,6 +167131,9 @@
   "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/": {
    "fa": "2026-12-18T19:20:22.088803+00:00",
    "en": "2026-12-18T19:20:22.088803+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/": {
+   "fa": "2026-12-18T19:20:22.088803+00:00"
   }
  },
  "news_archive": {
@@ -167141,6 +167144,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-18T15:26:35+00:00",
+   "ts": "2026-12-18T19:20:22.088803+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/": {
+   "title": "کاوشگر هوشمند جهانی هوایی و زمینی مریخ (MAGGIE)",
+   "summary": "شرکت هوافضای جت Ge-Cheng ZhaCoflow. مفهوم MAGGIE، یک هواپیمای فشرده، بال ثابت، انرژی خورشیدی، برقی، عمودی برخاست/فرود با دهانه بال 14 متر و جرم 153 کیلوگرم، نشان داده شده است که در فاز مطالعه I برای پرواز و فرود در هر مکان علمی و غیرمستقیم در مریخ امکان پذیر است.",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T15:23:15+00:00",
    "ts": "2026-12-18T19:20:22.088803+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/": {
@@ -168474,15 +168486,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-24T21:04:32+00:00",
    "ts": "2026-11-24T23:21:10.388369+00:00"
-  },
-  "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/": {
-   "title": "وب جزئیات جدیدی را در بازی Supernova Remnant فاش می کند",
-   "summary": "تلسکوپ فضایی جیمز وب ناسا در این تصویر با وضوح بالا و مادون قرمز میانی که در 23 نوامبر 2026 منتشر شد، گرد و غبار داغ تشکیل دهنده Cassiopeia A (Cas A) را نشان می دهد. بقایایی مانند این ابرهای گاز و غباری هستند که پس از انفجار یک ستاره عظیم باقی می مانند و در نهایت نسل جدیدی از آن ستاره خواهد شد.",
-   "link": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T16:51:27+00:00",
-   "ts": "2026-11-24T17:25:46.553211+00:00"
   }
  },
  "news_title_fp": {
@@ -169927,6 +169930,9 @@
   "a42674965aceff8c": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "18c3f891b56a616a": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [

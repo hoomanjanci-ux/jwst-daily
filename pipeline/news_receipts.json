@@ -4276,6 +4276,9 @@
   "fa": {
    "status": "sent",
    "message_id": 409
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
