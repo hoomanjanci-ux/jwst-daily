@@ -167068,6 +167068,9 @@
   "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/": {
    "fa": "2026-12-18T00:57:37.006472+00:00",
    "en": "2026-12-18T00:57:37.006472+00:00"
+  },
+  "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/": {
+   "fa": "2026-12-18T00:57:37.006472+00:00"
   }
  },
  "news_archive": {
@@ -167078,6 +167081,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-17T22:05:52+00:00",
+   "ts": "2026-12-18T00:57:37.006472+00:00"
+  },
+  "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/": {
+   "title": "استیو هاول دانشمند ناسا مدال بروس را دریافت کرد",
+   "summary": "جایزه: مدال طلای کاترین ولف بروس انجمن نجوم اقیانوس آرام هر سال به یک ستاره شناس حرفه ای به پاس قدردانی از یک عمر دستاورد برجسته و مشارکت در تحقیقات اخترفیزیک اعطا می شود. مدال بروس که در سال 1898 تأسیس شد، یکی از دیرینه ترین افتخارات نجوم برای دستاوردهای علمی است. اعطا شده به: دکتر استیو بی هاول، پژوهشگر ارشد",
+   "link": "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-17T20:43:48+00:00",
    "ts": "2026-12-18T00:57:37.006472+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/": {
@@ -168410,15 +168422,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-23T18:18:17+00:00",
-   "ts": "2026-11-23T21:07:23.408576+00:00"
-  },
-  "https://www.nasa.gov/image-article/studying-cancer-cells-in-microgravity/": {
-   "title": "تست داروی ضد سرطان بر روی نمونه‌های بیمار در ایستگاه فضایی",
-   "summary": "محققان نمونه‌های تومور معدهٔ بیماران را در بستر جاذبهٔ صفر به‌دستگاه Encapsulate-۱ بررسی می‌کنند تا حرکت و تعامل سلول‌های سرطانی را بهتر بشناسند. نتایج این مطالعه می‌تواند پیش‌بینی خطر متاستاز و درمان شخصی‌سازی‌شده را تسهیل کند.",
-   "link": "https://www.nasa.gov/image-article/studying-cancer-cells-in-microgravity/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-23T17:28:37+00:00",
    "ts": "2026-11-23T21:07:23.408576+00:00"
   }
  },
@@ -169824,6 +169827,9 @@
   "48934de93cbef534": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "5fe5a8b56ba45717": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
