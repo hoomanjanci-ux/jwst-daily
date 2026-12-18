@@ -167129,7 +167129,8 @@
    "en": "2026-12-18T19:13:24.413766+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/": {
-   "fa": "2026-12-18T19:20:22.088803+00:00"
+   "fa": "2026-12-18T19:20:22.088803+00:00",
+   "en": "2026-12-18T19:20:22.088803+00:00"
   }
  },
  "news_archive": {
@@ -169924,7 +169925,8 @@
    "en": "2026-12-18"
   },
   "a42674965aceff8c": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
@@ -171131,6 +171133,10 @@
   [
    "a42674965aceff8c",
    "the ribbon structure free sail for solar polar observation"
+  ],
+  [
+   "18c3f891b56a616a",
+   "mars aerial and ground global intelligent explorer maggie"
   ]
  ],
  "combo_seen": {
