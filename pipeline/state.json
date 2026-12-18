@@ -167066,7 +167066,8 @@
    "en": "2026-12-18T00:51:55.501800+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/": {
-   "fa": "2026-12-18T00:57:37.006472+00:00"
+   "fa": "2026-12-18T00:57:37.006472+00:00",
+   "en": "2026-12-18T00:57:37.006472+00:00"
   }
  },
  "news_archive": {
@@ -169821,7 +169822,8 @@
    "en": "2026-12-18"
   },
   "48934de93cbef534": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
@@ -171028,6 +171030,10 @@
   [
    "48934de93cbef534",
    "curiosity blog sols 5097 5103 flaky layers and a sprinkling of dark pebbles"
+  ],
+  [
+   "5fe5a8b56ba45717",
+   "nasa scientist steve howell awarded bruce medal"
   ]
  ],
  "combo_seen": {
