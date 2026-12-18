@@ -167152,6 +167152,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/": {
    "fa": "2026-12-18T19:38:24.246592+00:00",
    "en": "2026-12-18T19:38:24.246592+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/": {
+   "fa": "2026-12-18T19:38:24.246592+00:00"
   }
  },
  "news_archive": {
@@ -167162,6 +167165,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-18T19:15:39+00:00",
+   "ts": "2026-12-18T19:38:24.246592+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/": {
+   "title": "LEAP: اکتشاف پا در سراسر ستون",
+   "summary": "دانشگاه جاستین ییم از ایلینویز، اوربانا-شامپین این پروژه با هدف اصلاح مفهوم ربات های کوچک پرش و غلتک برای کشف سطح اجسام کوچک مانند قمر یخی زحل انسلادوس است. در مرحله اول این کار، ما اهداف علمی را برای مطالعه جت‌های انسلادوس و ابزارهای کاندید برای انجام این کار شناسایی کردیم. امکان سنجی طراحی را مطالعه کرد",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T15:22:51+00:00",
    "ts": "2026-12-18T19:38:24.246592+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/": {
@@ -168495,15 +168507,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-24T19:09:16+00:00",
    "ts": "2026-11-25T04:37:52.011708+00:00"
-  },
-  "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/": {
-   "title": "محتوای ناسا پلاس در گرین‌بلت، سینما مریلند به نمایش درمی‌آید",
-   "summary": "ناسا روز دوشنبه اعلام کرد که محتوای ناسا پلاس اولین خانه تئاتر خود را در سینما گرین‌بلت در گرین‌بلت، مریلند پیدا کرده است، و دامنه آژانس را در پلتفرم‌های تماشای اصلی گسترش داده و فضا را حتی به خانه نزدیک‌تر می‌کند. \"قانون ملی هوانوردی و فضایی سال 1958 ما را فرا می خواند تا داستان خود از اکتشافات فضایی را با گسترده ترین موارد ممکن به اشتراک بگذاریم.",
-   "link": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T21:14:36+00:00",
-   "ts": "2026-11-24T23:21:10.388369+00:00"
   }
  },
  "news_title_fp": {
@@ -169956,6 +169959,9 @@
   "d2eded991e9f64f0": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "b9a9de05a57a0483": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
