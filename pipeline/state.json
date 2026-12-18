@@ -42070,7 +42070,9 @@
   },
   "jw10678071001_02101_00001_nrcalong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F480M",
+   "sha256": "59ff0f5b0bad565d5f999dec84286c9f6bf80acce866b13b79821adfee6cf018"
   },
   "jw10678071001_02101_00001_nrcblong_rate.fits": {
    "channels": {},
@@ -171164,7 +171166,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-18",
-  "bytes": 801020160
+  "bytes": 884992320
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -176309,11 +176311,11 @@
    "end": "2026-12-18T03:30:00.000Z",
    "status": "waiting",
    "product": null,
-   "note": null,
+   "note": "no approved paired reserve",
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-18T02:16:04.176139+00:00",
+ "paired_prepare_attempt_utc": "2026-12-18T02:36:02.798010+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
