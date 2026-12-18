@@ -167088,9 +167088,21 @@
   "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/": {
    "fa": "2026-12-18T00:57:37.006472+00:00",
    "en": "2026-12-18T00:57:37.006472+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/": {
+   "fa": "2026-12-18T06:46:58.153408+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/": {
+   "title": "APOD: 18 دسامبر 2026 - جفت لنز کاندید GRB",
+   "summary": "APOD Science APOD APOD: 2026 18 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز کاندید لنز GRB",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T05:05:00+00:00",
+   "ts": "2026-12-18T06:46:58.153408+00:00"
+  },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/": {
    "title": "وبلاگ کنجکاوی، Sols 5097-5103: لایه های پوسته پوسته و پاشیدن سنگریزه های تیره",
    "summary": "نوشته شده توسط لوسی لیم، دانشمند سیاره‌شناسی در مرکز پرواز فضایی گودارد ناسا، تاریخ برنامه‌ریزی زمین: جمعه، 11 دسامبر 2026 این هفته باید با یکی از شرکای دیرینه رله داده کنجکاوی، مدارگرد مریخ اودیسه، خداحافظی می‌کردیم. البته اودیسه مأموریت علمی 25 ساله بسیار سازنده خود را داشت، بنابراین بسیار بیشتر بود.",
@@ -168431,15 +168443,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-23T21:05:34+00:00",
    "ts": "2026-11-24T01:17:45.748961+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/": {
-   "title": "پژوهش‌های زیست‌پزشکی پیشرو در اولویت برنامه فضانوردان ایستگاه فضایی",
-   "summary": "در روز دوشنبه، مهم‌ترین محورهای پژوهشی ایستگاه فضایی بین‌المللی شامل توالی‌یابی DNA میکروب‌ها، تولید سلول‌های بنیه و آزمایش نمونه‌های خون در شرایط بی‌وزنی بود. تیم عملیات اکسپدیشن ۷۵ همچنین به بررسی تمرین ورزشی در فضای بی‌وزنی، مطالعه واقعیت مجازی و عکس‌برداری از بناهای مشهور زمین پرداخته است.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-23T18:18:17+00:00",
-   "ts": "2026-11-23T21:07:23.408576+00:00"
   }
  },
  "news_title_fp": {
@@ -169848,6 +169851,9 @@
   "5fe5a8b56ba45717": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "1f416d45f3b1a2e1": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
