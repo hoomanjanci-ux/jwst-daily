@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T17:48:16.129Z",
+ "generated_utc": "2026-12-18T18:08:07.648Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3879,16 +3879,16 @@
    "date_utc": "2026-12-18T17:10:13.000Z"
   },
   {
-   "slug": "nasa-r2rgcy",
-   "title": "Volume 1 – Issue 1",
+   "slug": "science-1x8ih6o",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
    "title_fa": null,
-   "summary": "Jan-Aug 1996 | Volume 1 – Issue 1",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
    "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
-   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-1-issue-1/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-18T16:58:34.000Z"
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T16:56:28.000Z"
   },
   {
    "slug": "nasa-se718u",
@@ -3973,18 +3973,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T15:22:12.000Z"
-  },
-  {
-   "slug": "nasa-1o73hja",
-   "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-   "title_fa": null,
-   "summary": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T15:21:17.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
@@ -4093,6 +4081,18 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-14T23:09:06.000Z"
+  },
+  {
+   "slug": "nasa-1q9dc3r",
+   "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "title_fa": "تیم ULA آماده‌سازی‌های اولیه اطلس V را برای بوئینگ استارلاینر-1 ناسا آغاز می‌کند",
+   "summary": "The United Launch Alliance Atlas V rocket that will launch NASA’s Boeing Starliner-1 mission started stacking operations on Saturday inside the Vertical Integration Facility at Space Launch Complex 41 at Cape Canaveral Space Force Station in Florida. The milestone included transferring the rocket’s first-stage booster from the nearby Advanced Spaceflight Operations Center to the pad […]",
+   "summary_fa": "موشک متحد پرتاب اتحاد اطلس V که مأموریت بوئینگ استارلاینر-1 ناسا را ​​پرتاب خواهد کرد، از روز شنبه عملیات جمع آوری را در داخل تأسیسات ادغام عمودی در مجتمع پرتاب فضایی 41 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا آغاز کرد. نقطه عطف شامل انتقال تقویت کننده مرحله اول موشک از مرکز عملیات پیشرفته فضایی نزدیک به سکو بود.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ula-starliner-1.jpeg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-14T20:16:19.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
