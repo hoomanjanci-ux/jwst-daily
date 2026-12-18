@@ -167043,9 +167043,21 @@
   "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/": {
    "fa": "2026-12-17T20:38:56.841835+00:00",
    "en": "2026-12-17T20:38:56.841835+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/": {
+   "fa": "2026-12-18T00:51:55.501800+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/": {
+   "title": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
+   "summary": "تحقیقات سلول های بنیادی و تعیین توالی DNA روز پنجشنبه در ایستگاه فضایی بین المللی برای محافظت از سلامت در زمین و فضا اولویت داشت. اعضای خدمه Expedition 75 بقیه شیفت خود را با سرویس انواع سخت افزارهای علمی و پیکربندی تجهیزات پیاده روی فضایی پر کردند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-17T23:24:11+00:00",
+   "ts": "2026-12-18T00:51:55.501800+00:00"
+  },
   "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/": {
    "title": "ناسا معماری اکتشاف را برای همسویی با سیاست فضایی به روز می کند",
    "summary": "ناسا اسناد کلیدی را روز پنجشنبه منتشر کرد که معماری اکتشاف انسانی ناسا را ​​با اولویت های سیاست فضایی ملی هماهنگ می کند. این اسناد نیاز به صنعت، شرکای بین‌المللی و دانشگاهیان برای سرمایه‌گذاری‌های تحقیقاتی، فناوری و قابلیت‌ها را نشان می‌دهد، زیرا ناسا حضور پایدار انسانی را در سطح ماه ایجاد می‌کند و بر اساس اولین مأموریت خدمه به مریخ استوار می‌شود.",
@@ -168385,15 +168397,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-23T05:05:00+00:00",
-   "ts": "2026-11-23T13:44:11.298193+00:00"
-  },
-  "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/": {
-   "title": "فوکوس لیزری در صدر جهان",
-   "summary": "یک ابزار ژئودتیک نسل بعدی که توسط ناسا ساخته شده است، بخشی از شبکه ای است که به اندازه گیری مدار ماهواره ها و شکل سیاره کمک می کند، در سوالبارد نروژ به نمایش درآمد.",
-   "link": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-23T05:01:00+00:00",
    "ts": "2026-11-23T13:44:11.298193+00:00"
   }
  },
@@ -169787,6 +169790,9 @@
   "2e391ed811ff689b": {
    "fa": "2026-12-17",
    "en": "2026-12-17"
+  },
+  "94977d743de66192": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
