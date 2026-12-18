@@ -167047,6 +167047,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/": {
    "fa": "2026-12-18T00:51:55.501800+00:00",
    "en": "2026-12-18T00:51:55.501800+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/": {
+   "fa": "2026-12-18T00:51:55.501800+00:00"
   }
  },
  "news_archive": {
@@ -167057,6 +167060,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-17T23:24:11+00:00",
+   "ts": "2026-12-18T00:51:55.501800+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/": {
+   "title": "رهبران ناسا، ژن کرانز در مورد کنترل ماموریت پایگاه ماه بحث می کنند",
+   "summary": "در طی یک گفتگوی کنار آتش، ناسا چشم انداز حمایت از پایگاه ماه و برنامه های آرتمیس آژانس را در ساعت 10:30 صبح روز دوشنبه 21 دسامبر به طور مستقیم از مرکز فضایی جانسون این آژانس در هیوستون به اشتراک می گذارد. در حالی که ناسا آماده می شود تا فضانوردان آرتمیس را برای زندگی و کار در پایگاه ماه، اولین پایگاه دائمی ماه بشریت بفرستد.",
+   "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-17T23:11:51+00:00",
    "ts": "2026-12-18T00:51:55.501800+00:00"
   },
   "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/": {
@@ -168390,15 +168402,6 @@
    "source_fa": "اسا/وب (جیمز وب)",
    "date": "2026-11-23T15:00:00+00:00",
    "ts": "2026-11-23T15:14:35.326340+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/": {
-   "title": "APOD: 2026 23 نوامبر - ظهور سحابی تاریک Lynds 1251",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. ظهور",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-23T05:05:00+00:00",
-   "ts": "2026-11-23T13:44:11.298193+00:00"
   }
  },
  "news_title_fp": {
@@ -169795,6 +169798,9 @@
   "94977d743de66192": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "57ae3aa132eccf7c": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
