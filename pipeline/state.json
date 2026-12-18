@@ -167150,7 +167150,8 @@
    "en": "2026-12-18T19:20:22.088803+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/": {
-   "fa": "2026-12-18T19:38:24.246592+00:00"
+   "fa": "2026-12-18T19:38:24.246592+00:00",
+   "en": "2026-12-18T19:38:24.246592+00:00"
   }
  },
  "news_archive": {
@@ -169953,7 +169954,8 @@
    "en": "2026-12-18"
   },
   "d2eded991e9f64f0": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
@@ -171160,6 +171162,10 @@
   [
    "d2eded991e9f64f0",
    "biotech spacesuits and dragon preps wrap up workweek"
+  ],
+  [
+   "b9a9de05a57a0483",
+   "leap legged exploration across the plume"
   ]
  ],
  "combo_seen": {
