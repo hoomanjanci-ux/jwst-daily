@@ -167092,6 +167092,9 @@
   "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/": {
    "fa": "2026-12-18T06:46:58.153408+00:00",
    "en": "2026-12-18T06:46:58.153408+00:00"
+  },
+  "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/": {
+   "fa": "2026-12-18T06:46:58.153408+00:00"
   }
  },
  "news_archive": {
@@ -167102,6 +167105,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-18T05:05:00+00:00",
+   "ts": "2026-12-18T06:46:58.153408+00:00"
+  },
+  "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/": {
+   "title": "نمایی طلایی از سیاره آبی",
+   "summary": "پس از تیراندازی به دور زمین، یک فضاپیمای ESCAPADE در حین حرکت به سمت سیاره سرخ عکس های خداحافظی گرفت.",
+   "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T05:01:00+00:00",
    "ts": "2026-12-18T06:46:58.153408+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/": {
@@ -168434,15 +168446,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-23T21:10:03+00:00",
-   "ts": "2026-11-24T01:17:45.748961+00:00"
-  },
-  "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/": {
-   "title": "ناسا مالکیت رسمی هواپیمای سوپرسونیک X-59 را به دست گرفت",
-   "summary": "ناسا در ۱۸ نوامبر مالکیت رسمی هواپیمای تحقیقاتی سوپرسونیک خفه‌صدا X-59 را رسماً از پیمانکارش، لاکهید مارتین اسکاب وورکز، دریافت کرد. این ناسا لاکهید مارتین را برای همکاری در طراحی، ساخت و انجام آزمایش‌های هواپیما در چارچوب مأموریت Quesst برگزیده بود.",
-   "link": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-23T21:05:34+00:00",
    "ts": "2026-11-24T01:17:45.748961+00:00"
   }
  },
@@ -169856,6 +169859,9 @@
   "1f416d45f3b1a2e1": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "4898f028c1baf4f4": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
