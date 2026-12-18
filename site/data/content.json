@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T23:38:33.171Z",
+ "generated_utc": "2026-12-18T23:58:59.721Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1sxm874",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "title_fa": null,
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T23:22:21.000Z"
+  },
+  {
    "slug": "nasa-p3u1ck",
    "title": "Volume 4 – Issue 2",
    "title_fa": null,
@@ -3997,18 +4009,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T15:23:15.000Z"
-  },
-  {
-   "slug": "nasa-1jjh637",
-   "title": "LEAP: Legged Exploration Across the Plume",
-   "title_fa": "LEAP: اکتشاف پا در سراسر ستون",
-   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
-   "summary_fa": "دانشگاه جاستین ییم از ایلینویز، اوربانا-شامپین این پروژه با هدف اصلاح مفهوم ربات های کوچک پرش و غلتک برای کشف سطح اجسام کوچک مانند قمر یخی زحل انسلادوس است. در مرحله اول این کار، ما اهداف علمی را برای مطالعه جت‌های انسلادوس و ابزارهای کاندید برای انجام این کار شناسایی کردیم. امکان سنجی طراحی را مطالعه کرد",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T15:22:51.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
