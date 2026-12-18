@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T12:58:33.059Z",
+ "generated_utc": "2026-12-18T13:20:15.498Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "esawebb-zfoa6w",
+   "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
+   "title_fa": null,
+   "summary": "Astronomers have long theorised that vast, “leftover” primordial gas clouds — made of hydrogen and helium — hung out, undisturbed, for hundreds of millions of years after the big bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Univ",
+   "summary_fa": null,
+   "image": "http://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
+   "link": "https://esawebb.org/news/weic2623/",
+   "source": "ESA/Webb",
+   "source_fa": "اسا/وب (جیمز وب)",
+   "date_utc": "2026-12-18T13:00:00.000Z"
+  },
+  {
    "slug": "science-ph13jn",
    "title": "Perseverance Update: The Martian Graffiti Artist",
    "title_fa": "به روز رسانی استقامت: هنرمند گرافیتی مریخی",
@@ -4201,18 +4213,6 @@
    "source": "ESA/Webb",
    "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-07-06T14:00:00.000Z"
-  },
-  {
-   "slug": "esawebb-zfoe7w",
-   "title": "Science Release: Webb studies how a planet survived death of its star",
-   "title_fa": "وب چگونه بقای سیاره پس از مرگ ستاره‌اش را بررسی کرد",
-   "summary": "An international team of astronomers have used the NASA/ESA/CSA James Webb Space Telescope to watch the Jupiter-sized exoplanet WD 1856 b transit its host star, measuring the planet’s mass and temperature and even detecting its atmosphere. They found that the planet is significantly warmer than expected and determined how it most likely reached its very tight orbit around the star, a white dwarf. The results are our ",
-   "summary_fa": "تیم بین‌المللی ستاره‌شناسان با استفاده از تلسکوپ فضایی جیمز وب، گذر سیاره فراخورشیدی WD 1856 b از روبروی ستاره میزبان کوتوله سفیدش را مشاهده کردند و جرم، دما و حتی جو آن را اندازه‌گیری نمودند. این سیاره به اندازه مشتری گرم‌تر از انتظار است و محققان دریافتند که احتمالاً از مدار دورتری به مدار بسیار نزدیکی در اطراف کوتوله سفید تغییر مسیر داده است. این نتایج نخستین پنجره بر سرنوشت سیاراتی مانند مشتری پس از مرگ خورشید، میلیاردها سال در آینده است.",
-   "image": "http://cdn.esawebb.org/archives/images/screen/weic2614a.jpg",
-   "link": "https://esawebb.org/news/weic2614/",
-   "source": "ESA/Webb",
-   "source_fa": "اسا/وب (جیمز وب)",
-   "date_utc": "2026-07-01T15:00:00.000Z"
   }
  ]
 }
