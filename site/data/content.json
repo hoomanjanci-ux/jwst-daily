@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T05:52:54.663Z",
+ "generated_utc": "2026-12-18T06:11:08.618Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,30 @@
  ],
  "news": [
   {
+   "slug": "science-xzvdrt",
+   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T05:05:00.000Z"
+  },
+  {
+   "slug": "science-1vytgyo",
+   "title": "A Gold View of the Blue Planet",
+   "title_fa": null,
+   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
+   "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T05:01:00.000Z"
+  },
+  {
    "slug": "nasa-21lh8e",
    "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
    "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
@@ -4021,18 +4045,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-16T19:15:55.000Z"
-  },
-  {
-   "slug": "nasa-1ki43la",
-   "title": "OSIRIS-APEX Sees Earth from a Distance",
-   "title_fa": "OSIRIS-APEX زمین را از دور می بیند",
-   "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
-   "summary_fa": "OSIRIS-APEX ناسا در 23 سپتامبر 2025 از زمین در حالی که حدود 2100 مایل از سطح سیاره عبور می کرد تصویربرداری کرد. در مقایسه، ماهواره هایی که در مدار پایین زمین قرار دارند، معمولاً در ارتفاعات تا حدود 1200 مایل (2000 کیلومتر) قرار دارند. این تصویر که توسط تصویربردار StowCam فضاپیما گرفته شده است، عرشه ابزار OSIRIS-APEX را در پیش‌زمینه نشان می‌دهد و در عین حال نمایی ارائه می‌دهد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
-   "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-16T16:45:01.000Z"
   },
   {
    "slug": "nasa-hq06yl",
