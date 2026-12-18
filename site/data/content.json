@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T14:28:09.767Z",
+ "generated_utc": "2026-12-18T14:51:33.275Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,18 +3867,6 @@
  ],
  "news": [
   {
-   "slug": "esawebb-zfoa6w",
-   "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
-   "title_fa": "انتشار علمی: شواهد جمع می‌شوند: وب برخی از اولین ستاره‌هایی را که شکل می‌گیرند، جزئیات می‌دهد",
-   "summary": "Astronomers have long theorised that vast, “leftover” primordial gas clouds — made of hydrogen and helium — hung out, undisturbed, for hundreds of millions of years after the big bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Univ",
-   "summary_fa": "اخترشناسان مدت‌ها است که این نظریه را مطرح کرده‌اند که ابرهای گازی عظیم و \"باقی مانده\" ازلی - که از هیدروژن و هلیوم ساخته شده‌اند - صدها میلیون سال پس از انفجار بزرگ بدون مزاحمت آویزان بودند. فقط بعداً این ابرها فرو ریختند و ستاره های خود را تشکیل دادند. برای اولین بار، شواهدی از تلسکوپ فضایی جیمز وب ناسا/ESA/CSA این نظریه را تایید می‌کند: محققان دریافتند که هبه، کهکشان بکری که زمانی که کیهان تنها 440 میلیون سال قدمت داشت وجود داشت، شامل بخش بزرگی از ستاره‌هایی است که مانند اولین ستاره‌هایی که در کیهان شکل گرفتند.",
-   "image": "http://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
-   "link": "https://esawebb.org/news/weic2623/",
-   "source": "ESA/Webb",
-   "source_fa": "اسا/وب (جیمز وب)",
-   "date_utc": "2026-12-18T13:00:00.000Z"
-  },
-  {
    "slug": "science-wb0h5n",
    "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
    "title_fa": null,
@@ -3888,6 +3876,18 @@
    "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
    "source": "NASA",
    "source_fa": "ناسا",
+   "date_utc": "2026-12-18T13:00:00.000Z"
+  },
+  {
+   "slug": "esawebb-zfoa6w",
+   "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
+   "title_fa": "انتشار علمی: شواهد جمع می‌شوند: وب برخی از اولین ستاره‌هایی را که شکل می‌گیرند، جزئیات می‌دهد",
+   "summary": "Astronomers have long theorised that vast, “leftover” primordial gas clouds — made of hydrogen and helium — hung out, undisturbed, for hundreds of millions of years after the big bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Univ",
+   "summary_fa": "اخترشناسان مدت‌ها است که این نظریه را مطرح کرده‌اند که ابرهای گازی عظیم و \"باقی مانده\" ازلی - که از هیدروژن و هلیوم ساخته شده‌اند - صدها میلیون سال پس از انفجار بزرگ بدون مزاحمت آویزان بودند. فقط بعداً این ابرها فرو ریختند و ستاره های خود را تشکیل دادند. برای اولین بار، شواهدی از تلسکوپ فضایی جیمز وب ناسا/ESA/CSA این نظریه را تایید می‌کند: محققان دریافتند که هبه، کهکشان بکری که زمانی که کیهان تنها 440 میلیون سال قدمت داشت وجود داشت، شامل بخش بزرگی از ستاره‌هایی است که مانند اولین ستاره‌هایی که در کیهان شکل گرفتند.",
+   "image": "http://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
+   "link": "https://esawebb.org/news/weic2623/",
+   "source": "ESA/Webb",
+   "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-12-18T13:00:00.000Z"
   },
   {
