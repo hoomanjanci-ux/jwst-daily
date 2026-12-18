@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T15:35:17.931Z",
+ "generated_utc": "2026-12-18T15:53:11.109Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,16 +3867,124 @@
  ],
  "news": [
   {
-   "slug": "science-wb0h5n",
-   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "slug": "nasa-se718u",
+   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
    "title_fa": null,
-   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]",
+   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
    "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&h=620&fit=clip",
-   "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
    "source": "NASA",
    "source_fa": "ناسا",
-   "date_utc": "2026-12-18T13:00:00.000Z"
+   "date_utc": "2026-12-18T15:42:24.000Z"
+  },
+  {
+   "slug": "nasa-eupaco",
+   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "title_fa": null,
+   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:27:54.000Z"
+  },
+  {
+   "slug": "nasa-1krm4rt",
+   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+   "title_fa": null,
+   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:26:35.000Z"
+  },
+  {
+   "slug": "nasa-1n1f1d8",
+   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "title_fa": null,
+   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:23:15.000Z"
+  },
+  {
+   "slug": "nasa-1jjh637",
+   "title": "LEAP: Legged Exploration Across the Plume",
+   "title_fa": null,
+   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:22:51.000Z"
+  },
+  {
+   "slug": "nasa-1et8a7m",
+   "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "title_fa": null,
+   "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communicatio",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:22:33.000Z"
+  },
+  {
+   "slug": "nasa-1ppji94",
+   "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "title_fa": null,
+   "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:22:12.000Z"
+  },
+  {
+   "slug": "nasa-1o73hja",
+   "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+   "title_fa": null,
+   "summary": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:21:17.000Z"
+  },
+  {
+   "slug": "nasa-xebzhv",
+   "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+   "title_fa": null,
+   "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For la",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png?w=1114",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:20:37.000Z"
+  },
+  {
+   "slug": "nasa-1akvoow",
+   "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+   "title_fa": null,
+   "summary": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-hinshaw.png?w=1229",
+   "link": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:19:55.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
@@ -3891,42 +3999,6 @@
    "date_utc": "2026-12-18T13:00:00.000Z"
   },
   {
-   "slug": "science-ph13jn",
-   "title": "Perseverance Update: The Martian Graffiti Artist",
-   "title_fa": "به روز رسانی استقامت: هنرمند گرافیتی مریخی",
-   "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
-   "summary_fa": "نوشته شده توسط الکس جونز، Ph.D. دانشجوی امپریال کالج لندن در 18 دسامبر 2026 از زمان فرود در سال 2021، Perseverance از ابزار سایشی مطمئن خود برای افشای سطوح سنگی تازه برای تجزیه و تحلیل دانشمندان و از مته خود برای جمع آوری نمونه های هسته سنگ برای بازگشت احتمالی آینده به زمین استفاده کرده است. سنگ های داخل دهانه",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&h=1086&fit=clip",
-   "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T06:12:30.000Z"
-  },
-  {
-   "slug": "science-xzvdrt",
-   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-   "title_fa": "APOD: 18 دسامبر 2026 - جفت لنز کاندید GRB",
-   "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 18 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز کاندید لنز GRB",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T05:05:00.000Z"
-  },
-  {
-   "slug": "science-1vytgyo",
-   "title": "A Gold View of the Blue Planet",
-   "title_fa": "نمایی طلایی از سیاره آبی",
-   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-   "summary_fa": "پس از تیراندازی به دور زمین، یک فضاپیمای ESCAPADE در حین حرکت به سمت سیاره سرخ عکس های خداحافظی گرفت.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
-   "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T05:01:00.000Z"
-  },
-  {
    "slug": "nasa-21lh8e",
    "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
    "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
@@ -3937,30 +4009,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-17T23:24:11.000Z"
-  },
-  {
-   "slug": "nasa-vjjivr",
-   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-   "title_fa": "رهبران ناسا، ژن کرانز در مورد کنترل ماموریت پایگاه ماه بحث می کنند",
-   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
-   "summary_fa": "در طی یک گفتگوی کنار آتش، ناسا چشم انداز حمایت از پایگاه ماه و برنامه های آرتمیس آژانس را در ساعت 10:30 صبح روز دوشنبه 21 دسامبر به طور مستقیم از مرکز فضایی جانسون این آژانس در هیوستون به اشتراک می گذارد. در حالی که ناسا آماده می شود تا فضانوردان آرتمیس را برای زندگی و کار در پایگاه ماه، اولین پایگاه دائمی ماه بشریت بفرستد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
-   "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-17T23:11:51.000Z"
-  },
-  {
-   "slug": "science-z0omny",
-   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-   "title_fa": "وبلاگ کنجکاوی، Sols 5097-5103: لایه های پوسته پوسته و پاشیدن سنگریزه های تیره",
-   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
-   "summary_fa": "نوشته شده توسط لوسی لیم، دانشمند سیاره‌شناسی در مرکز پرواز فضایی گودارد ناسا، تاریخ برنامه‌ریزی زمین: جمعه، 11 دسامبر 2026 این هفته باید با یکی از شرکای دیرینه رله داده کنجکاوی، مدارگرد مریخ اودیسه، خداحافظی می‌کردیم. البته اودیسه مأموریت علمی 25 ساله بسیار سازنده خود را داشت، بنابراین بسیار بیشتر بود.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-17T22:05:52.000Z"
   },
   {
    "slug": "science-1ut3l2m",
@@ -3985,54 +4033,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-17T17:23:51.000Z"
-  },
-  {
-   "slug": "nasa-oxvu1p",
-   "title": "Northern Coalsack Nebula",
-   "title_fa": "سحابی کوالساک شمالی",
-   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
-   "summary_fa": "این تصویر جدید از تلسکوپ فضایی هابل ناسا/ESA که در 15 دسامبر 2026 منتشر شد، یک مکان به ندرت از تشکیل ستاره را نشان می دهد. این منظره تاریک و غبارآلود که برای اولین بار در تصاویر هابل شناسایی شد، در صورت فلکی ماکیان (قو) قرار دارد و دو غلظت قابل توجه گاز و غبار در بالای و سمت راست آن ساکن هستند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-17T17:13:58.000Z"
-  },
-  {
-   "slug": "nasa-qs0m9u",
-   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "title_fa": "ناسا معماری اکتشاف را برای همسویی با سیاست فضایی به روز می کند",
-   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-   "summary_fa": "ناسا اسناد کلیدی را روز پنجشنبه منتشر کرد که معماری اکتشاف انسانی ناسا را ​​با اولویت های سیاست فضایی ملی هماهنگ می کند. این اسناد نیاز به صنعت، شرکای بین‌المللی و دانشگاهیان برای سرمایه‌گذاری‌های تحقیقاتی، فناوری و قابلیت‌ها را نشان می‌دهد، زیرا ناسا حضور پایدار انسانی را در سطح ماه ایجاد می‌کند و بر اساس اولین مأموریت خدمه به مریخ استوار می‌شود.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
-   "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-17T16:52:46.000Z"
-  },
-  {
-   "slug": "science-1wyganc",
-   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-   "title_fa": "APOD: 17 دسامبر 2026 - جوزا بین درختان گردوی زمستانی",
-   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
-   "summary_fa": "APOD علم APOD APOD: 17 دسامبر 2026 –… APOD امروز آرشیو آثار ارسالی فهرست جستجو تقویم RSS آموزش درباره بحث APOD تصویر نجومی روز شهاب‌های جویباری بین زمستان",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-17T05:05:00.000Z"
-  },
-  {
-   "slug": "science-1k6vixg",
-   "title": "Terra’s Parting Shot",
-   "title_fa": "شات فراق ترا",
-   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-   "summary_fa": "ماهواره ناسا برای آخرین بار از دلتای رودخانه می سی سی پی تصویربرداری کرد و نزدیک به 27 سال رصد زمین، اقیانوس ها و جو زمین را به پایان رساند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
-   "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-17T05:00:00.000Z"
   },
   {
    "slug": "nasa-c2bx4j",
