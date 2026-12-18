@@ -167148,9 +167148,21 @@
   "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/": {
    "fa": "2026-12-18T19:20:22.088803+00:00",
    "en": "2026-12-18T19:20:22.088803+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/": {
+   "fa": "2026-12-18T19:38:24.246592+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/": {
+   "title": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
+   "summary": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-18T19:15:39+00:00",
+   "ts": "2026-12-18T19:38:24.246592+00:00"
+  },
   "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/": {
    "title": "روبان: ساختار بادبان آزاد برای رصد قطبی خورشیدی",
    "summary": "Gyula GreschikTentGuild Engineering Co مفهوم بادبان روبان پراش که از محدودیت های مهندسی سایر پارادایم های بادبان رهایی می یابد، در دو جبهه اصلی پیشرفت کرده است و پیشرفت مهندسی سخت افزار نیز به سمت کاربرد آن انجام شده است. در اولین جبهه پیشرفت مفهوم، سؤالات کلیدی باقی مانده پس از فاز اول (که در آن یک عملی است",
@@ -168490,15 +168502,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-24T21:14:36+00:00",
-   "ts": "2026-11-24T23:21:10.388369+00:00"
-  },
-  "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/": {
-   "title": "تیم ها در معماری ماموریت برای آزادی SR-1 ناسا قفل می کنند",
-   "summary": "ناسا بررسی بزرگی را برای آزادی راکتور فضایی-1 (SR-1) تکمیل کرد و عناصر کلیدی فضاپیما را که قرار است در سال 2028 پرتاب شود و برای اولین بار پیشرانه الکتریکی هسته‌ای را در اعماق فضا نشان دهد، قفل کرد. کارشناسان از سراسر آژانس، وزارت انرژی ایالات متحده (DOE) و صنعت در پژوهشگاه گلن ناسا ملاقات کردند.",
-   "link": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T21:04:32+00:00",
    "ts": "2026-11-24T23:21:10.388369+00:00"
   }
  },
@@ -169948,6 +169951,9 @@
   "18c3f891b56a616a": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "d2eded991e9f64f0": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
