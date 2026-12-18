@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T20:08:21.564Z",
+ "generated_utc": "2026-12-18T20:28:29.671Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-or4mcu",
+   "title": "Volume 2 – Issue 1",
+   "title_fa": null,
+   "summary": "January 1997 | Volume 2 – Issue 1",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:52:14.000Z"
+  },
+  {
    "slug": "nasa-10ycqfo",
    "title": "Volume 2 Issue 1",
    "title_fa": null,
@@ -4069,18 +4081,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-15T20:53:43.000Z"
-  },
-  {
-   "slug": "science-1g3v9ki",
-   "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
-   "title_fa": "MUSE ناسا اواخر سال 2027 پرتاب می شود، ابزارهای کلیدی را مونتاژ می کند",
-   "summary": "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE (Multi-slit Solar Explorer) mission. The team recently completed a major development milestone by assembling the spacecraft’s instruments and successfully focusing the mission’s spectrograph, a critical step in calibrating the observatory to ensure it can capture exceptionally sharp images of the […]",
-   "summary_fa": "ناسا زودتر از اواخر سال 2027 برای پرتاب مأموریت MUSE (کاوشگر خورشیدی چند شکاف) این آژانس را هدف قرار داده است. این تیم اخیراً یک نقطه عطف توسعه بزرگ را با مونتاژ ابزار فضاپیما و تمرکز موفقیت‌آمیز طیف‌نگار مأموریت به پایان رسانده است.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/muse/MUSE%20Spectrograph.jpg?w=975&h=533&fit=clip",
-   "link": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-15T18:43:15.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
