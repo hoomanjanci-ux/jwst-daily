@@ -167139,9 +167139,21 @@
   "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/": {
    "fa": "2026-12-18T19:38:24.246592+00:00",
    "en": "2026-12-18T19:38:24.246592+00:00"
+  },
+  "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/": {
+   "fa": "2026-12-18T22:54:20.319011+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/": {
+   "title": "ماموریت پشتیبانی شده توسط ناسا برای آزمایش فناوری های پیشرانه برودتی",
+   "summary": "پرتاب آتی از نیوزلند محموله ای را با پشتیبانی ناسا حمل خواهد کرد که برای پیشبرد فناوری های پیشران مورد نیاز برای اکتشافات اعماق فضا طراحی شده است. این محموله که به عنوان نمایش پرواز اکسیژن مایع (LOXSAT) شناخته می شود، چندین فناوری مدیریت سیال برودتی یا فوق سرد را در مدار پایین زمین در طی نه ماه آزمایش می کند. توسط Eta Space با همکاری ناسا توسعه یافته است.",
+   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T20:21:49+00:00",
+   "ts": "2026-12-18T22:54:20.319011+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/": {
    "title": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
    "summary": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
@@ -168481,15 +168493,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-24T19:19:52+00:00",
-   "ts": "2026-11-25T04:37:52.011708+00:00"
-  },
-  "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/": {
-   "title": "پرتاب مأموریت CRS-25 نورثروپ گرامن به ایستگاه فضایی",
-   "summary": "مأموریت ارسالی تجاری CRS-25 شرکت نورثروپ گرامن برای ناسا، حدود ۱۱ هزار پوند محموله علمی و سوخت را به ایستگاه فضایی بین‌المللی خواهد رساند. این سومین پرواز سفینهٔ سایarusXL است که نسخه بزرگ‌تر و با ظرفیت باربری بیشترِ این سفینهٔ خورشیدی‌پوش محسوب می‌شود.",
-   "link": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T19:09:16+00:00",
    "ts": "2026-11-25T04:37:52.011708+00:00"
   }
  },
@@ -169947,6 +169950,9 @@
   "b9a9de05a57a0483": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "b4be40d82e2b68b4": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
