@@ -167127,9 +167127,21 @@
   "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/": {
    "fa": "2026-12-18T19:13:24.413766+00:00",
    "en": "2026-12-18T19:13:24.413766+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/": {
+   "fa": "2026-12-18T19:20:22.088803+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/": {
+   "title": "روبان: ساختار بادبان آزاد برای رصد قطبی خورشیدی",
+   "summary": "Gyula GreschikTentGuild Engineering Co مفهوم بادبان روبان پراش که از محدودیت های مهندسی سایر پارادایم های بادبان رهایی می یابد، در دو جبهه اصلی پیشرفت کرده است و پیشرفت مهندسی سخت افزار نیز به سمت کاربرد آن انجام شده است. در اولین جبهه پیشرفت مفهوم، سؤالات کلیدی باقی مانده پس از فاز اول (که در آن یک عملی است",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T15:26:35+00:00",
+   "ts": "2026-12-18T19:20:22.088803+00:00"
+  },
   "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/": {
    "title": "ناسا جوایز جدیدی را برای 11 مفهوم نوآورانه هوافضا اعلام کرد",
    "summary": "برنامه مفاهیم پیشرفته نوآورانه ناسا (NIAC) 11 برنده جایزه را برای حمایت مستمر از پروژه‌های تحقیقاتی با پتانسیل برای دستیابی به پیشرفت‌هایی انتخاب کرده است، از درمان محافظت در برابر تشعشع برای فضانوردان در مأموریت‌های فضایی عمیق گرفته تا روبات‌های پرتابی که می‌توانند یکی از قمرهای زحل را کاوش کنند. این برنامه چند مرحله ای ایده های مرحله اولیه را تامین می کند که می تواند ماموریت های آینده ناسا را ​​متحول کند",
@@ -168469,15 +168481,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-24T16:51:27+00:00",
-   "ts": "2026-11-24T17:25:46.553211+00:00"
-  },
-  "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/": {
-   "title": "روتورکرافت سنجاقک محدود به تیتان ناسا چشمانش را می گیرد",
-   "summary": "ابزارهای علمی سنجاقک ناسا در حال رسیدن به آزمایشگاه فیزیک کاربردی جانز هاپکینز (APL) در لورل، مریلند هستند، جایی که روتورکرافت به اندازه یک خودرو برای مأموریت خود برای کاوش بزرگترین قمر زحل، تیتان، گرد هم می آیند. اولین بار برای بررسی: DragonCam، که شامل هفت دوربین طراحی شده برای مشخص کردن سطح تیتان در مقیاس های مختلف در طول",
-   "link": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T15:44:38+00:00",
    "ts": "2026-11-24T17:25:46.553211+00:00"
   }
  },
@@ -169919,6 +169922,9 @@
   "51dcfafd061ee117": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "a42674965aceff8c": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
