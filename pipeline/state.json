@@ -167110,6 +167110,9 @@
   "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/": {
    "fa": "2026-12-18T19:13:24.413766+00:00",
    "en": "2026-12-18T19:13:24.413766+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/": {
+   "fa": "2026-12-18T19:13:24.413766+00:00"
   }
  },
  "news_archive": {
@@ -167120,6 +167123,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-18T15:42:24+00:00",
+   "ts": "2026-12-18T19:13:24.413766+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/": {
+   "title": "بازگشت نمونه اتمسفر زهره و ذرات ابر برای اختربیولوژی",
+   "summary": "پیشینه و انگیزه شرکت تحقیقات فناوری کریستوفر کار جورجیا زهره یک آزمایشگاه طبیعی برای شیمی است که در هیچ جای دیگری نمی‌توانیم آن را مطالعه کنیم و ارتباط مستقیمی با اختر زیست‌شناسی و سیارات فراخورشیدی دارد. ابرهای آن تحت سلطه اسید سولفوریک غلیظ هستند، حلالی که ممکن است از آب مایع در اطراف ستارگان خورشید مانند رایج تر باشد، اما هیچ محیط دیگری در منظومه شمسی وجود ندارد.",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T15:27:54+00:00",
    "ts": "2026-12-18T19:13:24.413766+00:00"
   },
   "https://www.nasa.gov/image-article/space-station-festivities/": {
@@ -168453,15 +168465,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-24T15:44:38+00:00",
    "ts": "2026-11-24T17:25:46.553211+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-lifts-off-to-resupply-expedition-75-crew/": {
-   "title": "کرافت باری پروگرس به خدمه 75 اکسپدیشن تکمیل می شود",
-   "summary": "فضاپیمای روسکاسموس پروگرس 97 بدون خلبان پس از پرتاب در ساعت 5:17 صبح به وقت شرقی (3:17 بعد از ظهر به وقت بایکونور) با موشک سایوز از پایگاه فضایی بایکونور قزاقستان، به سلامت در مدار و در راه ایستگاه فضایی بین‌المللی است.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-lifts-off-to-resupply-expedition-75-crew/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-24T10:34:45+00:00",
-   "ts": "2026-11-24T11:41:31.726453+00:00"
   }
  },
  "news_title_fp": {
@@ -169898,6 +169901,9 @@
   "2b8db2114c3e4b88": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "51dcfafd061ee117": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
