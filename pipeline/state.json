@@ -164189,33 +164189,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-18T04:51:00.996171+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-18T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-18T04:55:06.665790+00:00"
-  },
-  {
    "started_utc": "2026-12-18T05:11:06.940582+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165643,6 +165616,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-18T19:30:12.721942+00:00"
+  },
+  {
+   "started_utc": "2026-12-18T19:38:20.758334+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-19T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+     "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+     "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-18T19:38:49.859805+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167154,7 +167167,8 @@
    "en": "2026-12-18T19:38:24.246592+00:00"
   },
   "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/": {
-   "fa": "2026-12-18T19:38:24.246592+00:00"
+   "fa": "2026-12-18T19:38:24.246592+00:00",
+   "en": "2026-12-18T19:38:24.246592+00:00"
   }
  },
  "news_archive": {
@@ -169961,18 +169975,11 @@
    "en": "2026-12-18"
   },
   "b9a9de05a57a0483": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
-  [
-   "07a9e2c7e0bacd42",
-   "slice of martian meteorite teghaza 001"
-  ],
-  [
-   "444e6d0e47710558",
-   "map showing potential origins of martian meteorite teghaza 001"
-  ],
   [
    "c83570e44e6a371b",
    "apod 2026 october 30 haunting the cepheus flare"

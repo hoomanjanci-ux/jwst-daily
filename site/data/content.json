@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T19:30:16.681Z",
+ "generated_utc": "2026-12-18T19:38:52.682Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3869,9 +3869,9 @@
   {
    "slug": "nasa-3glwn9",
    "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
-   "title_fa": null,
+   "title_fa": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
    "summary": "Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and continuing to configure spacesuits aboard the International Space Station.",
-   "summary_fa": null,
+   "summary_fa": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
    "image": "https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
    "link": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
    "source": "NASA Blogs",
@@ -3953,9 +3953,9 @@
   {
    "slug": "nasa-1jjh637",
    "title": "LEAP: Legged Exploration Across the Plume",
-   "title_fa": null,
+   "title_fa": "LEAP: اکتشاف پا در سراسر ستون",
    "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
-   "summary_fa": null,
+   "summary_fa": "دانشگاه جاستین ییم از ایلینویز، اوربانا-شامپین این پروژه با هدف اصلاح مفهوم ربات های کوچک پرش و غلتک برای کشف سطح اجسام کوچک مانند قمر یخی زحل انسلادوس است. در مرحله اول این کار، ما اهداف علمی را برای مطالعه جت‌های انسلادوس و ابزارهای کاندید برای انجام این کار شناسایی کردیم. امکان سنجی طراحی را مطالعه کرد",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
    "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
    "source": "NASA",
@@ -3973,18 +3973,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T15:22:33.000Z"
-  },
-  {
-   "slug": "nasa-1ppji94",
-   "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-   "title_fa": null,
-   "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T15:22:12.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
