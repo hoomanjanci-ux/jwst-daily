@@ -167090,7 +167090,8 @@
    "en": "2026-12-18T00:57:37.006472+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/": {
-   "fa": "2026-12-18T06:46:58.153408+00:00"
+   "fa": "2026-12-18T06:46:58.153408+00:00",
+   "en": "2026-12-18T06:46:58.153408+00:00"
   }
  },
  "news_archive": {
@@ -169853,7 +169854,8 @@
    "en": "2026-12-18"
   },
   "1f416d45f3b1a2e1": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
@@ -171060,6 +171062,10 @@
   [
    "1f416d45f3b1a2e1",
    "apod 2026 december 18 candidate grb lens pair"
+  ],
+  [
+   "4898f028c1baf4f4",
+   "a gold view of the blue planet"
   ]
  ],
  "combo_seen": {
