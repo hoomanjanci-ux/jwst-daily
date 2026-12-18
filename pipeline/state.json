@@ -164190,40 +164190,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-17T21:34:41.149278+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-18T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
-    ]
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-17T21:34:44.803357+00:00"
-  },
-  {
    "started_utc": "2026-12-17T21:50:56.251361+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165615,6 +165581,45 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-18T14:04:50.190418+00:00"
+  },
+  {
+   "started_utc": "2026-12-18T14:06:13.969043+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-18T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {
+     "NASA": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/f",
+     "NASA Blogs": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/blogs/feed/"
+    },
+    "fa": [
+     "https://esawebb.org/news/weic2623/"
+    ],
+    "en": [
+     "https://esawebb.org/news/weic2623/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-18T14:06:30.549573+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167094,7 +167099,8 @@
    "en": "2026-12-18T07:07:06.699396+00:00"
   },
   "https://esawebb.org/news/weic2623/": {
-   "fa": "2026-12-18T14:06:18.150336+00:00"
+   "fa": "2026-12-18T14:06:18.150336+00:00",
+   "en": "2026-12-18T14:06:18.150336+00:00"
   }
  },
  "news_archive": {
@@ -169869,14 +169875,11 @@
    "en": "2026-12-18"
   },
   "d3d08056c80cef0a": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
-  [
-   "b7e90d3de0b9500e",
-   "nasa names troy asher armstrong flight research center director"
-  ],
   [
    "e404d9830ed4de4b",
    "spacewalkers install roll out solar array for power generation"
