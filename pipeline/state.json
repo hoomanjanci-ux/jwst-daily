@@ -167089,6 +167089,9 @@
   "https://www.nasa.gov/image-article/space-station-festivities/": {
    "fa": "2026-12-18T19:03:33.080687+00:00",
    "en": "2026-12-18T19:03:33.080687+00:00"
+  },
+  "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/": {
+   "fa": "2026-12-18T19:03:33.080687+00:00"
   }
  },
  "news_archive": {
@@ -167099,6 +167102,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-18T17:10:13+00:00",
+   "ts": "2026-12-18T19:03:33.080687+00:00"
+  },
+  "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/": {
+   "title": "سنجاقک ناسا برای کاوشگر تایتان، عنصر به عنصر حرکت می کند",
+   "summary": "ابزارهای علمی برای سنجاقک ناسا همچنان به آزمایشگاه فیزیک کاربردی جانز هاپکینز (APL) می رسد، جایی که روتور کرافت برای سفر خود به قمر پوشیده از مه زحل، تیتان، مونتاژ می شود. جدیدترین ابزار، طیف سنج پرتو گاما و نوترون سنجاقک (DraGNS) در اواخر نوامبر با فضاپیما ادغام شد. Dragonfly قرار است در ماه جولای به فضا پرتاب شود",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T16:56:28+00:00",
    "ts": "2026-12-18T19:03:33.080687+00:00"
   },
   "https://esawebb.org/news/weic2623/": {
@@ -168432,15 +168444,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-24T09:41:47+00:00",
    "ts": "2026-11-24T11:41:31.726453+00:00"
-  },
-  "https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space/": {
-   "title": "مستند «مفهوم اروپا»؛ سفر کلپر اروپا به فضا از سوی ناسا روایت می‌شود",
-   "summary": "ناسا مستند جدید خود با عنوان «مفهوم اروپا» را در پلتفرم NASA+ و وب‌سایت این آژانس منتشر کرد. این مستند داستان سفر کاوشگر اروپا را از یک دیدگاه دوردست تا مأموریت پیشرفته اکتشاف فضایی نشان می‌دهد. پخش این اثر از دوشنبه ۲۳ نوامبر آغاز شد.",
-   "link": "https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-23T16:08:23+00:00",
-   "ts": "2026-11-24T02:32:06.109620+00:00"
   }
  },
  "news_title_fp": {
@@ -169869,6 +169872,9 @@
   "a5a24a8ba47380df": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "0215f8d2d236496a": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
