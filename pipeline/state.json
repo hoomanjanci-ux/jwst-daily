@@ -167045,7 +167045,8 @@
    "en": "2026-12-17T20:38:56.841835+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/": {
-   "fa": "2026-12-18T00:51:55.501800+00:00"
+   "fa": "2026-12-18T00:51:55.501800+00:00",
+   "en": "2026-12-18T00:51:55.501800+00:00"
   }
  },
  "news_archive": {
@@ -169792,7 +169793,8 @@
    "en": "2026-12-17"
   },
   "94977d743de66192": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
@@ -170999,6 +171001,10 @@
   [
    "94977d743de66192",
    "advanced space biology spacesuit duties keep station crew busy"
+  ],
+  [
+   "57ae3aa132eccf7c",
+   "nasa leaders gene kranz to discuss moon base mission control"
   ]
  ],
  "combo_seen": {
