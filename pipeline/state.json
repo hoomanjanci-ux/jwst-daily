@@ -167087,7 +167087,8 @@
    "en": "2026-12-18T14:06:18.150336+00:00"
   },
   "https://www.nasa.gov/image-article/space-station-festivities/": {
-   "fa": "2026-12-18T19:03:33.080687+00:00"
+   "fa": "2026-12-18T19:03:33.080687+00:00",
+   "en": "2026-12-18T19:03:33.080687+00:00"
   }
  },
  "news_archive": {
@@ -169866,7 +169867,8 @@
    "en": "2026-12-18"
   },
   "a5a24a8ba47380df": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
@@ -171073,6 +171075,10 @@
   [
    "a5a24a8ba47380df",
    "space station festivities"
+  ],
+  [
+   "0215f8d2d236496a",
+   "nasa s dragonfly gears up to probe titan element by element"
   ]
  ],
  "combo_seen": {
