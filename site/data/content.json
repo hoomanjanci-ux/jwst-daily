@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T19:06:09.933Z",
+ "generated_utc": "2026-12-18T19:13:48.948Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3866,6 +3866,114 @@
   }
  ],
  "news": [
+  {
+   "slug": "nasa-1w09746",
+   "title": "Space Station Festivities",
+   "title_fa": "جشن ایستگاه فضایی",
+   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+   "summary_fa": "فضانوردان ناسا جسیکا واتکینز و لوک دلانی، فضانورد CSA (آژانس فضایی کانادا)، جاشوا کوتریک، و فضانورد ناسا آنیل منون برای یک پرتره تعطیلات جشن بر روی ماژول وحدت ایستگاه فضایی بین‌المللی در 14 دسامبر 2026 ژست می‌گیرند: اعتبار تصویر ناسا.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T17:10:13.000Z"
+  },
+  {
+   "slug": "science-1x8ih6o",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "title_fa": "سنجاقک ناسا برای کاوشگر تایتان، عنصر به عنصر حرکت می کند",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
+   "summary_fa": "ابزارهای علمی برای سنجاقک ناسا همچنان به آزمایشگاه فیزیک کاربردی جانز هاپکینز (APL) می رسد، جایی که روتور کرافت برای سفر خود به قمر پوشیده از مه زحل، تیتان، مونتاژ می شود. جدیدترین ابزار، طیف سنج پرتو گاما و نوترون سنجاقک (DraGNS) در اواخر نوامبر با فضاپیما ادغام شد. Dragonfly قرار است در ماه جولای به فضا پرتاب شود",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T16:56:28.000Z"
+  },
+  {
+   "slug": "nasa-se718u",
+   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+   "title_fa": "ناسا جوایز جدیدی را برای 11 مفهوم نوآورانه هوافضا اعلام کرد",
+   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+   "summary_fa": "برنامه مفاهیم پیشرفته نوآورانه ناسا (NIAC) 11 برنده جایزه را برای حمایت مستمر از پروژه‌های تحقیقاتی با پتانسیل برای دستیابی به پیشرفت‌هایی انتخاب کرده است، از درمان محافظت در برابر تشعشع برای فضانوردان در مأموریت‌های فضایی عمیق گرفته تا روبات‌های پرتابی که می‌توانند یکی از قمرهای زحل را کاوش کنند. این برنامه چند مرحله ای ایده های مرحله اولیه را تامین می کند که می تواند ماموریت های آینده ناسا را ​​متحول کند",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:42:24.000Z"
+  },
+  {
+   "slug": "nasa-eupaco",
+   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "title_fa": "بازگشت نمونه اتمسفر زهره و ذرات ابر برای اختربیولوژی",
+   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+   "summary_fa": "پیشینه و انگیزه شرکت تحقیقات فناوری کریستوفر کار جورجیا زهره یک آزمایشگاه طبیعی برای شیمی است که در هیچ جای دیگری نمی‌توانیم آن را مطالعه کنیم و ارتباط مستقیمی با اختر زیست‌شناسی و سیارات فراخورشیدی دارد. ابرهای آن تحت سلطه اسید سولفوریک غلیظ هستند، حلالی که ممکن است از آب مایع در اطراف ستارگان خورشید مانند رایج تر باشد، اما هیچ محیط دیگری در منظومه شمسی وجود ندارد.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:27:54.000Z"
+  },
+  {
+   "slug": "nasa-1krm4rt",
+   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+   "title_fa": null,
+   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:26:35.000Z"
+  },
+  {
+   "slug": "nasa-1n1f1d8",
+   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "title_fa": null,
+   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:23:15.000Z"
+  },
+  {
+   "slug": "nasa-1jjh637",
+   "title": "LEAP: Legged Exploration Across the Plume",
+   "title_fa": null,
+   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:22:51.000Z"
+  },
+  {
+   "slug": "nasa-1et8a7m",
+   "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "title_fa": null,
+   "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communicatio",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:22:33.000Z"
+  },
+  {
+   "slug": "nasa-1ppji94",
+   "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "title_fa": null,
+   "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:22:12.000Z"
+  },
   {
    "slug": "esawebb-zfoa6w",
    "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
