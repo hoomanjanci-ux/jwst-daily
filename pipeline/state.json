@@ -167109,9 +167109,21 @@
   "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/": {
    "fa": "2026-12-18T06:46:58.153408+00:00",
    "en": "2026-12-18T06:46:58.153408+00:00"
+  },
+  "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/": {
+   "fa": "2026-12-18T07:07:06.699396+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/": {
+   "title": "به روز رسانی استقامت: هنرمند گرافیتی مریخی",
+   "summary": "نوشته شده توسط الکس جونز، Ph.D. دانشجوی امپریال کالج لندن در 18 دسامبر 2026 از زمان فرود در سال 2021، Perseverance از ابزار سایشی مطمئن خود برای افشای سطوح سنگی تازه برای تجزیه و تحلیل دانشمندان و از مته خود برای جمع آوری نمونه های هسته سنگ برای بازگشت احتمالی آینده به زمین استفاده کرده است. سنگ های داخل دهانه",
+   "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T06:12:30+00:00",
+   "ts": "2026-12-18T07:07:06.699396+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/": {
    "title": "APOD: 18 دسامبر 2026 - جفت لنز کاندید GRB",
    "summary": "APOD Science APOD APOD: 2026 18 دسامبر -… فهرست مطالب ارسالی بایگانی APOD امروز جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز کاندید لنز GRB",
@@ -168452,15 +168464,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-23T16:53:07+00:00",
    "ts": "2026-11-24T02:22:33.617004+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-awards-contract-for-noaas-near-earth-orbit-network-program/": {
-   "title": "ناسا قراردادی ۲۹۰.۶ میلیون دلاری برای ماهواره‌های نئون به نورثروپ گرامن داد",
-   "summary": "ناسا به نمایندگی از سازمان ملی اقیانوس و جو آمریکا (NOAA)، قراردادی ۲۹۰.۶ میلیون دلاری با شرکت نورثروپ گرامن سیستمز امضا کرد. بر پایه این قرارداد، ابزارهای SMBA ماهواره‌های شبکه مدار نزدیک زمین (NEON) ساخته می‌شوند.",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-contract-for-noaas-near-earth-orbit-network-program/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-23T21:10:03+00:00",
-   "ts": "2026-11-24T01:17:45.748961+00:00"
   }
  },
  "news_title_fp": {
@@ -169877,6 +169880,9 @@
   "4898f028c1baf4f4": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "b0d36bfb54169c1e": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
