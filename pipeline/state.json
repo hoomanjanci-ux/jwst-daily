@@ -167106,9 +167106,21 @@
   "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/": {
    "fa": "2026-12-18T19:03:33.080687+00:00",
    "en": "2026-12-18T19:03:33.080687+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/": {
+   "fa": "2026-12-18T19:13:24.413766+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/": {
+   "title": "ناسا جوایز جدیدی را برای 11 مفهوم نوآورانه هوافضا اعلام کرد",
+   "summary": "برنامه مفاهیم پیشرفته نوآورانه ناسا (NIAC) 11 برنده جایزه را برای حمایت مستمر از پروژه‌های تحقیقاتی با پتانسیل برای دستیابی به پیشرفت‌هایی انتخاب کرده است، از درمان محافظت در برابر تشعشع برای فضانوردان در مأموریت‌های فضایی عمیق گرفته تا روبات‌های پرتابی که می‌توانند یکی از قمرهای زحل را کاوش کنند. این برنامه چند مرحله ای ایده های مرحله اولیه را تامین می کند که می تواند ماموریت های آینده ناسا را ​​متحول کند",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T15:42:24+00:00",
+   "ts": "2026-12-18T19:13:24.413766+00:00"
+  },
   "https://www.nasa.gov/image-article/space-station-festivities/": {
    "title": "جشن ایستگاه فضایی",
    "summary": "فضانوردان ناسا جسیکا واتکینز و لوک دلانی، فضانورد CSA (آژانس فضایی کانادا)، جاشوا کوتریک، و فضانورد ناسا آنیل منون برای یک پرتره تعطیلات جشن بر روی ماژول وحدت ایستگاه فضایی بین‌المللی در 14 دسامبر 2026 ژست می‌گیرند: اعتبار تصویر ناسا.",
@@ -168448,15 +168460,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-24T10:34:45+00:00",
-   "ts": "2026-11-24T11:41:31.726453+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/": {
-   "title": "پرتاب شناور باربری پروگرس از پایگاه فضایی قزاقستان",
-   "summary": "فضاپیمای باربری روسی پروگرس در حال شمارش معکوس برای پرتاب از پایگاه فضایی بایکونور است. این مأموریت بارهای شامل مواد غذایی، سوخت و تجهیزات مورد نیاز خدمهٔ ایستگاه فضایی بین‌المللی را جابه‌جا می‌کند. ناسا پوشش زنده‌ای از لحظهٔ پرتاب و اتصال فضاپیما به ایستگاه ارائه خواهد داد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-24T09:41:47+00:00",
    "ts": "2026-11-24T11:41:31.726453+00:00"
   }
  },
@@ -169890,6 +169893,9 @@
   "0215f8d2d236496a": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "2b8db2114c3e4b88": {
+   "fa": "2026-12-18"
   }
  },
  "news_title_recent": [
