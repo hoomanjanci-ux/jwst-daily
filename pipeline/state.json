@@ -164189,33 +164189,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-18T07:31:07.912226+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-18T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-18T07:33:17.629948+00:00"
-  },
-  {
    "started_utc": "2026-12-18T07:50:57.134040+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165626,6 +165599,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-18T22:43:26.950737+00:00"
+  },
+  {
+   "started_utc": "2026-12-18T22:54:16.650481+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-19T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    ],
+    "en": [
+     "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+     "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-18T22:54:31.848686+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167141,7 +167154,8 @@
    "en": "2026-12-18T19:38:24.246592+00:00"
   },
   "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/": {
-   "fa": "2026-12-18T22:54:20.319011+00:00"
+   "fa": "2026-12-18T22:54:20.319011+00:00",
+   "en": "2026-12-18T22:54:20.319011+00:00"
   }
  },
  "news_archive": {
@@ -169952,14 +169966,11 @@
    "en": "2026-12-18"
   },
   "b4be40d82e2b68b4": {
-   "fa": "2026-12-18"
+   "fa": "2026-12-18",
+   "en": "2026-12-18"
   }
  },
  "news_title_recent": [
-  [
-   "c83570e44e6a371b",
-   "apod 2026 october 30 haunting the cepheus flare"
-  ],
   [
    "36d70b3e71fdfe6c",
    "november s night sky notes light day away"
