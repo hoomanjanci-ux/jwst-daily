@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T20:48:20.736Z",
+ "generated_utc": "2026-12-18T21:08:04.230Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -3867,6 +3867,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-p3u1ck",
+   "title": "Volume 4 – Issue 2",
+   "title_fa": null,
+   "summary": "April 1999 | Volume 4 – Issue 2",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T20:47:44.000Z"
+  },
+  {
    "slug": "nasa-18t1wo1",
    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
    "title_fa": null,
@@ -4069,18 +4081,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-16T19:15:55.000Z"
-  },
-  {
-   "slug": "nasa-hq06yl",
-   "title": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
-   "title_fa": null,
-   "summary": "A cosmic particle detector installed on the International Space Station and spacesuit maintenance were the focus for the Expedition 75 crew on Tuesday. The orbital residents also treated muscle cell samples and set up lightning imaging hardware. NASA flight engineers Jessica Watkins and Luke Delaney studied tools related to the Alpha-Magnetic Spectrometer-2 (AMS-02) which has […]",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0302068.jpg?w=1536",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-15T20:53:43.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
