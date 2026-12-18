@@ -171286,138 +171286,6 @@
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
-  "2026-11-03/18": {
-   "start": "2026-11-03T14:30:00.000Z",
-   "end": "2026-11-03T15:30:00.000Z",
-   "status": "sent",
-   "product": "jw12522082001_0310j_00005_nrcalong_rate.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       194,
-       195,
-       196,
-       197
-      ],
-      "utc": "2026-11-03T14:30:39.498Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       189,
-       190,
-       191,
-       192
-      ],
-      "utc": "2026-11-03T14:30:37.512Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-03T14:30:39.713Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-03/12": {
-   "start": "2026-11-03T08:30:00.000Z",
-   "end": "2026-11-03T09:30:00.000Z",
-   "status": "sent",
-   "product": "jw12525108001_02104_00003_nrcblong_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       192,
-       193
-      ],
-      "utc": "2026-11-03T08:30:35.822Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       187,
-       188
-      ],
-      "utc": "2026-11-03T08:30:35.169Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-03T08:30:35.993Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-03/09": {
-   "start": "2026-11-03T05:30:00.000Z",
-   "end": "2026-11-03T06:30:00.000Z",
-   "status": "sent",
-   "product": "jw08559010001_02105_00001_nrcblong_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       188,
-       189,
-       190,
-       191
-      ],
-      "utc": "2026-11-03T05:30:37.306Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       183,
-       184,
-       185,
-       186
-      ],
-      "utc": "2026-11-03T05:30:36.290Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-03T05:30:37.512Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-03/06": {
-   "start": "2026-11-03T02:30:00.000Z",
-   "end": "2026-11-03T03:30:00.000Z",
-   "status": "sent",
-   "product": "jw08559009001_02109_00001_nrcb1_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       184,
-       185,
-       186,
-       187
-      ],
-      "utc": "2026-11-03T02:30:36.854Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       179,
-       180,
-       181,
-       182
-      ],
-      "utc": "2026-11-03T02:30:35.997Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-03T02:30:37.142Z",
-   "sender": "cloudflare"
-  },
   "2026-11-04/18": {
    "start": "2026-11-04T14:30:00.000Z",
    "end": "2026-11-04T15:30:00.000Z",
@@ -176454,6 +176322,38 @@
    "status": "missed",
    "product": null,
    "note": "no approved paired reserve",
+   "sender": "cloudflare"
+  },
+  "2026-12-19/18": {
+   "start": "2026-12-19T14:30:00.000Z",
+   "end": "2026-12-19T15:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2026-12-19/12": {
+   "start": "2026-12-19T08:30:00.000Z",
+   "end": "2026-12-19T09:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2026-12-19/09": {
+   "start": "2026-12-19T05:30:00.000Z",
+   "end": "2026-12-19T06:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2026-12-19/06": {
+   "start": "2026-12-19T02:30:00.000Z",
+   "end": "2026-12-19T03:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
    "sender": "cloudflare"
   }
  },
