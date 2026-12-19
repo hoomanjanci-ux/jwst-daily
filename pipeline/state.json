@@ -164649,46 +164649,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-18T19:03:29.411890+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-19T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://www.nasa.gov/image-article/space-station-festivities/",
-     "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
-    ],
-    "en": [
-     "https://www.nasa.gov/image-article/space-station-festivities/",
-     "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
-    ],
-    "mode": "fresh (9 unseen)",
-    "errors": {},
-    "quality_held": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/"
-    ]
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-18T19:03:56.110017+00:00"
-  },
-  {
    "started_utc": "2026-12-18T19:06:02.566737+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166128,6 +166088,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-19T08:00:17.567040+00:00"
+  },
+  {
+   "started_utc": "2026-12-19T08:15:30.837683+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 4,
+    "next_window": "2026-12-19T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+     "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-19T08:15:48.911955+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167651,7 +167651,8 @@
    "en": "2026-12-19T02:21:37.065683+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/": {
-   "fa": "2026-12-19T08:15:35.886095+00:00"
+   "fa": "2026-12-19T08:15:35.886095+00:00",
+   "en": "2026-12-19T08:15:35.886095+00:00"
   }
  },
  "news_archive": {
@@ -170470,14 +170471,11 @@
    "en": "2026-12-19"
   },
   "df14bedfd84c1cdc": {
-   "fa": "2026-12-19"
+   "fa": "2026-12-19",
+   "en": "2026-12-19"
   }
  },
  "news_title_recent": [
-  [
-   "697b90f00eb40727",
-   "nasa explores potential commercial servicing for hubble telescope"
-  ],
   [
    "8e04c41f2a9df943",
    "space crops and advanced tech wrap up week following spacewalk"
