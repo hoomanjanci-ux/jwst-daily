@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T03:26:12.407Z",
+ "generated_utc": "2026-12-19T03:44:27.707Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,57 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw06882001001-04101-00003-nrca1-i2d",
+   "product": "jw06882001001_04101_00003_nrca1_i2d.fits",
+   "published_utc": "2026-12-19T03:43:55.913411+00:00",
+   "target": "RXCJ0018+1626",
+   "instrument": "NIRCAM",
+   "detector": "NRCA1",
+   "filter": "F115W",
+   "obs_date": "2026-07-03",
+   "proposal": "6882",
+   "score": 74.71,
+   "quality_score": 82,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw06882001001-04101-00003-nrca4-i2d",
+   "product": "jw06882001001_04101_00003_nrca4_i2d.fits",
+   "published_utc": "2026-12-19T03:43:44.901237+00:00",
+   "target": "RXCJ0018+1626",
+   "instrument": "NIRCAM",
+   "detector": "NRCA4",
+   "filter": "F115W",
+   "obs_date": "2026-07-03",
+   "proposal": "6882",
+   "score": 41.99,
+   "quality_score": 76.87,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw06882001001-04101-00002-nrcb2-i2d",
+   "product": "jw06882001001_04101_00002_nrcb2_i2d.fits",
+   "published_utc": "2026-12-19T03:43:29.206768+00:00",
+   "target": "RXCJ0018+1626",
+   "instrument": "NIRCAM",
+   "detector": "NRCB2",
+   "filter": "F115W",
+   "obs_date": "2026-07-03",
+   "proposal": "6882",
+   "score": 28.41,
+   "quality_score": 68.62,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw12517014001-03102-00003-nrcb1-i2d",
    "product": "jw12517014001_03102_00003_nrcb1_i2d.fits",
@@ -4099,18 +4150,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T15:26:35.000Z"
-  },
-  {
-   "slug": "nasa-1n1f1d8",
-   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "title_fa": "کاوشگر هوشمند جهانی هوایی و زمینی مریخ (MAGGIE)",
-   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-   "summary_fa": "شرکت هوافضای جت Ge-Cheng ZhaCoflow. مفهوم MAGGIE، یک هواپیمای فشرده، بال ثابت، انرژی خورشیدی، برقی، عمودی برخاست/فرود با دهانه بال 14 متر و جرم 153 کیلوگرم، نشان داده شده است که در فاز مطالعه I برای پرواز و فرود در هر مکان علمی و غیرمستقیم در مریخ امکان پذیر است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T15:23:15.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
