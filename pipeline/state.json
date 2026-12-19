@@ -167649,9 +167649,21 @@
   "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/": {
    "fa": "2026-12-19T02:21:37.065683+00:00",
    "en": "2026-12-19T02:21:37.065683+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/": {
+   "fa": "2026-12-19T08:15:35.886095+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/": {
+   "title": "APOD: 19 دسامبر 2026 - سولارگراف پانوراما Pinhole",
+   "summary": "APOD Science APOD APOD: 2026 19 دسامبر –… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز با شرح اصلی پانورامای سوراخ سوراخ شده",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-19T05:05:00+00:00",
+   "ts": "2026-12-19T08:15:35.886095+00:00"
+  },
   "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/": {
    "title": "نوآوری های مرحله اولیه فناوری فضایی مشارکت فناوری Smallsat منتشر شد",
    "summary": "دفتر مرکزی سازمان ملی هوانوردی و فضایی (ناسا) درخواست نوآوری های مرحله اولیه - مشارکت فناوری SmallSat (ESI26-STP) را به عنوان ضمیمه ای به چتر اطلاعیه تحقیقات ناسا (NRA) با عنوان «تحقیقات، توسعه،20،20، توسعه و فناوری فضایی20» منتشر کرده است. (SpaceTech REDDI 2026).",
@@ -168991,15 +169003,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-24T15:05:29+00:00",
-   "ts": "2026-11-25T05:38:50.497244+00:00"
-  },
-  "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/": {
-   "title": "تصویر جدید تلسکوپ هابل از کهکشان NGC 4394 استانداردها را جابجا کرد",
-   "summary": "تصویر تازه‌ای از ناسا توسط تلسکوپ فضایی هابل، کهکشان درخشان NGC 4394 با میلهٔ مشخص و متمایزش را به نمایش گذاشته است. این نگاه جدید، چارچوب شناخت ما از کهکشان‌های میله‌ای را ارتقا می‌بخشد.",
-   "link": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T13:58:28+00:00",
    "ts": "2026-11-25T05:38:50.497244+00:00"
   }
  },
@@ -170465,6 +170468,9 @@
   "e0205fd431488cdd": {
    "fa": "2026-12-19",
    "en": "2026-12-19"
+  },
+  "df14bedfd84c1cdc": {
+   "fa": "2026-12-19"
   }
  },
  "news_title_recent": [
