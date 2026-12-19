@@ -167415,9 +167415,21 @@
   "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/": {
    "fa": "2026-12-18T22:54:20.319011+00:00",
    "en": "2026-12-18T22:54:20.319011+00:00"
+  },
+  "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/": {
+   "fa": "2026-12-19T02:21:37.065683+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/": {
+   "title": "نوآوری های مرحله اولیه فناوری فضایی مشارکت فناوری Smallsat منتشر شد",
+   "summary": "دفتر مرکزی سازمان ملی هوانوردی و فضایی (ناسا) درخواست نوآوری های مرحله اولیه - مشارکت فناوری SmallSat (ESI26-STP) را به عنوان ضمیمه ای به چتر اطلاعیه تحقیقات ناسا (NRA) با عنوان «تحقیقات، توسعه،20،20، توسعه و فناوری فضایی20» منتشر کرده است. (SpaceTech REDDI 2026).",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-18T23:22:21+00:00",
+   "ts": "2026-12-19T02:21:37.065683+00:00"
+  },
   "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/": {
    "title": "ماموریت پشتیبانی شده توسط ناسا برای آزمایش فناوری های پیشرانه برودتی",
    "summary": "پرتاب آتی از نیوزلند محموله ای را با پشتیبانی ناسا حمل خواهد کرد که برای پیشبرد فناوری های پیشران مورد نیاز برای اکتشافات اعماق فضا طراحی شده است. این محموله که به عنوان نمایش پرواز اکسیژن مایع (LOXSAT) شناخته می شود، چندین فناوری مدیریت سیال برودتی یا فوق سرد را در مدار پایین زمین در طی نه ماه آزمایش می کند. توسط Eta Space با همکاری ناسا توسعه یافته است.",
@@ -168758,15 +168770,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-24T13:58:28+00:00",
    "ts": "2026-11-25T05:38:50.497244+00:00"
-  },
-  "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/": {
-   "title": "نجوم‌دوست هستید؟ شکارچی کیلونووا شوید!",
-   "summary": "ستاره‌های نوترونی بقایای فوق‌چگال ستارگان مرده‌اند که هنگام برخورد، вспышک کوتاهی به نام کیلونووا منتشر می‌کنند. این رویدادهای قدرتمند بخش زیادی از طلا و پلاتین کیهان را می‌سازند، اما چون کیلونووا ظرف چند روز محو می‌شود، اخترشناسان باید سریع آن را بیابند.",
-   "link": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-24T19:19:52+00:00",
-   "ts": "2026-11-25T04:37:52.011708+00:00"
   }
  },
  "news_title_fp": {
@@ -170227,6 +170230,9 @@
   "b4be40d82e2b68b4": {
    "fa": "2026-12-18",
    "en": "2026-12-18"
+  },
+  "e0205fd431488cdd": {
+   "fa": "2026-12-19"
   }
  },
  "news_title_recent": [
