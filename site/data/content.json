@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T05:25:17.862Z",
+ "generated_utc": "2026-12-20T05:31:21.010Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw07763068001-02101-00001-nrcb3-i2d",
+   "product": "jw07763068001_02101_00001_nrcb3_i2d.fits",
+   "published_utc": "2026-12-20T05:30:34.853Z",
+   "target": "IC3466",
+   "instrument": "NIRCAM",
+   "detector": "NRCB3",
+   "filter": "F115W",
+   "obs_date": "2026-06-28",
+   "proposal": "7763",
+   "score": 28.46,
+   "quality_score": 70.32,
+   "image": "/img/jw07763068001-02101-00001-nrcb3-i2d.jpg",
+   "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «IC3466»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 2058 × 2058 پیکسل دارد. در نمونهٔ منظم 463,104 پیکسل معتبر، حدود 1.3146 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F115W نزدیک طول موج 1.15 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 88.272 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F115W · تاریخ رصد: 2026-06-28\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/7763\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
+   "text_en": null,
+   "is_mock": false
+  },
   {
    "slug": "jw07763052001-04101-00004-nrca4-i2d",
    "product": "jw07763052001_04101_00004_nrca4_i2d.fits",
@@ -1194,23 +1211,6 @@
    "text_fa": "🔬 <b>تحلیل محاسباتی داده — راز کیهان</b>\n\nاین بار به‌جای حدس‌زدن دربارهٔ ماهیت «NGC4564»، خودِ دادهٔ جیمز وب را اندازه گرفتیم. صفحهٔ علمی این فایل 2058 × 2065 پیکسل دارد. در نمونهٔ منظم 462,972 پیکسل معتبر، حدود 1.3901 درصد پیکسل‌ها از میانهٔ تصویر به‌اندازهٔ پنج برابر پراکندگیِ مقاوم روشن‌ترند. این عدد نشان می‌دهد بخش‌های روشن چه سهمی از نمونه دارند؛ به‌تنهایی تعداد ستاره‌ها، کشف جرم یا میزان روشنایی فیزیکی را تعیین نمی‌کند. فیلتر F115W نزدیک طول موج 1.15 میکرومتر را نمونه‌برداری می‌کند؛ این طول موج در محدودهٔ فروسرخ نزدیک است. اگر آرایه را به چهار ربع تقسیم کنیم، پرجمعیت‌ترین ربع 34.773 درصد پیکسل‌های بالای آستانه را در خود دارد. این تمرکزِ مکانی در آرایه، به‌تنهایی ماهیت یک منبع یا علت فیزیکی آن را مشخص نمی‌کند.\n\nاین روشِ قابل‌تکرار، یک نقطهٔ شروع برای مقایسهٔ داده‌هاست؛ تشخیص ماهیت اجرام به کالیبراسیون و تحلیل علمی بیشتری نیاز دارد.\n\nابزار: NIRCAM · فیلتر: F115W · تاریخ رصد: 2026-06-28\n\n<i>این تحلیل از محاسبهٔ مستقیم فایل FITS ساخته شده است؛ متنِ تولیدشده با مدل هوش مصنوعی یا ادعای کشف تازه نیست.</i>\n\n📡 <b>منبع و روش</b>: <a href=\"https://archive.stsci.edu/proposal-id/7763\">MAST / STScI</a> · median + 5 × (1.4826 × MAD)\n\n———\n🔭 <b><a href=\"https://t.me/RazKeyhan\">راز کیهان</a></b> | رازهای هستی، یک به یک\n🛰 <a href=\"https://t.me/NabzeKeyhan1\">اخبار رسمی: نبض کیهان</a> ✨\n🌐 <a href=\"https://t.me/RazKeyhan\">t.me/RazKeyhan</a>",
    "text_en": null,
    "is_mock": false
-  },
-  {
-   "slug": "jw07763068001-02101-00001-nrcb3-i2d",
-   "product": "jw07763068001_02101_00001_nrcb3_i2d.fits",
-   "published_utc": "2026-12-04T13:35:08.752992+00:00",
-   "target": "IC3466",
-   "instrument": "NIRCAM",
-   "detector": "NRCB3",
-   "filter": "F115W",
-   "obs_date": "2026-06-28",
-   "proposal": "7763",
-   "score": 28.46,
-   "quality_score": 70.32,
-   "image": null,
-   "text_fa": null,
-   "text_en": null,
-   "is_mock": true
   },
   {
    "slug": "jw12525108001-02106-00001-nrcb1-i2d",
@@ -4071,6 +4071,138 @@
  ],
  "news": [
   {
+   "slug": "science-1tkkyuo",
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "title_fa": "APOD: 19 دسامبر 2026 - سولارگراف پانوراما Pinhole",
+   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+   "summary_fa": "APOD Science APOD APOD: 2026 19 دسامبر –… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز با شرح اصلی پانورامای سوراخ سوراخ شده",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-19T05:05:00.000Z"
+  },
+  {
+   "slug": "nasa-1sxm874",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "title_fa": "نوآوری های مرحله اولیه فناوری فضایی مشارکت فناوری Smallsat منتشر شد",
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+   "summary_fa": "دفتر مرکزی سازمان ملی هوانوردی و فضایی (ناسا) درخواست نوآوری های مرحله اولیه - مشارکت فناوری SmallSat (ESI26-STP) را به عنوان ضمیمه ای به چتر اطلاعیه تحقیقات ناسا (NRA) با عنوان «تحقیقات، توسعه،20،20، توسعه و فناوری فضایی20» منتشر کرده است. (SpaceTech REDDI 2026).",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
+   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T23:22:21.000Z"
+  },
+  {
+   "slug": "nasa-p3u1ck",
+   "title": "Volume 4 – Issue 2",
+   "title_fa": null,
+   "summary": "April 1999 | Volume 4 – Issue 2",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T20:47:44.000Z"
+  },
+  {
+   "slug": "nasa-18t1wo1",
+   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "title_fa": "ماموریت پشتیبانی شده توسط ناسا برای آزمایش فناوری های پیشرانه برودتی",
+   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
+   "summary_fa": "پرتاب آتی از نیوزلند محموله ای را با پشتیبانی ناسا حمل خواهد کرد که برای پیشبرد فناوری های پیشران مورد نیاز برای اکتشافات اعماق فضا طراحی شده است. این محموله که به عنوان نمایش پرواز اکسیژن مایع (LOXSAT) شناخته می شود، چندین فناوری مدیریت سیال برودتی یا فوق سرد را در مدار پایین زمین در طی نه ماه آزمایش می کند. توسط Eta Space با همکاری ناسا توسعه یافته است.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
+   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T20:21:49.000Z"
+  },
+  {
+   "slug": "nasa-or4mcu",
+   "title": "Volume 2 – Issue 1",
+   "title_fa": null,
+   "summary": "January 1997 | Volume 2 – Issue 1",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:52:14.000Z"
+  },
+  {
+   "slug": "nasa-10ycqfo",
+   "title": "Volume 2 Issue 1",
+   "title_fa": null,
+   "summary": "January 1997 | Volume 2 – Issue 1",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:44:43.000Z"
+  },
+  {
+   "slug": "nasa-3glwn9",
+   "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
+   "title_fa": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
+   "summary": "Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and continuing to configure spacesuits aboard the International Space Station.",
+   "summary_fa": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:15:39.000Z"
+  },
+  {
+   "slug": "nasa-1w09746",
+   "title": "Space Station Festivities",
+   "title_fa": "جشن ایستگاه فضایی",
+   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+   "summary_fa": "فضانوردان ناسا جسیکا واتکینز و لوک دلانی، فضانورد CSA (آژانس فضایی کانادا)، جاشوا کوتریک، و فضانورد ناسا آنیل منون برای یک پرتره تعطیلات جشن بر روی ماژول وحدت ایستگاه فضایی بین‌المللی در 14 دسامبر 2026 ژست می‌گیرند: اعتبار تصویر ناسا.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T17:10:13.000Z"
+  },
+  {
+   "slug": "science-1x8ih6o",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "title_fa": "سنجاقک ناسا برای کاوشگر تایتان، عنصر به عنصر حرکت می کند",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
+   "summary_fa": "ابزارهای علمی برای سنجاقک ناسا همچنان به آزمایشگاه فیزیک کاربردی جانز هاپکینز (APL) می رسد، جایی که روتور کرافت برای سفر خود به قمر پوشیده از مه زحل، تیتان، مونتاژ می شود. جدیدترین ابزار، طیف سنج پرتو گاما و نوترون سنجاقک (DraGNS) در اواخر نوامبر با فضاپیما ادغام شد. Dragonfly قرار است در ماه جولای به فضا پرتاب شود",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T16:56:28.000Z"
+  },
+  {
+   "slug": "nasa-se718u",
+   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+   "title_fa": "ناسا جوایز جدیدی را برای 11 مفهوم نوآورانه هوافضا اعلام کرد",
+   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+   "summary_fa": "برنامه مفاهیم پیشرفته نوآورانه ناسا (NIAC) 11 برنده جایزه را برای حمایت مستمر از پروژه‌های تحقیقاتی با پتانسیل برای دستیابی به پیشرفت‌هایی انتخاب کرده است، از درمان محافظت در برابر تشعشع برای فضانوردان در مأموریت‌های فضایی عمیق گرفته تا روبات‌های پرتابی که می‌توانند یکی از قمرهای زحل را کاوش کنند. این برنامه چند مرحله ای ایده های مرحله اولیه را تامین می کند که می تواند ماموریت های آینده ناسا را ​​متحول کند",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:42:24.000Z"
+  },
+  {
+   "slug": "nasa-eupaco",
+   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "title_fa": "بازگشت نمونه اتمسفر زهره و ذرات ابر برای اختربیولوژی",
+   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+   "summary_fa": "پیشینه و انگیزه شرکت تحقیقات فناوری کریستوفر کار جورجیا زهره یک آزمایشگاه طبیعی برای شیمی است که در هیچ جای دیگری نمی‌توانیم آن را مطالعه کنیم و ارتباط مستقیمی با اختر زیست‌شناسی و سیارات فراخورشیدی دارد. ابرهای آن تحت سلطه اسید سولفوریک غلیظ هستند، حلالی که ممکن است از آب مایع در اطراف ستارگان خورشید مانند رایج تر باشد، اما هیچ محیط دیگری در منظومه شمسی وجود ندارد.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
+   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-18T15:27:54.000Z"
+  },
+  {
    "slug": "esawebb-zfoa6w",
    "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
    "title_fa": "انتشار علمی: شواهد جمع می‌شوند: وب برخی از اولین ستاره‌هایی را که شکل می‌گیرند، جزئیات می‌دهد",
@@ -4081,6 +4213,66 @@
    "source": "ESA/Webb",
    "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-12-18T13:00:00.000Z"
+  },
+  {
+   "slug": "nasa-21lh8e",
+   "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
+   "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
+   "summary": "Stem cell research and DNA sequencing took precedence aboard the International Space Station on Thursday to protect health on Earth and in space. The Expedition 75 crew members filled the rest of their shift servicing a variety of scientific hardware and configuring spacewalking gear.",
+   "summary_fa": "تحقیقات سلول های بنیادی و تعیین توالی DNA روز پنجشنبه در ایستگاه فضایی بین المللی برای محافظت از سلامت در زمین و فضا اولویت داشت. اعضای خدمه Expedition 75 بقیه شیفت خود را با سرویس انواع سخت افزارهای علمی و پیکربندی تجهیزات پیاده روی فضایی پر کردند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T23:24:11.000Z"
+  },
+  {
+   "slug": "science-1ut3l2m",
+   "title": "NASA Scientist Steve Howell Awarded Bruce Medal",
+   "title_fa": "استیو هاول دانشمند ناسا مدال بروس را دریافت کرد",
+   "summary": "Award: The Astronomical Society of the Pacific’s Catherine Wolfe Bruce Gold Medal is awarded annually to a professional astronomer in recognition of a lifetime of outstanding achievement and contributions to astrophysics research. The Bruce Medal, established in 1898, is one of astronomy’s longest-standing honors for scientific achievement. Awarded to: Dr. Steve B. Howell, senior research […]",
+   "summary_fa": "جایزه: مدال طلای کاترین ولف بروس انجمن نجوم اقیانوس آرام هر سال به یک ستاره شناس حرفه ای به پاس قدردانی از یک عمر دستاورد برجسته و مشارکت در تحقیقات اخترفیزیک اعطا می شود. مدال بروس که در سال 1898 تأسیس شد، یکی از دیرینه ترین افتخارات نجوم برای دستاوردهای علمی است. اعطا شده به: دکتر استیو بی هاول، پژوهشگر ارشد",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/organization-and-staff/Steve_Howell_Kepler.jpg?w=989&h=1280&fit=clip",
+   "link": "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T20:43:48.000Z"
+  },
+  {
+   "slug": "nasa-1qi8l2k",
+   "title": "NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1",
+   "title_fa": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
+   "summary": "NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier than 2:35 p.m. EST Tuesday, Jan. 19, on a United Launch Alliance (ULA) Atlas V rocket from Space Launch Complex-41 […]",
+   "summary_fa": "برنامه مدار پایین زمین ناسا و بوئینگ اولین بخش از بررسی آمادگی پرواز را در 16 دسامبر برای ماموریت Starliner-1 آغاز کردند. پرتاب استارلاینر بوئینگ در یک ماموریت ارزیابی مهندسی اکنون زودتر از ساعت 2:35 بعدازظهر هدف قرار می گیرد. EST سه شنبه، 19 ژانویه، در موشک Atlas V اتحاد پرتاب متحد (ULA) از Space Launch Complex-41",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T17:23:51.000Z"
+  },
+  {
+   "slug": "nasa-c2bx4j",
+   "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
+   "title_fa": "تلسکوپ اشعه ایکس به عملیات پایان می دهد، علم کار خدمه و لباس فضایی",
+   "summary": "An X-ray observatory has completed operations and the Expedition 75 crew is busy studying space biology midweek aboard the International Space Station. The orbital residents also configured spacewalking gear, inspected SpaceX Dragon flight suits, and conducted a fitness test.",
+   "summary_fa": "یک رصدخانه اشعه ایکس عملیات خود را به پایان رسانده است و خدمه Expedition 75 در اواسط هفته در ایستگاه فضایی بین المللی مشغول مطالعه زیست شناسی فضایی هستند. ساکنان مداری همچنین تجهیزات پیاده‌روی فضایی را پیکربندی کردند، لباس‌های پرواز SpaceX Dragon را بررسی کردند و یک تست تناسب اندام انجام دادند.",
+   "image": "https://images-assets.nasa.gov/image/iss072e487911/iss072e487911~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-16T19:46:19.000Z"
+  },
+  {
+   "slug": "science-1e4ajxk",
+   "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+   "title_fa": "ماموریت SkyFall ناسا آزمایش اولیه روتور تونل باد را تکمیل کرد",
+   "summary": "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of engineers and technicians performed critical rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. These […]",
+   "summary_fa": "ماموریت SkyFall ناسا با نشان دادن قابلیت‌های جدید برای اکتشاف هوایی خودمختار در مریخ وارد فاز بعدی توسعه خود شده است. در طول چند هفته در ماه های اکتبر و نوامبر، یک تیم چند نهادی متشکل از مهندسان و تکنسین ها، آزمایش های حیاتی تونل باد روتورکرافت را در داخل تونل دینامیک Transonic در مرکز تحقیقات لانگلی ناسا در همپتون، ویرجینیا انجام دادند. اینها",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/Rotor.png?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-16T19:15:55.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
