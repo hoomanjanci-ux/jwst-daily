@@ -164551,33 +164551,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-19T19:06:10.546076+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 3,
-    "next_window": "2026-12-20T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-19T19:10:18.303150+00:00"
-  },
-  {
    "started_utc": "2026-12-19T19:11:32.726211+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -165988,6 +165961,46 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-20T06:35:12.137673+00:00"
+  },
+  {
+   "started_utc": "2026-12-20T06:38:59.032216+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-20T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": [
+     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+     "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/"
+    ]
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-20T06:39:13.735945+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167515,7 +167528,8 @@
    "en": "2026-12-19T08:15:35.886095+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/": {
-   "fa": "2026-12-20T06:39:03.197003+00:00"
+   "fa": "2026-12-20T06:39:03.197003+00:00",
+   "en": "2026-12-20T06:39:03.197003+00:00"
   }
  },
  "news_archive": {
@@ -170338,14 +170352,11 @@
    "en": "2026-12-19"
   },
   "162b707f949fdc85": {
-   "fa": "2026-12-20"
+   "fa": "2026-12-20",
+   "en": "2026-12-20"
   }
  },
  "news_title_recent": [
-  [
-   "8e04c41f2a9df943",
-   "space crops and advanced tech wrap up week following spacewalk"
-  ],
   [
    "fb0e87c76dc9787f",
    "nasa s james webb space telescope captures eerie cat s head"
