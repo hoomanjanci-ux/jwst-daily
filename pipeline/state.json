@@ -167513,9 +167513,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/": {
    "fa": "2026-12-19T08:15:35.886095+00:00",
    "en": "2026-12-19T08:15:35.886095+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/": {
+   "fa": "2026-12-20T06:39:03.197003+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/": {
+   "title": "APOD: 20 دسامبر 2026 - انقلاب: یک سال غروب های کالیفرنیا",
+   "summary": "APOD Science APOD APOD: 2026 20 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر انقلاب روز: یک سال",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-20T05:05:00+00:00",
+   "ts": "2026-12-20T06:39:03.197003+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/": {
    "title": "APOD: 19 دسامبر 2026 - سولارگراف پانوراما Pinhole",
    "summary": "APOD Science APOD APOD: 2026 19 دسامبر –… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز با شرح اصلی پانورامای سوراخ سوراخ شده",
@@ -168856,15 +168868,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-25T05:05:00+00:00",
    "ts": "2026-11-25T12:29:55.068412+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/": {
-   "title": "خدمه منتظر تحویل روز شکرگزاری هستند زیرا کشتی باری دیگری به راه اندازی نزدیک می شود",
-   "summary": "یک فضاپیمای باری Progress 97 از Roscosmos در حال چرخش به دور زمین است و پس از پرتاب در ساعت 5:17 صبح امروز به وقت شرقی از قزاقستان برای تامین مجدد خدمه Expedition 75 در ایستگاه فضایی بین المللی در راه است. پروگرس 97 که با حدود سه تن غذا، سوخت و آذوقه پر شده است، قرار است در ساعت 7:11 صبح روز شکرگزاری به طور خودکار به ماژول راسوت پست مداری متصل شود.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-24T15:05:29+00:00",
-   "ts": "2026-11-25T05:38:50.497244+00:00"
   }
  },
  "news_title_fp": {
@@ -170333,6 +170336,9 @@
   "df14bedfd84c1cdc": {
    "fa": "2026-12-19",
    "en": "2026-12-19"
+  },
+  "162b707f949fdc85": {
+   "fa": "2026-12-20"
   }
  },
  "news_title_recent": [
