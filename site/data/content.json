@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T05:31:21.010Z",
+ "generated_utc": "2026-12-20T05:55:25.098Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4071,6 +4071,18 @@
  ],
  "news": [
   {
+   "slug": "science-1p5am36",
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-20T05:05:00.000Z"
+  },
+  {
    "slug": "science-1tkkyuo",
    "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
    "title_fa": "APOD: 19 دسامبر 2026 - سولارگراف پانوراما Pinhole",
@@ -4189,18 +4201,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T15:42:24.000Z"
-  },
-  {
-   "slug": "nasa-eupaco",
-   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-   "title_fa": "بازگشت نمونه اتمسفر زهره و ذرات ابر برای اختربیولوژی",
-   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-   "summary_fa": "پیشینه و انگیزه شرکت تحقیقات فناوری کریستوفر کار جورجیا زهره یک آزمایشگاه طبیعی برای شیمی است که در هیچ جای دیگری نمی‌توانیم آن را مطالعه کنیم و ارتباط مستقیمی با اختر زیست‌شناسی و سیارات فراخورشیدی دارد. ابرهای آن تحت سلطه اسید سولفوریک غلیظ هستند، حلالی که ممکن است از آب مایع در اطراف ستارگان خورشید مانند رایج تر باشد، اما هیچ محیط دیگری در منظومه شمسی وجود ندارد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T15:27:54.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
