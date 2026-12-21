@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T11:50:14.327Z",
+ "generated_utc": "2026-12-21T12:10:15.151Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-c4kc",
+   "title": "Dragon Spacecraft Undocks from Station to Switch Ports",
+   "title_fa": null,
+   "summary": "The SpaceX Dragon spacecraft carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov undocked at 6:20 a.m. EST from the forward-facing port of the International Space Station's Harmony module.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-21T11:23:01.000Z"
+  },
+  {
+   "slug": "nasa-eu4kr",
+   "title": "Crew Boards Dragon for Station Port Relocation",
+   "title_fa": null,
+   "summary": "NASA is streaming the relocation of the agency’s SpaceX Crew-13 Dragon spacecraft from the forward port of the International Space Station’s Harmony module to its space-facing port.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/jsc2026e040446/jsc2026e040446~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-21T11:03:11.000Z"
+  },
+  {
    "slug": "science-1m6fzmw",
    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
    "title_fa": "APOD: 21 دسامبر 2026 - NGC 1365: کهکشان مارپیچی بزرگ",
@@ -4221,6 +4245,18 @@
    "date_utc": "2026-12-18T23:22:21.000Z"
   },
   {
+   "slug": "nasa-p3u1ck",
+   "title": "Volume 4 – Issue 2",
+   "title_fa": null,
+   "summary": "April 1999 | Volume 4 – Issue 2",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T20:47:44.000Z"
+  },
+  {
    "slug": "nasa-18t1wo1",
    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
    "title_fa": "ماموریت پشتیبانی شده توسط ناسا برای آزمایش فناوری های پیشرانه برودتی",
@@ -4231,6 +4267,42 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T20:21:49.000Z"
+  },
+  {
+   "slug": "nasa-or4mcu",
+   "title": "Volume 2 – Issue 1",
+   "title_fa": null,
+   "summary": "January 1997 | Volume 2 – Issue 1",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:52:14.000Z"
+  },
+  {
+   "slug": "nasa-10ycqfo",
+   "title": "Volume 2 Issue 1",
+   "title_fa": null,
+   "summary": "January 1997 | Volume 2 – Issue 1",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:44:43.000Z"
+  },
+  {
+   "slug": "nasa-3glwn9",
+   "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
+   "title_fa": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
+   "summary": "Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and continuing to configure spacesuits aboard the International Space Station.",
+   "summary_fa": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:15:39.000Z"
   },
   {
    "slug": "nasa-1w09746",
@@ -4267,6 +4339,42 @@
    "source": "ESA/Webb",
    "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-12-18T13:00:00.000Z"
+  },
+  {
+   "slug": "nasa-21lh8e",
+   "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
+   "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
+   "summary": "Stem cell research and DNA sequencing took precedence aboard the International Space Station on Thursday to protect health on Earth and in space. The Expedition 75 crew members filled the rest of their shift servicing a variety of scientific hardware and configuring spacewalking gear.",
+   "summary_fa": "تحقیقات سلول های بنیادی و تعیین توالی DNA روز پنجشنبه در ایستگاه فضایی بین المللی برای محافظت از سلامت در زمین و فضا اولویت داشت. اعضای خدمه Expedition 75 بقیه شیفت خود را با سرویس انواع سخت افزارهای علمی و پیکربندی تجهیزات پیاده روی فضایی پر کردند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T23:24:11.000Z"
+  },
+  {
+   "slug": "science-1ut3l2m",
+   "title": "NASA Scientist Steve Howell Awarded Bruce Medal",
+   "title_fa": "استیو هاول دانشمند ناسا مدال بروس را دریافت کرد",
+   "summary": "Award: The Astronomical Society of the Pacific’s Catherine Wolfe Bruce Gold Medal is awarded annually to a professional astronomer in recognition of a lifetime of outstanding achievement and contributions to astrophysics research. The Bruce Medal, established in 1898, is one of astronomy’s longest-standing honors for scientific achievement. Awarded to: Dr. Steve B. Howell, senior research […]",
+   "summary_fa": "جایزه: مدال طلای کاترین ولف بروس انجمن نجوم اقیانوس آرام هر سال به یک ستاره شناس حرفه ای به پاس قدردانی از یک عمر دستاورد برجسته و مشارکت در تحقیقات اخترفیزیک اعطا می شود. مدال بروس که در سال 1898 تأسیس شد، یکی از دیرینه ترین افتخارات نجوم برای دستاوردهای علمی است. اعطا شده به: دکتر استیو بی هاول، پژوهشگر ارشد",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/organization-and-staff/Steve_Howell_Kepler.jpg?w=989&h=1280&fit=clip",
+   "link": "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T20:43:48.000Z"
+  },
+  {
+   "slug": "nasa-1qi8l2k",
+   "title": "NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1",
+   "title_fa": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
+   "summary": "NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier than 2:35 p.m. EST Tuesday, Jan. 19, on a United Launch Alliance (ULA) Atlas V rocket from Space Launch Complex-41 […]",
+   "summary_fa": "برنامه مدار پایین زمین ناسا و بوئینگ اولین بخش از بررسی آمادگی پرواز را در 16 دسامبر برای ماموریت Starliner-1 آغاز کردند. پرتاب استارلاینر بوئینگ در یک ماموریت ارزیابی مهندسی اکنون زودتر از ساعت 2:35 بعدازظهر هدف قرار می گیرد. EST سه شنبه، 19 ژانویه، در موشک Atlas V اتحاد پرتاب متحد (ULA) از Space Launch Complex-41",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-17T17:23:51.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
