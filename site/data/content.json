@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T15:35:17.355Z",
+ "generated_utc": "2026-12-21T15:55:13.799Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4172,6 +4172,18 @@
   }
  ],
  "news": [
+  {
+   "slug": "science-prd6gs",
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "title_fa": null,
+   "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-21T15:00:28.000Z"
+  },
   {
    "slug": "nasa-1qi4839",
    "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
