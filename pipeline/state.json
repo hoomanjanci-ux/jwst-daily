@@ -167476,6 +167476,9 @@
   "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/": {
    "fa": "2026-12-21T21:36:48.809153+00:00",
    "en": "2026-12-21T21:36:48.809153+00:00"
+  },
+  "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/": {
+   "fa": "2026-12-21T21:36:48.809153+00:00"
   }
  },
  "news_archive": {
@@ -167486,6 +167489,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-21T21:27:20+00:00",
+   "ts": "2026-12-21T21:36:48.809153+00:00"
+  },
+  "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/": {
+   "title": "ناسا به کنترل ماموریت پایگاه ماه نگاه می کند",
+   "summary": "رهبران ناسا و ژن کرانز، مدیر پرواز آپولو، در مرکز فضایی جانسون گرد هم آمدند تا دیدگاه آژانس را برای کنترل ماموریت پایگاه ماه به اشتراک بگذارند.",
+   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T21:05:16+00:00",
    "ts": "2026-12-21T21:36:48.809153+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/": {
@@ -168819,15 +168831,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-25T16:21:04+00:00",
    "ts": "2026-11-25T22:19:44.932459+00:00"
-  },
-  "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/": {
-   "title": "NASA Eyes نامزدهای منوهای آینده را برش می دهد",
-   "summary": "در حالی که ناسا برای ماموریت های آینده به ماه و مریخ آماده می شود، محققان در حال مطالعه محصولاتی هستند که می توانند غذای تازه، تغذیه و تنوع دور از زمین را برای فضانوردان فراهم کنند. چنین تنوع محصولات می تواند به منوها در اعماق فضا کمک کند، چیزی که در این هفته که ملت روز شکرگزاری را جشن می گیرند، مورد توجه قرار می گیرد. نکات آزمایشی اخیر در مورد توت فرنگی،",
-   "link": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-25T17:53:42+00:00",
-   "ts": "2026-11-25T19:26:43.308323+00:00"
   }
  },
  "news_title_fp": {
@@ -170308,6 +170311,9 @@
   "dc4b7ee2f549d724": {
    "fa": "2026-12-21",
    "en": "2026-12-21"
+  },
+  "baa4bb72130946e8": {
+   "fa": "2026-12-21"
   }
  },
  "news_title_recent": [
