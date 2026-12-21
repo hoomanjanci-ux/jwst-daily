@@ -167474,7 +167474,8 @@
    "en": "2026-12-21T07:58:06.449066+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/": {
-   "fa": "2026-12-21T21:36:48.809153+00:00"
+   "fa": "2026-12-21T21:36:48.809153+00:00",
+   "en": "2026-12-21T21:36:48.809153+00:00"
   }
  },
  "news_archive": {
@@ -170305,7 +170306,8 @@
    "en": "2026-12-21"
   },
   "dc4b7ee2f549d724": {
-   "fa": "2026-12-21"
+   "fa": "2026-12-21",
+   "en": "2026-12-21"
   }
  },
  "news_title_recent": [
@@ -171512,6 +171514,10 @@
   [
    "dc4b7ee2f549d724",
    "nasa moon joy exhibit shares artemis ii with orlando travelers"
+  ],
+  [
+   "baa4bb72130946e8",
+   "nasa looks ahead to moon base mission control"
   ]
  ],
  "combo_seen": {
