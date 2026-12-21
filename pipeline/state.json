@@ -176611,13 +176611,13 @@
   "2026-12-21/06": {
    "start": "2026-12-21T02:30:00.000Z",
    "end": "2026-12-21T03:30:00.000Z",
-   "status": "waiting",
+   "status": "missed",
    "product": null,
    "note": "no approved paired reserve",
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-21T03:06:05.924851+00:00",
+ "paired_prepare_attempt_utc": "2026-12-21T03:46:05.319425+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
