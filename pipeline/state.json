@@ -124204,7 +124204,7 @@
   },
   "jw12525111001_0210g_00001_nrcb1_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "combo": "BD+60 1753|NIRCAM|F150W2",
    "sha256": "32ca4cc138c84edc23c2429928c2ebd3da9acd5a46ac83033dfdf7cc69d7859c",
    "score": 32.63,
@@ -124224,7 +124224,61 @@
    "meta_FILTER": "F150W2",
    "meta_INSTRUME": "NIRCAM",
    "bytes": 829440,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.796,
+      "brightness": 0.3501,
+      "range": 1.0,
+      "roi": 0.3263,
+      "score": 76.07
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 9,
+      "brightest_quadrant_percent": 66.667,
+      "width": 160,
+      "height": 161,
+      "sample_stride": 1,
+      "sample_count": 24410,
+      "finite_fraction": 0.947593,
+      "median": -55.17352485656738,
+      "robust_scatter": 218.38428676986692,
+      "above_5scatter_percent": 0.0369,
+      "p99_above_median_scatter": 2.3,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.796,
+      "brightness": 0.3501,
+      "range": 1.0,
+      "roi": 0.3263,
+      "score": 76.07
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 9,
+      "brightest_quadrant_percent": 66.667,
+      "width": 160,
+      "height": 161,
+      "sample_stride": 1,
+      "sample_count": 24410,
+      "finite_fraction": 0.947593,
+      "median": -55.17352485656738,
+      "robust_scatter": 218.38428676986692,
+      "above_5scatter_percent": 0.0369,
+      "p99_above_median_scatter": 2.3,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-21T14:49:45.428704+00:00"
   },
   "jw12525111001_0210g_00001_nrcb2_i2d.fits": {
    "channels": {},
@@ -176693,7 +176747,7 @@
    "end": "2026-12-21T15:30:00.000Z",
    "status": "waiting",
    "product": null,
-   "note": null,
+   "note": "no approved paired reserve",
    "sender": "cloudflare"
   },
   "2026-12-21/12": {
@@ -176747,7 +176801,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-21T14:26:06.611114+00:00",
+ "paired_prepare_attempt_utc": "2026-12-21T14:46:05.973959+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
