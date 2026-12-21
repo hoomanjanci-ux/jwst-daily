@@ -1,0 +1,60 @@
+{
+ "ts": "2026-12-21T07:45:03.147765+00:00",
+ "product": "jw07763016001_04101_00001_nrca4_rate.fits",
+ "uri": "mast:JWST/product/jw07763016001_04101_00001_nrca4_rate.fits",
+ "proposal": "7763",
+ "meta": {
+  "TELESCOP": "JWST",
+  "INSTRUME": "NIRCAM",
+  "DETECTOR": "NRCA4",
+  "FILTER": "F150W",
+  "PUPIL": "CLEAR",
+  "DATE-OBS": "2026-06-28",
+  "TARGNAME": "NGC4564",
+  "PROGRAM": "07763",
+  "n_hdus": 7
+ },
+ "region": {
+  "x0": 1503,
+  "y0": 111,
+  "x1": 1665,
+  "y1": 273,
+  "fx0": 0.7339,
+  "fy0": 0.0542,
+  "fx1": 0.813,
+  "fy1": 0.1333,
+  "score": 50.78
+ },
+ "score": 52.64,
+ "quality": {
+  "sharp": 1.0,
+  "contrast": 0.8938,
+  "brightness": 0.8867,
+  "range": 1.0,
+  "roi": 0.5264,
+  "score": 89.07
+ },
+ "mock_analysis": {
+  "mock": true,
+  "warning": "MOCK ANALYSIS - not a scientific AI result",
+  "telescope": "JWST",
+  "instrument": "NIRCAM",
+  "detector": "NRCA4",
+  "filter": "F150W",
+  "exptime_s": null,
+  "target": "NGC4564",
+  "obs_date": "2026-06-28",
+  "proposal_id": null,
+  "note": "Vision model runs OUTSIDE this pipeline (owner-provided API). This stub keeps the release path testable."
+ },
+ "prior_refs": [
+  "jw07763016001_04101_00001_nrca4_i2d.fits",
+  "jw07763016001_04101_00001_nrca3_i2d.fits",
+  "jw07763016001_04101_00001_nrcb2_i2d.fits",
+  "jw07763016001_02101_00003_nrca3_i2d.fits",
+  "jw07763016001_02101_00001_nrcb2_i2d.fits"
+ ],
+ "bytes": 83972160,
+ "sha256": "3cb684d8346a38126019e723c8fec3a86b1086f88da779589c8ac7ca1e6c8887",
+ "source": "MAST public data"
+}

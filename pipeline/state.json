@@ -101134,7 +101134,9 @@
   },
   "jw07763052001_04101_00003_nrcalong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "IC3586|NIRCAM|F277W",
+   "sha256": "7bce3f270ef90448563adcc4cd488de7c4830ada3b230fc0a90ce7d06591c09b"
   },
   "jw07763052001_04101_00003_nrca4_i2d.fits": {
    "channels": {},
@@ -129659,11 +129661,51 @@
   },
   "jw07763016001_04101_00003_nrcb2_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "analyzed",
+   "score": 38.26,
+   "analyzed_utc": "2026-12-21T07:44:42.751286+00:00",
+   "analysis": "analyses/2026/12/21/jw07763016001_04101_00003_nrcb2_i2d.fits.json",
+   "cand": {
+    "filename": "jw07763016001_04101_00003_nrcb2_i2d.fits",
+    "size_mb": 113.206,
+    "uri": "mast:JWST/product/jw07763016001_04101_00003_nrcb2_i2d.fits",
+    "proposal": "7763",
+    "obs_id": "jw07763016001_04101_00003_nrcb2",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw07763016001_04101_00003_nrcb2_i2d.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw07763016001_04101_00003_nrcb2_i2d.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw07763016001_04101_00003_nrcb2_i2d.jpg"
+   },
+   "meta_TARGNAME": "NGC4564",
+   "meta_FILTER": "F150W",
+   "meta_INSTRUME": "NIRCAM",
+   "combo": "NGC4564|NIRCAM|F150W",
+   "sha256": "a54b6542af2c8afa55c5060514e4539f10966b23eff909d27dfe9d3e7bbb9329",
+   "bytes": 118704960,
+   "published_utc": null
   },
   "jw07763016001_04101_00001_nrcb1_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "analyzed",
+   "score": 39.38,
+   "analyzed_utc": "2026-12-21T07:44:52.257287+00:00",
+   "analysis": "analyses/2026/12/21/jw07763016001_04101_00001_nrcb1_i2d.fits.json",
+   "cand": {
+    "filename": "jw07763016001_04101_00001_nrcb1_i2d.fits",
+    "size_mb": 112.994,
+    "uri": "mast:JWST/product/jw07763016001_04101_00001_nrcb1_i2d.fits",
+    "proposal": "7763",
+    "obs_id": "jw07763016001_04101_00001_nrcb1",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw07763016001_04101_00001_nrcb1_i2d.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw07763016001_04101_00001_nrcb1_i2d.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw07763016001_04101_00001_nrcb1_i2d.jpg"
+   },
+   "meta_TARGNAME": "NGC4564",
+   "meta_FILTER": "F150W",
+   "meta_INSTRUME": "NIRCAM",
+   "combo": "NGC4564|NIRCAM|F150W",
+   "sha256": "d71439d5ca584b6a563d505321df874d2c2b20fae94579f350128adfac8d42de",
+   "bytes": 118483200,
+   "published_utc": null
   },
   "jw07763016001_04101_00003_nrca2_i2d.fits": {
    "channels": {},
@@ -130023,7 +130065,27 @@
   },
   "jw07763016001_04101_00001_nrca4_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "analyzed",
+   "score": 52.64,
+   "analyzed_utc": "2026-12-21T07:45:03.279265+00:00",
+   "analysis": "analyses/2026/12/21/jw07763016001_04101_00001_nrca4_rate.fits.json",
+   "cand": {
+    "filename": "jw07763016001_04101_00001_nrca4_rate.fits",
+    "size_mb": 80.082,
+    "uri": "mast:JWST/product/jw07763016001_04101_00001_nrca4_rate.fits",
+    "proposal": "7763",
+    "obs_id": "jw07763016001_04101_00001_nrca4",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw07763016001_04101_00001_nrca4_rate.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw07763016001_04101_00001_nrca4_rate.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw07763016001_04101_00001_nrca4_rate.jpg"
+   },
+   "meta_TARGNAME": "NGC4564",
+   "meta_FILTER": "F150W",
+   "meta_INSTRUME": "NIRCAM",
+   "combo": "NGC4564|NIRCAM|F150W",
+   "sha256": "3cb684d8346a38126019e723c8fec3a86b1086f88da779589c8ac7ca1e6c8887",
+   "bytes": 83972160,
+   "published_utc": null
   },
   "jw07763016001_04101_00001_nrca3_rate.fits": {
    "channels": {},
@@ -171635,7 +171697,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-21",
-  "bytes": 356235840
+  "bytes": 797653440
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -176714,7 +176776,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-21T07:26:06.349832+00:00",
+ "paired_prepare_attempt_utc": "2026-12-21T07:41:07.863619+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
