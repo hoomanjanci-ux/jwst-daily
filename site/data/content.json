@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T16:34:56.708Z",
+ "generated_utc": "2026-12-21T16:49:24.406Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-rh9d6n",
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "title_fa": null,
+   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
+   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-21T16:36:57.000Z"
+  },
+  {
    "slug": "science-prd6gs",
    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
    "title_fa": null,
@@ -4351,18 +4363,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T17:10:13.000Z"
-  },
-  {
-   "slug": "science-1x8ih6o",
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "title_fa": "سنجاقک ناسا برای کاوشگر تایتان، عنصر به عنصر حرکت می کند",
-   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-   "summary_fa": "ابزارهای علمی برای سنجاقک ناسا همچنان به آزمایشگاه فیزیک کاربردی جانز هاپکینز (APL) می رسد، جایی که روتور کرافت برای سفر خود به قمر پوشیده از مه زحل، تیتان، مونتاژ می شود. جدیدترین ابزار، طیف سنج پرتو گاما و نوترون سنجاقک (DraGNS) در اواخر نوامبر با فضاپیما ادغام شد. Dragonfly قرار است در ماه جولای به فضا پرتاب شود",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T16:56:28.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
