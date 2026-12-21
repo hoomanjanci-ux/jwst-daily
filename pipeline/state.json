@@ -167568,9 +167568,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/": {
    "fa": "2026-12-20T06:39:03.197003+00:00",
    "en": "2026-12-20T06:39:03.197003+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/": {
+   "fa": "2026-12-21T07:58:06.449066+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/": {
+   "title": "APOD: 21 دسامبر 2026 - NGC 1365: کهکشان مارپیچی بزرگ",
+   "summary": "APOD Science APOD APOD: 2026 دسامبر 21 - NGC… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز NGC 1365:",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T05:05:00+00:00",
+   "ts": "2026-12-21T07:58:06.449066+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/": {
    "title": "APOD: 20 دسامبر 2026 - انقلاب: یک سال غروب های کالیفرنیا",
    "summary": "APOD Science APOD APOD: 2026 20 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر انقلاب روز: یک سال",
@@ -168911,15 +168923,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-25T16:47:29+00:00",
    "ts": "2026-11-25T19:26:43.308323+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/": {
-   "title": "APOD: 25 نوامبر 2026 - SPHEREx در حال دیدن از میان گرد و غبار",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. برای مشاهده این",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-25T05:05:00+00:00",
-   "ts": "2026-11-25T12:29:55.068412+00:00"
   }
  },
  "news_title_fp": {
@@ -170392,6 +170395,9 @@
   "162b707f949fdc85": {
    "fa": "2026-12-20",
    "en": "2026-12-20"
+  },
+  "de528b0b80f0f55a": {
+   "fa": "2026-12-21"
   }
  },
  "news_title_recent": [
