@@ -164563,42 +164563,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-21T02:21:54.077746+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-21T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": [
-     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
-     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
-     "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/"
-    ]
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-21T02:21:57.165422+00:00"
-  },
-  {
    "started_utc": "2026-12-21T02:26:08.097043+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165968,6 +165932,33 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-21T17:10:21.608860+00:00"
+  },
+  {
+   "started_utc": "2026-12-21T17:26:04.873383+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-22T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-21T17:30:11.826284+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
