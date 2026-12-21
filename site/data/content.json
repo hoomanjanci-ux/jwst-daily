@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T20:30:14.004Z",
+ "generated_utc": "2026-12-21T20:50:10.037Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,30 @@
  ],
  "news": [
   {
+   "slug": "science-1yuq3bj",
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "title_fa": null,
+   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-21T20:28:21.000Z"
+  },
+  {
+   "slug": "science-88n684",
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "title_fa": null,
+   "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/creative/calendars/2026/nasa-2026-gallery-thumbnail-english.jpg?w=1024&h=768&fit=clip",
+   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-21T20:25:40.000Z"
+  },
+  {
    "slug": "nasa-n2u52g",
    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
    "title_fa": null,
@@ -4315,18 +4339,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T23:22:21.000Z"
-  },
-  {
-   "slug": "nasa-18t1wo1",
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "title_fa": "ماموریت پشتیبانی شده توسط ناسا برای آزمایش فناوری های پیشرانه برودتی",
-   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-   "summary_fa": "پرتاب آتی از نیوزلند محموله ای را با پشتیبانی ناسا حمل خواهد کرد که برای پیشبرد فناوری های پیشران مورد نیاز برای اکتشافات اعماق فضا طراحی شده است. این محموله که به عنوان نمایش پرواز اکسیژن مایع (LOXSAT) شناخته می شود، چندین فناوری مدیریت سیال برودتی یا فوق سرد را در مدار پایین زمین در طی نه ماه آزمایش می کند. توسط Eta Space با همکاری ناسا توسعه یافته است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T20:21:49.000Z"
   },
   {
    "slug": "nasa-10ycqfo",
