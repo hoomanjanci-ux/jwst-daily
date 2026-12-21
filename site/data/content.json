@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T12:50:17.292Z",
+ "generated_utc": "2026-12-21T12:51:38.994Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4172,18 +4172,6 @@
   }
  ],
  "news": [
-  {
-   "slug": "nasa-1lysk75",
-   "title": "Crew Redocks Dragon Spacecraft to Different Station Port",
-   "title_fa": null,
-   "summary": "At 7:08 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov relocated their SpaceX Dragon spacecraft to the space-facing port of the International Space Station's Harmony module.",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2023/05/iss-12-21-26.png?w=1280",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T12:11:53.000Z"
-  },
   {
    "slug": "nasa-c4kc",
    "title": "Dragon Spacecraft Undocks from Station to Switch Ports",
