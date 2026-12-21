@@ -167472,9 +167472,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/": {
    "fa": "2026-12-21T07:58:06.449066+00:00",
    "en": "2026-12-21T07:58:06.449066+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/": {
+   "fa": "2026-12-21T21:36:48.809153+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/": {
+   "title": "نمایشگاه \"Moon Joy\" ناسا Artemis II را با مسافران Orlando به اشتراک می گذارد",
+   "summary": "بازدیدکنندگان فرودگاه بین‌المللی اورلاندو در فلوریدا می‌توانند ماه را از نگاه فضانوردان آرتمیس دوم در «شادی ماه»، یک نمایشگاه جدید عکاسی ناسا که شامل تصاویر انتخاب شده توسط خدمه و همراه با بازتاب‌های شخصی آن‌ها است، تجربه کنند. رید وایزمن، ویکتور گلاور و کریستینا کخ فضانوردان ناسا به همراه فضانورد CSA (آژانس فضایی کانادا)",
+   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T21:27:20+00:00",
+   "ts": "2026-12-21T21:36:48.809153+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/": {
    "title": "APOD: 21 دسامبر 2026 - NGC 1365: کهکشان مارپیچی بزرگ",
    "summary": "APOD Science APOD APOD: 2026 دسامبر 21 - NGC… فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز NGC 1365:",
@@ -168814,15 +168826,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-25T17:53:42+00:00",
-   "ts": "2026-11-25T19:26:43.308323+00:00"
-  },
-  "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/": {
-   "title": "تحلیل‌گر بودجه ناسا گودارد، مسیر کودکی تا شغلش را در همان مرکز تکمیل کرد",
-   "summary": "آشلی نایت در خانواده‌ای بزرگ شد که گفتگو درباره ناسا دور سفرهٔ شام موضوع همیشگی بود؛ والدینش در مرکز فضایی گودارد ناسا در مریلند کار می‌کردند و حتی پس از بازگشت از محل کار نیز به بحث درباره رویدادهای این آژانس ادامه می‌دادند. او دیالوگ تأثیرگذاری را پس از فاجعه مکعب‌سواری چلنجر به خاطر دارد.",
-   "link": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-25T16:47:29+00:00",
    "ts": "2026-11-25T19:26:43.308323+00:00"
   }
  },
@@ -170300,6 +170303,9 @@
   "de528b0b80f0f55a": {
    "fa": "2026-12-21",
    "en": "2026-12-21"
+  },
+  "dc4b7ee2f549d724": {
+   "fa": "2026-12-21"
   }
  },
  "news_title_recent": [
