@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T11:10:16.256Z",
+ "generated_utc": "2026-12-21T11:30:14.548Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-eu4kr",
+   "title": "Crew Boards Dragon for Station Port Relocation",
+   "title_fa": null,
+   "summary": "NASA is streaming the relocation of the agency’s SpaceX Crew-13 Dragon spacecraft from the forward port of the International Space Station’s Harmony module to its space-facing port.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/jsc2026e040446/jsc2026e040446~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-21T11:03:11.000Z"
+  },
+  {
    "slug": "science-1m6fzmw",
    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
    "title_fa": "APOD: 21 دسامبر 2026 - NGC 1365: کهکشان مارپیچی بزرگ",
@@ -4363,18 +4375,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-16T19:46:19.000Z"
-  },
-  {
-   "slug": "science-1e4ajxk",
-   "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
-   "title_fa": "ماموریت SkyFall ناسا آزمایش اولیه روتور تونل باد را تکمیل کرد",
-   "summary": "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of engineers and technicians performed critical rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. These […]",
-   "summary_fa": "ماموریت SkyFall ناسا با نشان دادن قابلیت‌های جدید برای اکتشاف هوایی خودمختار در مریخ وارد فاز بعدی توسعه خود شده است. در طول چند هفته در ماه های اکتبر و نوامبر، یک تیم چند نهادی متشکل از مهندسان و تکنسین ها، آزمایش های حیاتی تونل باد روتورکرافت را در داخل تونل دینامیک Transonic در مرکز تحقیقات لانگلی ناسا در همپتون، ویرجینیا انجام دادند. اینها",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/Rotor.png?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-16T19:15:55.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
