@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T20:50:10.037Z",
+ "generated_utc": "2026-12-21T21:09:30.325Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4197,6 +4197,18 @@
    "date_utc": "2026-12-21T20:25:40.000Z"
   },
   {
+   "slug": "nasa-9pwli5",
+   "title": "NASA’s Ascent Spacecraft Completes Initial Thruster Tests",
+   "title_fa": null,
+   "summary": "NASA’s APDM (ASCENT Propulsion Dual Mode) spacecraft is officially warming up its engines in low Earth orbit. On Dec. 12, APDM executed the first priming pulses of its chemical thruster. These brief, controlled pulses allow engineers to assess the thruster’s baseline performance and ensure the plumbing and valves are ready for more demanding operations. Then […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/screenshot-16.png",
+   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-21T20:20:18.000Z"
+  },
+  {
    "slug": "nasa-n2u52g",
    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
    "title_fa": null,
@@ -4399,18 +4411,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-17T20:43:48.000Z"
-  },
-  {
-   "slug": "nasa-1qi8l2k",
-   "title": "NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1",
-   "title_fa": "ناسا و برنامه های بوئینگ آمادگی Starliner را در طول بررسی Starliner-1 ارزیابی می کنند",
-   "summary": "NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier than 2:35 p.m. EST Tuesday, Jan. 19, on a United Launch Alliance (ULA) Atlas V rocket from Space Launch Complex-41 […]",
-   "summary_fa": "برنامه مدار پایین زمین ناسا و بوئینگ اولین بخش از بررسی آمادگی پرواز را در 16 دسامبر برای ماموریت Starliner-1 آغاز کردند. پرتاب استارلاینر بوئینگ در یک ماموریت ارزیابی مهندسی اکنون زودتر از ساعت 2:35 بعدازظهر هدف قرار می گیرد. EST سه شنبه، 19 ژانویه، در موشک Atlas V اتحاد پرتاب متحد (ULA) از Space Launch Complex-41",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-17T17:23:51.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
