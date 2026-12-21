@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T05:30:15.196Z",
+ "generated_utc": "2026-12-21T05:50:16.242Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4071,6 +4071,18 @@
  ],
  "news": [
   {
+   "slug": "science-1m6fzmw",
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-21T05:05:00.000Z"
+  },
+  {
    "slug": "science-1p5am36",
    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
    "title_fa": "APOD: 20 دسامبر 2026 - انقلاب: یک سال غروب های کالیفرنیا",
@@ -4189,18 +4201,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-18T16:56:28.000Z"
-  },
-  {
-   "slug": "nasa-se718u",
-   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-   "title_fa": "ناسا جوایز جدیدی را برای 11 مفهوم نوآورانه هوافضا اعلام کرد",
-   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-   "summary_fa": "برنامه مفاهیم پیشرفته نوآورانه ناسا (NIAC) 11 برنده جایزه را برای حمایت مستمر از پروژه‌های تحقیقاتی با پتانسیل برای دستیابی به پیشرفت‌هایی انتخاب کرده است، از درمان محافظت در برابر تشعشع برای فضانوردان در مأموریت‌های فضایی عمیق گرفته تا روبات‌های پرتابی که می‌توانند یکی از قمرهای زحل را کاوش کنند. این برنامه چند مرحله ای ایده های مرحله اولیه را تامین می کند که می تواند ماموریت های آینده ناسا را ​​متحول کند",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-18T15:42:24.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
