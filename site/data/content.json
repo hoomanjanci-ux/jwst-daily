@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T21:50:23.399Z",
+ "generated_utc": "2026-12-21T22:10:19.173Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1t71b5x",
+   "title": "Volume 18 – Issue 4",
+   "title_fa": null,
+   "summary": "October 2014 | Volume 18 – Issue 4",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/21/volume-18-issue-4/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-21T21:31:44.000Z"
+  },
+  {
    "slug": "nasa-2pvutk",
    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
    "title_fa": "نمایشگاه \"Moon Joy\" ناسا Artemis II را با مسافران Orlando به اشتراک می گذارد",
@@ -4411,18 +4423,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-17T23:24:11.000Z"
-  },
-  {
-   "slug": "science-1ut3l2m",
-   "title": "NASA Scientist Steve Howell Awarded Bruce Medal",
-   "title_fa": "استیو هاول دانشمند ناسا مدال بروس را دریافت کرد",
-   "summary": "Award: The Astronomical Society of the Pacific’s Catherine Wolfe Bruce Gold Medal is awarded annually to a professional astronomer in recognition of a lifetime of outstanding achievement and contributions to astrophysics research. The Bruce Medal, established in 1898, is one of astronomy’s longest-standing honors for scientific achievement. Awarded to: Dr. Steve B. Howell, senior research […]",
-   "summary_fa": "جایزه: مدال طلای کاترین ولف بروس انجمن نجوم اقیانوس آرام هر سال به یک ستاره شناس حرفه ای به پاس قدردانی از یک عمر دستاورد برجسته و مشارکت در تحقیقات اخترفیزیک اعطا می شود. مدال بروس که در سال 1898 تأسیس شد، یکی از دیرینه ترین افتخارات نجوم برای دستاوردهای علمی است. اعطا شده به: دکتر استیو بی هاول، پژوهشگر ارشد",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/organization-and-staff/Steve_Howell_Kepler.jpg?w=989&h=1280&fit=clip",
-   "link": "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-17T20:43:48.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
