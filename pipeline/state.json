@@ -167486,7 +167486,8 @@
    "en": "2026-12-21T21:36:48.809153+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/": {
-   "fa": "2026-12-22T01:06:40.601754+00:00"
+   "fa": "2026-12-22T01:06:40.601754+00:00",
+   "en": "2026-12-22T01:06:40.601754+00:00"
   }
  },
  "news_archive": {
@@ -170325,7 +170326,8 @@
    "en": "2026-12-21"
   },
   "a59e7d6748bfdd8c": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
@@ -171532,6 +171534,10 @@
   [
    "a59e7d6748bfdd8c",
    "curiosity blog sols 5104 5110 imaging sedimentological features at valle grande"
+  ],
+  [
+   "9f296f3966e4e169",
+   "nasa awards contracts to expand moon base development"
   ]
  ],
  "combo_seen": {
