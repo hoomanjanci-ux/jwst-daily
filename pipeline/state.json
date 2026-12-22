@@ -167592,6 +167592,9 @@
   "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/": {
    "fa": "2026-12-22T21:42:54.828426+00:00",
    "en": "2026-12-22T21:42:54.828426+00:00"
+  },
+  "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/": {
+   "fa": "2026-12-22T21:42:54.828426+00:00"
   }
  },
  "news_archive": {
@@ -167602,6 +167605,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-22T20:29:55+00:00",
+   "ts": "2026-12-22T21:42:54.828426+00:00"
+  },
+  "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/": {
+   "title": "کرونوگراف رُمان ناسا به هدف اصلی خود رسید",
+   "summary": "ابزار کورونوگراف تلسکوپ فضایی نانسی گریس رومن ناسا از یک نقطه عطف مهم عبور کرد. این ابزار که نور ستارگان دوردست را مهار می‌کند تا سیارات کم‌نور اطراف آنها را آشکار کند، نور یک ستاره را بیش از 10 میلیون برابر مسدود کرد. این میزان از حداقل سطح عملکرد مورد نیاز ناسا فراتر است.",
+   "link": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-22T18:11:58+00:00",
    "ts": "2026-12-22T21:42:54.828426+00:00"
   },
   "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/": {
@@ -168935,15 +168947,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-29T20:16:31+00:00",
    "ts": "2026-11-29T21:51:18.323467+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/": {
-   "title": "موشک Cygnus XL Cargo Craft از بالای موشک فالکون 9 برای تامین مجدد خدمه پرتاب شد",
-   "summary": "ساعت 10:47 صبح به وقت استاندارد شرقی، تقریباً 11,000 پوند تجهیزات تحقیقات علمی و محموله با فضاپیمای Cygnus XL شرکت نورثروپ گرومن در مأموریت خدمات تأمین مجدد تجاری-25 این شرکت یا نورثروپ گرومن CRS-25 به ایستگاه فضایی بین‌المللی پرتاب شد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-29T16:19:16+00:00",
-   "ts": "2026-11-29T17:13:14.421919+00:00"
   }
  },
  "news_title_fp": {
@@ -170492,6 +170495,9 @@
   "9709b3a8c46774cc": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "71096aa422c09166": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
