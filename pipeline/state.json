@@ -167520,7 +167520,8 @@
    "en": "2026-12-22T01:38:57.922555+00:00"
   },
   "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/": {
-   "fa": "2026-12-22T01:48:29.230289+00:00"
+   "fa": "2026-12-22T01:48:29.230289+00:00",
+   "en": "2026-12-22T01:48:29.230289+00:00"
   }
  },
  "news_archive": {
@@ -170375,7 +170376,8 @@
    "en": "2026-12-22"
   },
   "3d7e12e88839a24c": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
@@ -171582,6 +171584,10 @@
   [
    "3d7e12e88839a24c",
    "2026 the year of extraordinary science let s take a look back"
+  ],
+  [
+   "49bdce82c9551389",
+   "nasa s ascent spacecraft completes initial thruster tests"
   ]
  ],
  "combo_seen": {
