@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T22:16:27.855Z",
+ "generated_utc": "2026-12-22T22:23:23.241Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-usggaa",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "title_fa": "ناسا راهپیمایی های فضایی ایالات متحده را برای رفع مشکل حرارتی، جایگزینی ماژول پمپ پوشش می دهد",
+   "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
+   "summary_fa": "پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، ناسا برای بازگرداندن عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی که به تنظیم دما کمک می‌کند، یک سری پیاده‌روی فضایی ایالات متحده را پوشش خواهد داد. اولین پیاده‌روی فضایی قرار است در ساعت 7 صبح روز پنجشنبه 24 دسامبر به وقت شرقی آغاز شود.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-22T21:57:06.000Z"
+  },
+  {
    "slug": "nasa-fjetti",
    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
    "title_fa": "عصر طلایی ناسا: سال تاریخی 2026، از ماه تا مریخ",
@@ -4327,18 +4339,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-21T19:56:24.000Z"
-  },
-  {
-   "slug": "nasa-rh9d6n",
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "title_fa": "تصاویر نهایی ناسا اودیسه از مریخ چشم انداز گودال را نشان می دهد",
-   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-   "summary_fa": "به مدت 25 سال، مدارگرد مریخ اودیسه ناسا در سال 2001، یخ، ترکیب شیمیایی و عناصر سطح سیاره سرخ را نقشه‌برداری کرد و داده‌هایی را ارائه کرد که امروزه دانشمندان هنوز برای یافتن مکان‌های فرود احتمالی از آن استفاده می‌کنند. ماموریت اودیسه در مریخ در 7 دسامبر به پایان رسید، زمانی که مخازن پیشران فضاپیما نشان دادند که تقریباً از مدار خارج شده است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T16:36:57.000Z"
   },
   {
    "slug": "nasa-1qi4839",
