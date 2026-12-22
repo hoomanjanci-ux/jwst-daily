@@ -167542,6 +167542,9 @@
   "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/": {
    "fa": "2026-12-22T03:12:28.867154+00:00",
    "en": "2026-12-22T03:12:28.867154+00:00"
+  },
+  "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/": {
+   "fa": "2026-12-22T03:12:28.867154+00:00"
   }
  },
  "news_archive": {
@@ -167552,6 +167555,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-21T19:56:24+00:00",
+   "ts": "2026-12-22T03:12:28.867154+00:00"
+  },
+  "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/": {
+   "title": "تصاویر نهایی ناسا اودیسه از مریخ چشم انداز گودال را نشان می دهد",
+   "summary": "به مدت 25 سال، مدارگرد مریخ اودیسه ناسا در سال 2001، یخ، ترکیب شیمیایی و عناصر سطح سیاره سرخ را نقشه‌برداری کرد و داده‌هایی را ارائه کرد که امروزه دانشمندان هنوز برای یافتن مکان‌های فرود احتمالی از آن استفاده می‌کنند. ماموریت اودیسه در مریخ در 7 دسامبر به پایان رسید، زمانی که مخازن پیشران فضاپیما نشان دادند که تقریباً از مدار خارج شده است.",
+   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T16:36:57+00:00",
    "ts": "2026-12-22T03:12:28.867154+00:00"
   },
   "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/": {
@@ -168885,15 +168897,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-27T05:05:00+00:00",
    "ts": "2026-11-27T07:54:26.552685+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/": {
-   "title": "فضاپیمای باری «پروگرس» در روز شکرگزاری به ایستگاه متصل می‌شود",
-   "summary": "فضاپیمای Roscosmos Progress 97 در ساعت 7:08 صبح پنجشنبه به شرق شرق به بندر رو به زمین ماژول Rassvet ایستگاه فضایی بین‌المللی لنگر انداخت.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-26T12:19:44+00:00",
-   "ts": "2026-11-26T14:55:11.089998+00:00"
   }
  },
  "news_title_fp": {
@@ -170406,6 +170409,9 @@
   "27367bab223ade00": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "1c78047e4f0fcbed": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
