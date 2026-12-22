@@ -167552,6 +167552,9 @@
   "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/": {
    "fa": "2026-12-22T08:03:24.310281+00:00",
    "en": "2026-12-22T08:03:24.310281+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/": {
+   "fa": "2026-12-22T08:03:24.310281+00:00"
   }
  },
  "news_archive": {
@@ -167562,6 +167565,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-22T05:05:00+00:00",
+   "ts": "2026-12-22T08:03:24.310281+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/": {
+   "title": "داده های هابل ناسا به شکافتن فضای داخلی سیاره کوتوله تخم مرغی شکل کمک می کند",
+   "summary": "Haumea یک تخم مرغ سخت برای شکستن است، اما داده‌های جمع‌آوری‌شده توسط هابل به کشف برخی از طبیعت گیج‌کننده این سیاره کوتوله کمک می‌کند.",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T15:00:28+00:00",
    "ts": "2026-12-22T08:03:24.310281+00:00"
   },
   "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/": {
@@ -168894,15 +168906,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-27T15:01:00+00:00",
-   "ts": "2026-11-27T15:19:33.123799+00:00"
-  },
-  "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/": {
-   "title": "ماموریت NG-25 ناسا برای پرتاب تحقیقات پیشگام در زمینه محصولات فضایی",
-   "summary": "آزمایش‌های ناسا، از جمله اولین سیستم تولید محصولات فضایی در نوع خود، به ایستگاه فضایی بین‌المللی در بیست و پنجمین مأموریت خدمات بازرگانی نورث روپ گرومن برای آژانس سفر خواهند کرد. تحقیقات بخش علوم زیستی و فیزیکی ناسا باعث پیشرفت تحقیقاتی می شود که برای زندگی روی زمین و اکتشافات آینده مفید است و دانش در مورد محصولات فضایی و سلامت انسان را گسترش می دهد. پیشگامانه",
-   "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-27T14:22:00+00:00",
    "ts": "2026-11-27T15:19:33.123799+00:00"
   }
  },
@@ -170424,6 +170427,9 @@
   "14e3354eab092b2e": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "4bc21033ed51f05a": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
