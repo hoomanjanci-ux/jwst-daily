@@ -164571,33 +164571,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-22T09:46:08.227277+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-22T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-22T09:50:26.008722+00:00"
-  },
-  {
    "started_utc": "2026-12-22T10:06:18.871842+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165971,6 +165944,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-22T23:45:16.275100+00:00"
+  },
+  {
+   "started_utc": "2026-12-22T23:46:29.675429+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-23T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {
+     "NASA Blogs": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/blogs/feed/"
+    },
+    "fa": [
+     "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+    ],
+    "en": [
+     "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-22T23:46:44.462574+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167586,7 +167597,8 @@
    "en": "2026-12-22T22:16:14.091318+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/": {
-   "fa": "2026-12-22T23:46:33.691863+00:00"
+   "fa": "2026-12-22T23:46:33.691863+00:00",
+   "en": "2026-12-22T23:46:33.691863+00:00"
   }
  },
  "news_archive": {
@@ -170497,14 +170509,11 @@
    "en": "2026-12-22"
   },
   "319ef0db591ddeb2": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
-  [
-   "49c53be4cb294f03",
-   "hubble reveals cosmic mystery"
-  ],
   [
    "799c36eca97ffd88",
    "nasa space grant students fuel agency s inspiration tour"
