@@ -167594,9 +167594,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/": {
    "fa": "2026-12-22T09:12:44.167903+00:00",
    "en": "2026-12-22T09:12:44.167903+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/": {
+   "fa": "2026-12-22T09:28:10.139769+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/": {
+   "title": "فضاپیمای Dragon از ایستگاه به سوئیچ پورت باز می شود",
+   "summary": "فضاپیمای اسپیس ایکس دراگون حامل فضانوردان ناسا جسیکا واتکینز و لوک دیلینی، جاشوا کوتریک فضانورد CSA (آژانس فضایی کانادا) و سرگئی تتریاتنیکوف فضانورد Roscosmos در ساعت 6:20 صبح به وقت شرق از بندرگاه بین‌المللی هارمون رو به جلو در St.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-21T11:23:01+00:00",
+   "ts": "2026-12-22T09:28:10.139769+00:00"
+  },
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/": {
    "title": "ناسا اولین بالن فصل 2026-2027 قطب جنوب را پرتاب کرد",
    "summary": "اولین پرواز علمی بالن در کمپین بالون طولانی مدت ناسا امسال از قطب جنوب پس از بلند شدن از تأسیسات آژانس واقع در نزدیکی ایستگاه مک‌مردو بنیاد ملی علوم ایالات متحده در فلات یخی راس ساعت 9:50 صبح روز جمعه، 18 دسامبر 19 دسامبر (19 دسامبر 2018) به ارتفاع شناور رسید. EST). بالن",
@@ -168937,15 +168949,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-28T18:16:03+00:00",
    "ts": "2026-11-28T19:10:15.962622+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/": {
-   "title": "APOD: 28 نوامبر 2026 – آناگلیف سایت VIP آپولو 17",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. آپولو 17 VIP",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-28T05:05:00+00:00",
-   "ts": "2026-11-28T08:06:12.616056+00:00"
   }
  },
  "news_title_fp": {
@@ -170478,6 +170481,9 @@
   "7e1e32e848d7cd8c": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "c1a9542dd7890c60": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
