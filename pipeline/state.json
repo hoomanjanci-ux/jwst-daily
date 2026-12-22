@@ -167590,7 +167590,8 @@
    "en": "2026-12-22T16:15:00.623075+00:00"
   },
   "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/": {
-   "fa": "2026-12-22T21:42:54.828426+00:00"
+   "fa": "2026-12-22T21:42:54.828426+00:00",
+   "en": "2026-12-22T21:42:54.828426+00:00"
   }
  },
  "news_archive": {
@@ -170489,7 +170490,8 @@
    "en": "2026-12-22"
   },
   "9709b3a8c46774cc": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
@@ -171696,6 +171698,10 @@
   [
    "9709b3a8c46774cc",
    "nasa s golden age historic 2026 from moon to mars"
+  ],
+  [
+   "71096aa422c09166",
+   "nasa s roman coronagraph achieves key goal"
   ]
  ],
  "combo_seen": {
