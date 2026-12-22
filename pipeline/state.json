@@ -167598,6 +167598,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/": {
    "fa": "2026-12-22T09:28:10.139769+00:00",
    "en": "2026-12-22T09:28:10.139769+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/": {
+   "fa": "2026-12-22T09:28:10.139769+00:00"
   }
  },
  "news_archive": {
@@ -167608,6 +167611,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-21T11:23:01+00:00",
+   "ts": "2026-12-22T09:28:10.139769+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/": {
+   "title": "خدمه سوار اژدها می‌شوند تا ایستگاه فضایی را به محل دیگری منتقل کنند",
+   "summary": "ناسا در حال انتقال فضاپیمای SpaceX Crew-13 Dragon از بندر جلوی ماژول هارمونی ایستگاه فضایی بین‌المللی به بندر رو به فضا است.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-21T11:03:11+00:00",
    "ts": "2026-12-22T09:28:10.139769+00:00"
   },
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/": {
@@ -168941,15 +168953,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-29T05:05:00+00:00",
    "ts": "2026-11-29T08:32:42.324916+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/": {
-   "title": "ناسا با رسیدن به سکوی پرتاب، به سمت پرتاب Northrop Grumman CRS-25 حرکت می‌کند",
-   "summary": "فضاپیمای Cygnus XL شرکت نورثروپ گرومن و موشک فالکون 9 شرکت اسپیس‌اکس روز شنبه به سکوی پرتاب رسیدند تا برای پرواز بعدی تأمین مجدد محموله ناسا به ایستگاه فضایی بین‌المللی آماده شوند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-28T18:16:03+00:00",
-   "ts": "2026-11-28T19:10:15.962622+00:00"
   }
  },
  "news_title_fp": {
@@ -170486,6 +170489,9 @@
   "c1a9542dd7890c60": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "503f33ada2a27ce9": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
