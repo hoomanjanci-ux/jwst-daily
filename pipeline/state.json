@@ -167538,9 +167538,21 @@
   "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/": {
    "fa": "2026-12-22T01:48:29.230289+00:00",
    "en": "2026-12-22T01:48:29.230289+00:00"
+  },
+  "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/": {
+   "fa": "2026-12-22T03:12:28.867154+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/": {
+   "title": "تقویت کننده فوق سنگین اسپیس ایکس به سکوی پرتاب می رود",
+   "summary": "Super Heavy Booster 24 اسپیس ایکس در حین انتقال به مجتمع پرتاب 39A، پنجشنبه، 17 دسامبر 2026، در مرکز فضایی کندی ناسا در فلوریدا دیده می شود. اولین تقویت کننده Super Heavy که به فلوریدا می رسد برای آزمایش پیش از راه اندازی قبل از اولین پرتاب Starship از کندی به صفحه منتقل می شود. سفینه فضایی اسپیس ایکس از ناسا پشتیبانی خواهد کرد",
+   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T19:56:24+00:00",
+   "ts": "2026-12-22T03:12:28.867154+00:00"
+  },
   "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/": {
    "title": "2026: سال علم فوق العاده - بیایید نگاهی به گذشته بیندازیم",
    "summary": "سال 2026 سالی برای علم ناسا بوده است و من هیجان زده هستم که مروری بر بسیاری از نکات برجسته ای که آن را تعریف کرده اند به اشتراک بگذارم. به من بپیوندید تا نگاهی به نقاط عطف تعیین‌کننده سال بیندازیم، اکتشافات پیشگامانه و مأموریت‌های خارق‌العاده‌ای را که مرزهای آنچه بشریت می‌تواند در کیهان به نفع همه به دست آورد را گسترش دهیم.",
@@ -168880,15 +168892,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-26T12:19:44+00:00",
-   "ts": "2026-11-26T14:55:11.089998+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/": {
-   "title": "فضاپیمای باری پروگرس در حال نزدیک شدن به ایستگاه با محموله فضایی",
-   "summary": "در حالی که فضاپیمای باری Roscosmos Progress 97 به ایستگاه فضایی بین‌المللی راه پیدا می‌کند، ناسا در حال پخش برنامه‌های میعادگاه و لنگرگاه است. تماشای آنلاین در: https://www.nasa.gov/live فضاپیمای بدون خلبان همچنان در مسیر قرار دارد تا تقریباً ساعت 7:11 صبح به وقت شرق به طور مستقل به بندر رو به زمین ماژول Rassvet متصل شود. در ساعت 5:17 صبح به وقت شرقی (3:17 بعد از ظهر) پرتاب شد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-26T11:32:37+00:00",
    "ts": "2026-11-26T14:55:11.089998+00:00"
   }
  },
@@ -170398,6 +170401,9 @@
   "49bdce82c9551389": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "27367bab223ade00": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
