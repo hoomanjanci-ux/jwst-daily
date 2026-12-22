@@ -167500,6 +167500,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/": {
    "fa": "2026-12-22T01:38:57.922555+00:00",
    "en": "2026-12-22T01:38:57.922555+00:00"
+  },
+  "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/": {
+   "fa": "2026-12-22T01:38:57.922555+00:00"
   }
  },
  "news_archive": {
@@ -167510,6 +167513,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-22T00:40:13+00:00",
+   "ts": "2026-12-22T01:38:57.922555+00:00"
+  },
+  "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/": {
+   "title": "ناسا نحوه پرواز با فضاپیما را برای چندین دهه با یک مخزن سوخت آموخت",
+   "summary": "LRO عملاً نیاز به شلیک رانشگرهای خود را برای انجام یک مانور حیاتی که قبلاً بیشترین مصرف سوخت فضاپیما را به خود اختصاص می داد، حذف کرده است.",
+   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T20:28:21+00:00",
    "ts": "2026-12-22T01:38:57.922555+00:00"
   },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/": {
@@ -168843,15 +168855,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-25T14:56:54+00:00",
    "ts": "2026-11-26T04:52:04.660977+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/25/crew-works-biomedical-research-day-before-thanksgiving-space-delivery/": {
-   "title": "تیم فضایی پیش از ارسال محمولهٔ تشکرگاه، به پژوهش‌های پزشکی پرداخت",
-   "summary": "فضانوردان ایستگاه بین‌المللی فضایی در روز سه‌شنبه با اسکن سونوگرافی و اندازه‌گیری فشار خون به پژوهش‌های زیستی‌پزشکی پرداختند. مأموریت ششمین گروه این ایستگاه نیز همزمان برای پذیرش محمولهٔ بارِ روز تشکرگاه و محمولهٔ دیگری در اوایل هفتهٔ آینده آماده می‌شود.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/25/crew-works-biomedical-research-day-before-thanksgiving-space-delivery/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-25T16:17:32+00:00",
-   "ts": "2026-11-25T23:49:11.628558+00:00"
   }
  },
  "news_title_fp": {
@@ -170348,6 +170351,9 @@
   "664b48ea04aa89e1": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "04b791141c758c7d": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
