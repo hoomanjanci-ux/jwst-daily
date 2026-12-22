@@ -167576,6 +167576,9 @@
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/": {
    "fa": "2026-12-22T09:12:44.167903+00:00",
    "en": "2026-12-22T09:12:44.167903+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/": {
+   "fa": "2026-12-22T09:12:44.167903+00:00"
   }
  },
  "news_archive": {
@@ -167586,6 +167589,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-21T14:06:48+00:00",
+   "ts": "2026-12-22T09:12:44.167903+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/": {
+   "title": "خدمه فضاپیمای اژدها را به بندر ایستگاه های مختلف منتقل می کند",
+   "summary": "در ساعت 7:08 صبح به وقت شرقی، فضانوردان ناسا جسیکا واتکینز و لوک دلانی، فضانورد CSA (آژانس فضایی کانادا)، جاشوا کوتریک، و فضانورد Roscosmos، سرگئی تتریاتنیکوف، فضاپیمای SpaceX Dragon خود را به ماژول فضایی بین‌المللی هارمون منتقل کردند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-21T12:11:53+00:00",
    "ts": "2026-12-22T09:12:44.167903+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/": {
@@ -168919,15 +168931,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-28T05:05:00+00:00",
    "ts": "2026-11-28T08:06:12.616056+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/": {
-   "title": "ناسا، آماده‌سازی شرکا برای پرتاب باری ایستگاه فضایی یکشنبه",
-   "summary": "ناسا، نورث روپ گرومن و اسپیس ایکس به کار خود برای راه اندازی ماموریت خدمات تامین تجاری بعدی نورتروپ گرومن به ایستگاه فضایی بین المللی برای آژانس ادامه می دهند. تیم مدیریت ماموریت ایستگاه فضایی بین‌المللی روز جمعه برای ادامه آماده‌سازی پرتاب پس از بررسی پیش‌بینی آب‌وهوا و کار رو به جلو، رفت. حمل تقریباً 11000 پوند محموله،",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-27T18:04:14+00:00",
-   "ts": "2026-11-27T19:12:57.452319+00:00"
   }
  },
  "news_title_fp": {
@@ -170456,6 +170459,9 @@
   "c05980c66c020dc5": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "7e1e32e848d7cd8c": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
