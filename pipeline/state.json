@@ -167488,6 +167488,9 @@
   "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/": {
    "fa": "2026-12-22T01:06:40.601754+00:00",
    "en": "2026-12-22T01:06:40.601754+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/": {
+   "fa": "2026-12-22T01:06:40.601754+00:00"
   }
  },
  "news_archive": {
@@ -167498,6 +167501,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-21T23:43:48+00:00",
+   "ts": "2026-12-22T01:06:40.601754+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/": {
+   "title": "ناسا قراردادهایی را برای گسترش توسعه پایگاه ماه منعقد می کند",
+   "summary": "ناسا به Voyager Technologies قراردادی برای تحویل محموله LID-1 ناسا (Lunar Infrastructure Demonstration-1) توسعه یافته توسط Northrop Grumman به منطقه قطب جنوب قمری به عنوان بخشی از فاز اول توسعه پایگاه ماه اعطا کرد. ارزش این قرارداد، شامل دو گزینه، تقریباً 160 میلیون دلار برای ادغام، آزمایش و تحویل LID-1 به سطح ماه است.",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T22:06:50+00:00",
    "ts": "2026-12-22T01:06:40.601754+00:00"
   },
   "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/": {
@@ -168831,15 +168843,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-25T16:00:28+00:00",
    "ts": "2026-11-25T23:49:11.628558+00:00"
-  },
-  "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/": {
-   "title": "ناسا برنامه تأمین‌کنندگان را بهبود می‌بخشد و توافقنامه مربی-شاگرد را اعلام می‌کند",
-   "summary": "نحوه همکاری ناسا با کسب‌وکارهای کوچک در حال تغییر است و در نتیجه، این سازمان در حال تقویت پایگاه صنعتی هوافضای داخلی برای حمایت از مأموریت‌های اکتشافی آینده از طریق برنامه توسعه تأمین‌کنندگان کسب‌وکارهای کوچک است که اخیراً نام آن تغییر کرده است. به عنوان بخشی از این برنامه، ناسا جدیدترین توافق‌نامه مربی-شاگرد خود را اعلام کرد که بین شرکت بوئینگ و GRACE امضا شده است.",
-   "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-25T19:06:56+00:00",
-   "ts": "2026-11-25T22:19:44.932459+00:00"
   }
  },
  "news_title_fp": {
@@ -170328,6 +170331,9 @@
   "a59e7d6748bfdd8c": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "9f296f3966e4e169": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
