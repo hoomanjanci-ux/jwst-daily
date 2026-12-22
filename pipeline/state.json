@@ -167540,7 +167540,8 @@
    "en": "2026-12-22T01:48:29.230289+00:00"
   },
   "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/": {
-   "fa": "2026-12-22T03:12:28.867154+00:00"
+   "fa": "2026-12-22T03:12:28.867154+00:00",
+   "en": "2026-12-22T03:12:28.867154+00:00"
   }
  },
  "news_archive": {
@@ -170403,7 +170404,8 @@
    "en": "2026-12-22"
   },
   "27367bab223ade00": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
@@ -171610,6 +171612,10 @@
   [
    "27367bab223ade00",
    "spacex super heavy booster heads to launch pad"
+  ],
+  [
+   "1c78047e4f0fcbed",
+   "nasa odyssey s final images of mars show cratered landscape"
   ]
  ],
  "combo_seen": {
