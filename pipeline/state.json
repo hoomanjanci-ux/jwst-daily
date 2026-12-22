@@ -176727,7 +176727,7 @@
    "end": "2026-12-22T06:30:00.000Z",
    "status": "waiting",
    "product": null,
-   "note": null,
+   "note": "no approved paired reserve",
    "sender": "cloudflare"
   },
   "2026-12-22/12": {
@@ -176747,7 +176747,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-22T05:11:06.093487+00:00",
+ "paired_prepare_attempt_utc": "2026-12-22T05:31:05.920344+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
