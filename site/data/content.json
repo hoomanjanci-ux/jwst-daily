@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T01:36:06.968Z",
+ "generated_utc": "2026-12-22T01:39:26.229Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4175,9 +4175,9 @@
   {
    "slug": "nasa-106o1vy",
    "title": "NASA Troubleshooting Space Station Thermal System Issue",
-   "title_fa": null,
+   "title_fa": "مشکل سیستم حرارتی ایستگاه فضایی ناسا عیب یابی",
    "summary": "NASA ground teams are assessing an issue with one of the International Space Station’s two external cooling loops, which help regulate temperatures to keep station systems operating. At approximately 8:30 a.m. CST Monday, the affected loop, known as cooling Loop B, unexpectedly shut down. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating norm",
-   "summary_fa": null,
+   "summary_fa": "تیم‌های زمینی ناسا در حال ارزیابی مشکل یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی هستند که به تنظیم دما برای حفظ عملکرد سیستم‌های ایستگاه کمک می‌کند. تقریباً در ساعت 8:30 صبح دوشنبه CST، حلقه آسیب‌دیده، که به عنوان حلقه خنک‌کننده B شناخته می‌شود، به طور غیرمنتظره‌ای خاموش شد. خدمه امن هستند، و ایستگاه در یک پیکربندی عملیاتی پایدار با حلقه خنک کننده دوم، حلقه A، که به طور عادی کار می کند، باقی می ماند.",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
    "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
    "source": "NASA Blogs",
@@ -4235,9 +4235,9 @@
   {
    "slug": "science-1yuq3bj",
    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "title_fa": null,
+   "title_fa": "ناسا نحوه پرواز با فضاپیما را برای چندین دهه با یک مخزن سوخت آموخت",
    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "summary_fa": null,
+   "summary_fa": "LRO عملاً نیاز به شلیک رانشگرهای خود را برای انجام یک مانور حیاتی که قبلاً بیشترین مصرف سوخت فضاپیما را به خود اختصاص می داد، حذف کرده است.",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
    "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
    "source": "NASA",
