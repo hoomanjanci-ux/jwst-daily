@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T20:31:12.396Z",
+ "generated_utc": "2026-12-22T21:24:02.695Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-fjetti",
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "title_fa": null,
+   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg?w=1920",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-22T20:29:55.000Z"
+  },
+  {
+   "slug": "science-15gabgv",
+   "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+   "title_fa": null,
+   "summary": "For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and the first of that data reached NASA’s Deep Space Network on Dec. 19. Voyager 1 stopped […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/images/1_Voyager_artist_concept.jpg?w=2048&h=2048&fit=clip",
+   "link": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-22T20:21:04.000Z"
+  },
+  {
    "slug": "science-1e0lnvd",
    "title": "NASA’s Roman Coronagraph Achieves Key Goal",
    "title_fa": null,
@@ -4317,18 +4341,6 @@
    "date_utc": "2026-12-21T16:36:57.000Z"
   },
   {
-   "slug": "science-prd6gs",
-   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "title_fa": "داده های هابل ناسا به شکافتن فضای داخلی سیاره کوتوله تخم مرغی شکل کمک می کند",
-   "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-   "summary_fa": "Haumea یک تخم مرغ سخت برای شکستن است، اما داده‌های جمع‌آوری‌شده توسط هابل به کشف برخی از طبیعت گیج‌کننده این سیاره کوتوله کمک می‌کند.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T15:00:28.000Z"
-  },
-  {
    "slug": "nasa-1qi4839",
    "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
    "title_fa": "ناسا اولین بالن فصل 2026-2027 قطب جنوب را پرتاب کرد",
@@ -4411,18 +4423,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-17T23:24:11.000Z"
-  },
-  {
-   "slug": "science-1ut3l2m",
-   "title": "NASA Scientist Steve Howell Awarded Bruce Medal",
-   "title_fa": "استیو هاول دانشمند ناسا مدال بروس را دریافت کرد",
-   "summary": "Award: The Astronomical Society of the Pacific’s Catherine Wolfe Bruce Gold Medal is awarded annually to a professional astronomer in recognition of a lifetime of outstanding achievement and contributions to astrophysics research. The Bruce Medal, established in 1898, is one of astronomy’s longest-standing honors for scientific achievement. Awarded to: Dr. Steve B. Howell, senior research […]",
-   "summary_fa": "جایزه: مدال طلای کاترین ولف بروس انجمن نجوم اقیانوس آرام هر سال به یک ستاره شناس حرفه ای به پاس قدردانی از یک عمر دستاورد برجسته و مشارکت در تحقیقات اخترفیزیک اعطا می شود. مدال بروس که در سال 1898 تأسیس شد، یکی از دیرینه ترین افتخارات نجوم برای دستاوردهای علمی است. اعطا شده به: دکتر استیو بی هاول، پژوهشگر ارشد",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/organization-and-staff/Steve_Howell_Kepler.jpg?w=989&h=1280&fit=clip",
-   "link": "https://science.nasa.gov/blogs/honors/2026/12/17/nasa-scientist-steve-howell-awarded-bruce-medal/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-17T20:43:48.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
