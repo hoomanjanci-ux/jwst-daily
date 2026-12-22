@@ -167484,9 +167484,21 @@
   "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/": {
    "fa": "2026-12-21T21:36:48.809153+00:00",
    "en": "2026-12-21T21:36:48.809153+00:00"
+  },
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/": {
+   "fa": "2026-12-22T01:06:40.601754+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/": {
+   "title": "وبلاگ کنجکاوی، Sols 5104-5110: تصویربرداری از ویژگی های رسوب شناسی در \"Valle Grande\"",
+   "summary": "نوشته شده توسط بنجامین توتولو، پروفسور دانشگاه کلگری تاریخ برنامه ریزی زمین: جمعه، 18 دسامبر 2026 این هفته، ما به صعود خود به سمت ویژگی \"Valle Grande\" در تلاش ادامه دار خود برای کشف در دهانه گیل ادامه دادیم. در مریخ زمستان است، بنابراین باید میزان نیروی موجود را در برنامه ریزی خود در نظر بگیریم. با این حال، تیم ما",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-21T23:43:48+00:00",
+   "ts": "2026-12-22T01:06:40.601754+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/": {
    "title": "نمایشگاه \"Moon Joy\" ناسا Artemis II را با مسافران Orlando به اشتراک می گذارد",
    "summary": "بازدیدکنندگان فرودگاه بین‌المللی اورلاندو در فلوریدا می‌توانند ماه را از نگاه فضانوردان آرتمیس دوم در «شادی ماه»، یک نمایشگاه جدید عکاسی ناسا که شامل تصاویر انتخاب شده توسط خدمه و همراه با بازتاب‌های شخصی آن‌ها است، تجربه کنند. رید وایزمن، ویکتور گلاور و کریستینا کخ فضانوردان ناسا به همراه فضانورد CSA (آژانس فضایی کانادا)",
@@ -168826,15 +168838,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-25T19:06:56+00:00",
-   "ts": "2026-11-25T22:19:44.932459+00:00"
-  },
-  "https://www.nasa.gov/image-article/eye-of-the-sahara/": {
-   "title": "چشم صحرای آفریقا",
-   "summary": "ساختار ریچات که به «چشم صحرا» نیز معروف است، از ایستگاه فضایی بین‌المللی در حال گردش در مدار بالای آن در 14 نوامبر 2026 دیده می‌شود. این سازه یک گنبد زمین‌شناسی فرسایش‌یافته با قدمت حدود 100 میلیون سال است که در اثر فعالیت‌های آتشفشانی و بالاآمدگی زمین در کشور موریتانی ایجاد شده است. در این نوع ساختار زمین‌شناسی، سنگ‌ها",
-   "link": "https://www.nasa.gov/image-article/eye-of-the-sahara/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-25T16:21:04+00:00",
    "ts": "2026-11-25T22:19:44.932459+00:00"
   }
  },
@@ -170320,6 +170323,9 @@
   "baa4bb72130946e8": {
    "fa": "2026-12-21",
    "en": "2026-12-21"
+  },
+  "a59e7d6748bfdd8c": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
