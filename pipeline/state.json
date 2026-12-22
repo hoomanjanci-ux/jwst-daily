@@ -167588,9 +167588,21 @@
   "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/": {
    "fa": "2026-12-22T16:15:00.623075+00:00",
    "en": "2026-12-22T16:15:00.623075+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/": {
+   "fa": "2026-12-22T21:42:54.828426+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/": {
+   "title": "عصر طلایی ناسا: سال تاریخی 2026، از ماه تا مریخ",
+   "summary": "سال 2026 برای ناسا سالی تاریخی بود. اعزام فضانوردان به دور ماه برای اولین بار پس از بیش از 50 سال و بازگرداندن ایمن آنها به خانه در مأموریت آرتمیس II تنها آغاز کار بود. امسال ناسا همچنین برنامه‌هایی را برای ساخت اولین پایگاه انسانی در ماه اعلام کرد و تلسکوپ فضایی نسل بعدی خود، نانسی گریس رومن، را پرتاب کرد.",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-22T20:29:55+00:00",
+   "ts": "2026-12-22T21:42:54.828426+00:00"
+  },
   "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/": {
    "title": "فضا در ابر ماژلانی بزرگ",
    "summary": "در این تصویر که توسط تلسکوپ فضایی رومی نانسی گریس ناسا گرفته شده و در دسامبر 2026 منتشر شد، ابر ماژلانی بزرگ (LMC) با ستارگان می درخشد. LMC، کهکشان ماهواره ای راه شیری ما، آنقدر بزرگ و نزدیک است که در یک منطقه آسمانی دو برابر بلندتر و 10 برابر پهنای ماه کامل تر از یک ماه کامل است.",
@@ -168930,15 +168942,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-29T16:19:16+00:00",
-   "ts": "2026-11-29T17:13:14.421919+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/": {
-   "title": "Craft Cargo Cygnus XL برای پرتاب موشک فالکون 9 معکوس شمارش می کند",
-   "summary": "فضاپیمای Cygnus XL نورث روپ گرومن قرار است در ساعت 10:47 صبح به وقت شرقی با موشک فالکون 9 اسپیس ایکس از مجتمع پرتاب فضایی 40 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا پرتاب شود.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-29T15:29:48+00:00",
    "ts": "2026-11-29T17:13:14.421919+00:00"
   }
  },
@@ -170484,6 +170487,9 @@
   "cfd3b9a88377648b": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "9709b3a8c46774cc": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
