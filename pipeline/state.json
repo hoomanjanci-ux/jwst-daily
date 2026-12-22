@@ -167496,9 +167496,21 @@
   "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/": {
    "fa": "2026-12-22T01:06:40.601754+00:00",
    "en": "2026-12-22T01:06:40.601754+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/": {
+   "fa": "2026-12-22T01:38:57.922555+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/": {
+   "title": "مشکل سیستم حرارتی ایستگاه فضایی ناسا عیب یابی",
+   "summary": "تیم‌های زمینی ناسا در حال ارزیابی مشکل یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی هستند که به تنظیم دما برای حفظ عملکرد سیستم‌های ایستگاه کمک می‌کند. تقریباً در ساعت 8:30 صبح دوشنبه CST، حلقه آسیب‌دیده، که به عنوان حلقه خنک‌کننده B شناخته می‌شود، به طور غیرمنتظره‌ای خاموش شد. خدمه امن هستند، و ایستگاه در یک پیکربندی عملیاتی پایدار با حلقه خنک کننده دوم، حلقه A، که به طور عادی کار می کند، باقی می ماند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-22T00:40:13+00:00",
+   "ts": "2026-12-22T01:38:57.922555+00:00"
+  },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/": {
    "title": "وبلاگ کنجکاوی، Sols 5104-5110: تصویربرداری از ویژگی های رسوب شناسی در \"Valle Grande\"",
    "summary": "نوشته شده توسط بنجامین توتولو، پروفسور دانشگاه کلگری تاریخ برنامه ریزی زمین: جمعه، 18 دسامبر 2026 این هفته، ما به صعود خود به سمت ویژگی \"Valle Grande\" در تلاش ادامه دار خود برای کشف در دهانه گیل ادامه دادیم. در مریخ زمستان است، بنابراین باید میزان نیروی موجود را در برنامه ریزی خود در نظر بگیریم. با این حال، تیم ما",
@@ -168838,15 +168850,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-25T16:17:32+00:00",
-   "ts": "2026-11-25T23:49:11.628558+00:00"
-  },
-  "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/": {
-   "title": "کاوشگر یوروپای ناسا در مسیر پرواز به سمت زمین و سپس مشتری",
-   "summary": "کاوشگر یوروپای ناسا پیش از سفر چندساله‌اش به منظومه مشتری، از کنار زمین عبور می‌کند. این مأموریت با بهره‌گیری از نیروی گرانشی زمین، سوخت کمتری مصرف خواهد کرد. کاوشگر پس از رسیدن به مشتری، بررسی می‌کند آیا اقیانوس زیر پوسته یخی قمر یوروپا شرایط لازم برای حیات را دارد یا خیر.",
-   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-25T16:00:28+00:00",
    "ts": "2026-11-25T23:49:11.628558+00:00"
   }
  },
@@ -170340,6 +170343,9 @@
   "9f296f3966e4e169": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "664b48ea04aa89e1": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
