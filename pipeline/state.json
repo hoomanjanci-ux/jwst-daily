@@ -167593,9 +167593,21 @@
   "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/": {
    "fa": "2026-12-22T21:42:54.828426+00:00",
    "en": "2026-12-22T21:42:54.828426+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/": {
+   "fa": "2026-12-22T22:16:14.091318+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/": {
+   "title": "ناسا راهپیمایی های فضایی ایالات متحده را برای رفع مشکل حرارتی، جایگزینی ماژول پمپ پوشش می دهد",
+   "summary": "پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، ناسا برای بازگرداندن عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی که به تنظیم دما کمک می‌کند، یک سری پیاده‌روی فضایی ایالات متحده را پوشش خواهد داد. اولین پیاده‌روی فضایی قرار است در ساعت 7 صبح روز پنجشنبه 24 دسامبر به وقت شرقی آغاز شود.",
+   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-22T21:57:06+00:00",
+   "ts": "2026-12-22T22:16:14.091318+00:00"
+  },
   "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/": {
    "title": "عصر طلایی ناسا: سال تاریخی 2026، از ماه تا مریخ",
    "summary": "سال 2026 برای ناسا سالی تاریخی بود. اعزام فضانوردان به دور ماه برای اولین بار پس از بیش از 50 سال و بازگرداندن ایمن آنها به خانه در مأموریت آرتمیس II تنها آغاز کار بود. امسال ناسا همچنین برنامه‌هایی را برای ساخت اولین پایگاه انسانی در ماه اعلام کرد و تلسکوپ فضایی نسل بعدی خود، نانسی گریس رومن، را پرتاب کرد.",
@@ -168935,15 +168947,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-11-29T20:17:39+00:00",
-   "ts": "2026-11-29T21:51:18.323467+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/": {
-   "title": "Cygnus XL آرایه های خورشیدی را مستقر می کند و زمین را به سمت ایستگاه می چرخاند",
-   "summary": "فضاپیمای Cygnus XL نورث روپ گرومن دو آرایه خورشیدی خود را پس از پرتاب در ساعت 10:47 صبح به وقت شرقی بر روی موشک فالکون 9 اسپیس ایکس از مجتمع پرتاب فضایی 40 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا مستقر کرد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-29T20:16:31+00:00",
    "ts": "2026-11-29T21:51:18.323467+00:00"
   }
  },
@@ -170497,6 +170500,9 @@
   "71096aa422c09166": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "15ffe8fe38636919": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
