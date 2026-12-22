@@ -164571,32 +164571,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-22T02:11:19.122401+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-22T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-22T02:11:22.952976+00:00"
-  },
-  {
    "started_utc": "2026-12-22T02:16:08.191899+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -165977,6 +165951,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-22T16:05:17.561723+00:00"
+  },
+  {
+   "started_utc": "2026-12-22T16:14:57.031737+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-23T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-22T16:15:14.530367+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167576,7 +167586,8 @@
    "en": "2026-12-22T09:28:10.139769+00:00"
   },
   "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/": {
-   "fa": "2026-12-22T16:15:00.623075+00:00"
+   "fa": "2026-12-22T16:15:00.623075+00:00",
+   "en": "2026-12-22T16:15:00.623075+00:00"
   }
  },
  "news_archive": {
@@ -170471,14 +170482,11 @@
    "en": "2026-12-22"
   },
   "cfd3b9a88377648b": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
-  [
-   "7829a3ae6b10248e",
-   "nasa astronaut stem creator connect with students for stem day"
-  ],
   [
    "a6250a8135db8f33",
    "crew keeps up spacewalk preps research and cargo operations"
