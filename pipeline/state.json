@@ -167550,7 +167550,8 @@
    "en": "2026-12-22T03:12:28.867154+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/": {
-   "fa": "2026-12-22T08:03:24.310281+00:00"
+   "fa": "2026-12-22T08:03:24.310281+00:00",
+   "en": "2026-12-22T08:03:24.310281+00:00"
   }
  },
  "news_archive": {
@@ -170421,7 +170422,8 @@
    "en": "2026-12-22"
   },
   "14e3354eab092b2e": {
-   "fa": "2026-12-22"
+   "fa": "2026-12-22",
+   "en": "2026-12-22"
   }
  },
  "news_title_recent": [
@@ -171628,6 +171630,10 @@
   [
    "14e3354eab092b2e",
    "apod 2026 december 22 stars dance and sing with gaia"
+  ],
+  [
+   "4bc21033ed51f05a",
+   "nasa s hubble data helps crack egg shaped dwarf planet s interior"
   ]
  ],
  "combo_seen": {
