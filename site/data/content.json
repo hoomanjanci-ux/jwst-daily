@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T13:30:08.797Z",
+ "generated_utc": "2026-12-22T13:50:13.656Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4173,6 +4173,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1krhlzr",
+   "title": "Volume 20 – Issue 1 & 2",
+   "title_fa": null,
+   "summary": "April 2016 | Volume 20 – Issue 1 & 2",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/odqn.png",
+   "link": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/22/volume-20-issue-1-2/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-22T13:47:23.000Z"
+  },
+  {
    "slug": "science-k2kpzm",
    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
    "title_fa": "APOD: 22 دسامبر 2026 - ستارگان با گایا می رقصند و می خوانند",
@@ -4411,18 +4423,6 @@
    "source": "ESA/Webb",
    "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-12-18T13:00:00.000Z"
-  },
-  {
-   "slug": "nasa-21lh8e",
-   "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
-   "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
-   "summary": "Stem cell research and DNA sequencing took precedence aboard the International Space Station on Thursday to protect health on Earth and in space. The Expedition 75 crew members filled the rest of their shift servicing a variety of scientific hardware and configuring spacewalking gear.",
-   "summary_fa": "تحقیقات سلول های بنیادی و تعیین توالی DNA روز پنجشنبه در ایستگاه فضایی بین المللی برای محافظت از سلامت در زمین و فضا اولویت داشت. اعضای خدمه Expedition 75 بقیه شیفت خود را با سرویس انواع سخت افزارهای علمی و پیکربندی تجهیزات پیاده روی فضایی پر کردند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-17T23:24:11.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
