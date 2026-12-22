@@ -167572,9 +167572,21 @@
   "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/": {
    "fa": "2026-12-22T08:03:24.310281+00:00",
    "en": "2026-12-22T08:03:24.310281+00:00"
+  },
+  "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/": {
+   "fa": "2026-12-22T09:12:44.167903+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/": {
+   "title": "ناسا اولین بالن فصل 2026-2027 قطب جنوب را پرتاب کرد",
+   "summary": "اولین پرواز علمی بالن در کمپین بالون طولانی مدت ناسا امسال از قطب جنوب پس از بلند شدن از تأسیسات آژانس واقع در نزدیکی ایستگاه مک‌مردو بنیاد ملی علوم ایالات متحده در فلات یخی راس ساعت 9:50 صبح روز جمعه، 18 دسامبر 19 دسامبر (19 دسامبر 2018) به ارتفاع شناور رسید. EST). بالن",
+   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-21T14:06:48+00:00",
+   "ts": "2026-12-22T09:12:44.167903+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/": {
    "title": "APOD: 22 دسامبر 2026 - ستارگان با گایا می رقصند و می خوانند",
    "summary": "APOD Science APOD APOD: 2026 22 دسامبر –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویری از روز رقص ستارگان و",
@@ -168915,15 +168927,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-27T18:04:14+00:00",
    "ts": "2026-11-27T19:12:57.452319+00:00"
-  },
-  "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/": {
-   "title": "فضانورد آرتمیس III در داخل موتور آزمایشی RS-25 ایستاد",
-   "summary": "آندرئو داگلاس، فضانورد مأموریت آرتمیس III ناسا، دوشنبه ۱۷ نوامبر ۲۰۲۶ در ساختمان مونتاژ فضاپیما در مرکز فضایی کندی، فلوریدا، داخل مودل آزمایشی موتور RS-25 ایستاد. در مأموریت آرتمیس III، چهار موتور RS-25 مرحلهٔ هستهٔ موشک SLS را به حرکت می‌رسانند تا فضاپیما اورین را به فضا پرتاب کنند.",
-   "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-27T15:01:00+00:00",
-   "ts": "2026-11-27T15:19:33.123799+00:00"
   }
  },
  "news_title_fp": {
@@ -170448,6 +170451,9 @@
   "4bc21033ed51f05a": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "c05980c66c020dc5": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
