@@ -167548,9 +167548,21 @@
   "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/": {
    "fa": "2026-12-22T03:12:28.867154+00:00",
    "en": "2026-12-22T03:12:28.867154+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/": {
+   "fa": "2026-12-22T08:03:24.310281+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/": {
+   "title": "APOD: 22 دسامبر 2026 - ستارگان با گایا می رقصند و می خوانند",
+   "summary": "APOD Science APOD APOD: 2026 22 دسامبر –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویری از روز رقص ستارگان و",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-22T05:05:00+00:00",
+   "ts": "2026-12-22T08:03:24.310281+00:00"
+  },
   "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/": {
    "title": "تقویت کننده فوق سنگین اسپیس ایکس به سکوی پرتاب می رود",
    "summary": "Super Heavy Booster 24 اسپیس ایکس در حین انتقال به مجتمع پرتاب 39A، پنجشنبه، 17 دسامبر 2026، در مرکز فضایی کندی ناسا در فلوریدا دیده می شود. اولین تقویت کننده Super Heavy که به فلوریدا می رسد برای آزمایش پیش از راه اندازی قبل از اولین پرتاب Starship از کندی به صفحه منتقل می شود. سفینه فضایی اسپیس ایکس از ناسا پشتیبانی خواهد کرد",
@@ -168891,15 +168903,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-27T14:22:00+00:00",
    "ts": "2026-11-27T15:19:33.123799+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/": {
-   "title": "APOD: 2026 27 نوامبر - تماشاگران ماه",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. ناظران ماه",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-27T05:05:00+00:00",
-   "ts": "2026-11-27T07:54:26.552685+00:00"
   }
  },
  "news_title_fp": {
@@ -170416,6 +170419,9 @@
   "1c78047e4f0fcbed": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "14e3354eab092b2e": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
