@@ -167522,6 +167522,9 @@
   "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/": {
    "fa": "2026-12-22T01:48:29.230289+00:00",
    "en": "2026-12-22T01:48:29.230289+00:00"
+  },
+  "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/": {
+   "fa": "2026-12-22T01:48:29.230289+00:00"
   }
  },
  "news_archive": {
@@ -167532,6 +167535,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-21T20:25:40+00:00",
+   "ts": "2026-12-22T01:48:29.230289+00:00"
+  },
+  "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/": {
+   "title": "فضاپیمای صعود ناسا آزمایشات اولیه رانشگر را تکمیل کرد",
+   "summary": "فضاپیمای APDM (ASCENT Propulsion Dual Mode) ناسا به طور رسمی موتورهای خود را در مدار پایین زمین گرم می کند. در 12 دسامبر، APDM اولین پالس های پرایمینگ رانشگر شیمیایی خود را اجرا کرد. این پالس‌های کوتاه و کنترل‌شده به مهندسان این امکان را می‌دهد تا عملکرد پایه رانشگر را ارزیابی کنند و اطمینان حاصل کنند که لوله‌کشی و شیرها برای عملیات سخت‌تر آماده هستند. سپس",
+   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-21T20:20:18+00:00",
    "ts": "2026-12-22T01:48:29.230289+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/": {
@@ -168865,15 +168877,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-11-26T11:32:37+00:00",
    "ts": "2026-11-26T14:55:11.089998+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/": {
-   "title": "APOD: 2026، 26 نوامبر - چشم در آسمان: راه شیری بر فراز لنچویس",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. چشم در",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-26T05:05:00+00:00",
-   "ts": "2026-11-26T10:00:11.624720+00:00"
   }
  },
  "news_title_fp": {
@@ -170378,6 +170381,9 @@
   "3d7e12e88839a24c": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "49bdce82c9551389": {
+   "fa": "2026-12-22"
   }
  },
  "news_title_recent": [
