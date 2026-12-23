@@ -167743,7 +167743,8 @@
    "fa": "2026-12-23T17:59:02.184700+00:00"
   },
   "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": {
-   "fa": "2026-12-23T18:09:28.850379+00:00"
+   "fa": "2026-12-23T18:09:28.850379+00:00",
+   "en": "2026-12-23T18:09:28.850379+00:00"
   }
  },
  "news_archive": {
@@ -170673,7 +170674,8 @@
    "fa": "2026-12-23"
   },
   "80d2ec2e885ed578": {
-   "fa": "2026-12-23"
+   "fa": "2026-12-23",
+   "en": "2026-12-23"
   }
  },
  "news_title_recent": [
@@ -171880,6 +171882,10 @@
   [
    "80d2ec2e885ed578",
    "nasa s curiosity mars rover becomes longest operating surface mission"
+  ],
+  [
+   "2f6ccb677faf323b",
+   "christmas in low earth orbit"
   ]
  ],
  "combo_seen": {
