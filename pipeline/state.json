@@ -164708,38 +164708,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-23T02:38:02.396618+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-23/06",
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 0,
-    "next_window": "2026-12-23T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-23T02:38:06.251469+00:00"
-  },
-  {
    "started_utc": "2026-12-23T02:51:05.871333+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166102,6 +166070,45 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-23T17:45:12.321125+00:00"
+  },
+  {
+   "started_utc": "2026-12-23T17:58:57.918884+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-24T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+     "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/"
+    ],
+    "mode": "fresh (4 unseen)",
+    "errors": {
+     "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-:en": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-23T17:59:26.310094+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -170664,14 +170671,6 @@
   }
  },
  "news_title_recent": [
-  [
-   "733b3942a0eee585",
-   "nasa shares plans to accelerate artemis return to moon"
-  ],
-  [
-   "13ba21eafe0756dc",
-   "nasa announces ka band satellite relay awards for space communications"
-  ],
   [
    "b2ec08d16eded822",
    "nasa navigation experiment shows promise for planetary landings"
