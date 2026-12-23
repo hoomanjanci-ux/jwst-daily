@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T16:25:18.979Z",
+ "generated_utc": "2026-12-23T16:45:10.871Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4275,6 +4275,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1mliae0",
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "title_fa": null,
+   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-23T16:02:41.000Z"
+  },
+  {
    "slug": "nasa-1315t02",
    "title": "Christmas in Low Earth Orbit",
    "title_fa": null,
@@ -4429,18 +4441,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-21T22:06:50.000Z"
-  },
-  {
-   "slug": "nasa-2pvutk",
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "title_fa": "نمایشگاه \"Moon Joy\" ناسا Artemis II را با مسافران Orlando به اشتراک می گذارد",
-   "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-   "summary_fa": "بازدیدکنندگان فرودگاه بین‌المللی اورلاندو در فلوریدا می‌توانند ماه را از نگاه فضانوردان آرتمیس دوم در «شادی ماه»، یک نمایشگاه جدید عکاسی ناسا که شامل تصاویر انتخاب شده توسط خدمه و همراه با بازتاب‌های شخصی آن‌ها است، تجربه کنند. رید وایزمن، ویکتور گلاور و کریستینا کخ فضانوردان ناسا به همراه فضانورد CSA (آژانس فضایی کانادا)",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
-   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T21:27:20.000Z"
   },
   {
    "slug": "nasa-9pwli5",
