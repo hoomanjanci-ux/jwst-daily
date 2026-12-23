@@ -164680,6 +164680,24 @@
   "jw10790142001_03201_00003_nrcb4_rate.fits": {
    "channels": {},
    "status": "legacy_v01"
+  },
+  "jw10790148001_03201_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrcalong_rate.fits": {
+   "channels": {}
   }
  },
  "runs": [
@@ -176930,7 +176948,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-23T12:26:05.279210+00:00",
+ "paired_prepare_attempt_utc": "2026-12-23T12:46:08.021526+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
