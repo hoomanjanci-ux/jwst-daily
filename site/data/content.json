@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T17:59:29.513Z",
+ "generated_utc": "2026-12-23T18:04:50.493Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4275,18 +4275,6 @@
  ],
  "news": [
   {
-   "slug": "nasa-1blbl5j",
-   "title": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
-   "title_fa": "خدمه اکسپدیشن ۷۵ برای پیاده روی فضایی شب کریسمس آماده می شوند",
-   "summary": "Expedition 75 is preparing for a pair of spacewalks to replace a failed external pump module that circulates ammonia to cool International Space Station systems. The first spacewalk will see two astronauts exit the orbital outpost on Christmas Eve for the thermal maintenance job in the vacuum of space. Flight engineers Anil Menon of NASA […]",
-   "summary_fa": "اکسپدیشن 75 در حال آماده شدن برای یک جفت پیاده روی فضایی برای جایگزینی یک ماژول پمپ خارجی شکست خورده است که آمونیاک را برای خنک کردن سیستم های ایستگاه فضایی بین المللی به گردش در می آورد. اولین راهپیمایی فضایی شاهد خروج دو فضانورد از پاسگاه مداری در شب کریسمس برای انجام تعمیرات حرارتی در خلاء فضا خواهد بود. مهندسان پرواز آنیل منون از ناسا",
-   "image": "https://images-assets.nasa.gov/image/iss075e0311075/iss075e0311075~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-23T17:35:11.000Z"
-  },
-  {
    "slug": "nasa-kfhsrv",
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
    "title_fa": "هواپیماهای بدون سرنشین ماه ناسا در حال شکل گیری در JPL",
@@ -4513,6 +4501,18 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-21T11:03:11.000Z"
+  },
+  {
+   "slug": "nasa-3glwn9",
+   "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
+   "title_fa": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
+   "summary": "Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and continuing to configure spacesuits aboard the International Space Station.",
+   "summary_fa": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-18T19:15:39.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
