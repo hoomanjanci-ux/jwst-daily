@@ -164708,38 +164708,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-23T02:56:27.091441+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-23/06",
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 0,
-    "next_window": "2026-12-23T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-23T02:56:30.667305+00:00"
-  },
-  {
    "started_utc": "2026-12-23T03:11:15.441090+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166109,6 +166077,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-23T18:04:48.019613+00:00"
+  },
+  {
+   "started_utc": "2026-12-23T18:09:24.972467+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-24T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+    ],
+    "en": [
+     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-23T18:09:50.030922+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167747,7 +167753,8 @@
    "en": "2026-12-23T18:09:28.850379+00:00"
   },
   "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/": {
-   "fa": "2026-12-23T18:09:28.850379+00:00"
+   "fa": "2026-12-23T18:09:28.850379+00:00",
+   "en": "2026-12-23T18:09:28.850379+00:00"
   }
  },
  "news_archive": {
@@ -170681,18 +170688,11 @@
    "en": "2026-12-23"
   },
   "2f6ccb677faf323b": {
-   "fa": "2026-12-23"
+   "fa": "2026-12-23",
+   "en": "2026-12-23"
   }
  },
  "news_title_recent": [
-  [
-   "b2ec08d16eded822",
-   "nasa navigation experiment shows promise for planetary landings"
-  ],
-  [
-   "27469d594bda95d0",
-   "nasa announces x 70 experimental aircraft to advance flight research"
-  ],
   [
    "b6e93ccac3598d81",
    "apod 2026 november 5 enceladus in silhouette"
