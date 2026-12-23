@@ -4598,7 +4598,8 @@
    "message_id": 441
   },
   "en": {
-   "status": "sending"
+   "status": "unverified",
+   "error_type": "ConnectionError"
   }
  }
 }
