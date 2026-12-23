@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T01:45:15.112Z",
+ "generated_utc": "2026-12-23T01:49:15.315Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4260,30 +4260,6 @@
    "date_utc": "2026-12-22T20:29:55.000Z"
   },
   {
-   "slug": "science-15gabgv",
-   "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
-   "title_fa": null,
-   "summary": "For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and the first of that data reached NASA’s Deep Space Network on Dec. 19. Voyager 1 stopped […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/images/1_Voyager_artist_concept.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-22T20:21:04.000Z"
-  },
-  {
-   "slug": "science-1e0lnvd",
-   "title": "NASA’s Roman Coronagraph Achieves Key Goal",
-   "title_fa": "کرونوگراف رُمان ناسا به هدف اصلی خود رسید",
-   "summary": "The Coronagraph Instrument on NASA’s Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor of more than 10 million. This surpasses the minimum level of achievement required by the agency […]",
-   "summary_fa": "ابزار کورونوگراف تلسکوپ فضایی نانسی گریس رومن ناسا از یک نقطه عطف مهم عبور کرد. این ابزار که نور ستارگان دوردست را مهار می‌کند تا سیارات کم‌نور اطراف آنها را آشکار کند، نور یک ستاره را بیش از 10 میلیون برابر مسدود کرد. این میزان از حداقل سطح عملکرد مورد نیاز ناسا فراتر است.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/web-images/1-main-image.jpg?w=2048&h=1368&fit=clip",
-   "link": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-22T18:11:58.000Z"
-  },
-  {
    "slug": "nasa-bxqg42",
    "title": "Space Out in the Large Magellanic Cloud",
    "title_fa": "فضا در ابر ماژلانی بزرگ",
@@ -4306,18 +4282,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-22T05:05:00.000Z"
-  },
-  {
-   "slug": "nasa-106o1vy",
-   "title": "NASA Troubleshooting Space Station Thermal System Issue",
-   "title_fa": "مشکل سیستم حرارتی ایستگاه فضایی ناسا عیب یابی",
-   "summary": "NASA ground teams are assessing an issue with one of the International Space Station’s two external cooling loops, which help regulate temperatures to keep station systems operating. At approximately 8:30 a.m. CST Monday, the affected loop, known as cooling Loop B, unexpectedly shut down. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating norm",
-   "summary_fa": "تیم‌های زمینی ناسا در حال ارزیابی مشکل یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی هستند که به تنظیم دما برای حفظ عملکرد سیستم‌های ایستگاه کمک می‌کند. تقریباً در ساعت 8:30 صبح دوشنبه CST، حلقه آسیب‌دیده، که به عنوان حلقه خنک‌کننده B شناخته می‌شود، به طور غیرمنتظره‌ای خاموش شد. خدمه امن هستند، و ایستگاه در یک پیکربندی عملیاتی پایدار با حلقه خنک کننده دوم، حلقه A، که به طور عادی کار می کند، باقی می ماند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-22T00:40:13.000Z"
   },
   {
    "slug": "science-u0r0w3",
@@ -4380,78 +4344,6 @@
    "date_utc": "2026-12-21T20:28:21.000Z"
   },
   {
-   "slug": "nasa-9pwli5",
-   "title": "NASA’s Ascent Spacecraft Completes Initial Thruster Tests",
-   "title_fa": "فضاپیمای صعود ناسا آزمایشات اولیه رانشگر را تکمیل کرد",
-   "summary": "NASA’s APDM (ASCENT Propulsion Dual Mode) spacecraft is officially warming up its engines in low Earth orbit. On Dec. 12, APDM executed the first priming pulses of its chemical thruster. These brief, controlled pulses allow engineers to assess the thruster’s baseline performance and ensure the plumbing and valves are ready for more demanding operations. Then […]",
-   "summary_fa": "فضاپیمای APDM (ASCENT Propulsion Dual Mode) ناسا به طور رسمی موتورهای خود را در مدار پایین زمین گرم می کند. در 12 دسامبر، APDM اولین پالس های پرایمینگ رانشگر شیمیایی خود را اجرا کرد. این پالس‌های کوتاه و کنترل‌شده به مهندسان این امکان را می‌دهد تا عملکرد پایه رانشگر را ارزیابی کنند و اطمینان حاصل کنند که لوله‌کشی و شیرها برای عملیات سخت‌تر آماده هستند. سپس",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/screenshot-16.png",
-   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T20:20:18.000Z"
-  },
-  {
-   "slug": "nasa-1qi4839",
-   "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
-   "title_fa": "ناسا اولین بالن فصل 2026-2027 قطب جنوب را پرتاب کرد",
-   "summary": "The first scientific balloon flight of this year’s NASA Long-Duration Balloon campaign from Antarctica reached its float altitude after lifting off from the agency’s facility located near the U.S. National Science Foundation’s McMurdo Station on the Ross Ice Shelf at 9:50 a.m. on Saturday, Dec. 19 NZDT (3:50 p.m. Friday, Dec. 18 EST). The balloon […]",
-   "summary_fa": "اولین پرواز علمی بالن در کمپین بالون طولانی مدت ناسا امسال از قطب جنوب پس از بلند شدن از تأسیسات آژانس واقع در نزدیکی ایستگاه مک‌مردو بنیاد ملی علوم ایالات متحده در فلات یخی راس ساعت 9:50 صبح روز جمعه، 18 دسامبر 19 دسامبر (19 دسامبر 2018) به ارتفاع شناور رسید. EST). بالن",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hrk01034.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T14:06:48.000Z"
-  },
-  {
-   "slug": "nasa-1lysk75",
-   "title": "Crew Redocks Dragon Spacecraft to Different Station Port",
-   "title_fa": "خدمه فضاپیمای اژدها را به بندر ایستگاه های مختلف منتقل می کند",
-   "summary": "At 7:08 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov relocated their SpaceX Dragon spacecraft to the space-facing port of the International Space Station's Harmony module.",
-   "summary_fa": "در ساعت 7:08 صبح به وقت شرقی، فضانوردان ناسا جسیکا واتکینز و لوک دلانی، فضانورد CSA (آژانس فضایی کانادا)، جاشوا کوتریک، و فضانورد Roscosmos، سرگئی تتریاتنیکوف، فضاپیمای SpaceX Dragon خود را به ماژول فضایی بین‌المللی هارمون منتقل کردند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2023/05/iss-12-21-26.png?w=1280",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T12:11:53.000Z"
-  },
-  {
-   "slug": "nasa-c4kc",
-   "title": "Dragon Spacecraft Undocks from Station to Switch Ports",
-   "title_fa": "فضاپیمای Dragon از ایستگاه به سوئیچ پورت باز می شود",
-   "summary": "The SpaceX Dragon spacecraft carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov undocked at 6:20 a.m. EST from the forward-facing port of the International Space Station's Harmony module.",
-   "summary_fa": "فضاپیمای اسپیس ایکس دراگون حامل فضانوردان ناسا جسیکا واتکینز و لوک دیلینی، جاشوا کوتریک فضانورد CSA (آژانس فضایی کانادا) و سرگئی تتریاتنیکوف فضانورد Roscosmos در ساعت 6:20 صبح به وقت شرق از بندرگاه بین‌المللی هارمون رو به جلو در St.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T11:23:01.000Z"
-  },
-  {
-   "slug": "nasa-eu4kr",
-   "title": "Crew Boards Dragon for Station Port Relocation",
-   "title_fa": "خدمه سوار اژدها می‌شوند تا ایستگاه فضایی را به محل دیگری منتقل کنند",
-   "summary": "NASA is streaming the relocation of the agency’s SpaceX Crew-13 Dragon spacecraft from the forward port of the International Space Station’s Harmony module to its space-facing port.",
-   "summary_fa": "ناسا در حال انتقال فضاپیمای SpaceX Crew-13 Dragon از بندر جلوی ماژول هارمونی ایستگاه فضایی بین‌المللی به بندر رو به فضا است.",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e040446/jsc2026e040446~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T11:03:11.000Z"
-  },
-  {
-   "slug": "nasa-3glwn9",
-   "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
-   "title_fa": "بیوتکنولوژی، لباس‌های فضایی و آماده‌سازی‌های دراگون، هفته کاری را به پایان می‌رسانند",
-   "summary": "Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and continuing to configure spacesuits aboard the International Space Station.",
-   "summary_fa": "اکسپدیشن 75 هفته خود را با تکمیل بیوتکنولوژی برای سنتز پروتئین ها، تصویربرداری از سلول های زنده کلیه و آزمایش پزشکی در معرض تشعشع به پایان رساند. ساکنان مدار نیز برای جابجایی سفینه فضایی هفته آینده آماده می شوند و به پیکربندی لباس های فضایی در ایستگاه فضایی بین المللی ادامه می دهند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-18T19:15:39.000Z"
-  },
-  {
    "slug": "esawebb-zfoa6w",
    "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
    "title_fa": "انتشار علمی: شواهد جمع می‌شوند: وب برخی از اولین ستاره‌هایی را که شکل می‌گیرند، جزئیات می‌دهد",
@@ -4462,18 +4354,6 @@
    "source": "ESA/Webb",
    "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-12-18T13:00:00.000Z"
-  },
-  {
-   "slug": "nasa-21lh8e",
-   "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
-   "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
-   "summary": "Stem cell research and DNA sequencing took precedence aboard the International Space Station on Thursday to protect health on Earth and in space. The Expedition 75 crew members filled the rest of their shift servicing a variety of scientific hardware and configuring spacewalking gear.",
-   "summary_fa": "تحقیقات سلول های بنیادی و تعیین توالی DNA روز پنجشنبه در ایستگاه فضایی بین المللی برای محافظت از سلامت در زمین و فضا اولویت داشت. اعضای خدمه Expedition 75 بقیه شیفت خود را با سرویس انواع سخت افزارهای علمی و پیکربندی تجهیزات پیاده روی فضایی پر کردند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-17T23:24:11.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
