@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T19:44:56.685Z",
+ "generated_utc": "2026-12-23T19:52:36.354Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4275,6 +4275,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1h3vsgx",
+   "title": "NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
+   "title_fa": "ناسا آماده سازی آزمایش موشک آرتمیس III، ساخت فضاپیما را ارتقا می دهد",
+   "summary": "Preparations continue at NASA’s Kennedy Space Center in Florida, where teams are readying the SLS (Space Launch System) rocket and twin solid rocket boosters for rollout from the Vehicle Assembly Building to Launch Pad 39B. Technicians recently completed engineering tests of both the core stage and boosters to ensure the hardware is communicating with the […]",
+   "summary_fa": "آماده‌سازی در مرکز فضایی کندی ناسا در فلوریدا ادامه دارد، جایی که تیم‌ها در حال آماده‌سازی موشک SLS (سیستم پرتاب فضایی) و تقویت‌کننده‌های موشک جامد دوقلو برای عرضه از ساختمان مونتاژ خودرو به سکوی پرتاب 39B هستند. تکنسین‌ها اخیراً آزمایش‌های مهندسی مرحله اصلی و تقویت‌کننده‌ها را برای اطمینان از برقراری ارتباط سخت‌افزار با",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261223-ph-csh01-0014.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-23T19:20:32.000Z"
+  },
+  {
    "slug": "nasa-1blbl5j",
    "title": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
    "title_fa": "خدمه اکسپدیشن ۷۵ برای پیاده روی فضایی شب کریسمس آماده می شوند",
@@ -4501,18 +4513,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-21T11:23:01.000Z"
-  },
-  {
-   "slug": "nasa-eu4kr",
-   "title": "Crew Boards Dragon for Station Port Relocation",
-   "title_fa": "خدمه سوار اژدها می‌شوند تا ایستگاه فضایی را به محل دیگری منتقل کنند",
-   "summary": "NASA is streaming the relocation of the agency’s SpaceX Crew-13 Dragon spacecraft from the forward port of the International Space Station’s Harmony module to its space-facing port.",
-   "summary_fa": "ناسا در حال انتقال فضاپیمای SpaceX Crew-13 Dragon از بندر جلوی ماژول هارمونی ایستگاه فضایی بین‌المللی به بندر رو به فضا است.",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e040446/jsc2026e040446~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T11:03:11.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",

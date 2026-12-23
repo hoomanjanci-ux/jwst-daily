@@ -164708,33 +164708,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-23T04:51:08.381423+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-23T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-23T04:55:15.789413+00:00"
-  },
-  {
    "started_utc": "2026-12-23T05:11:04.954873+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166115,6 +166088,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-23T19:44:54.146653+00:00"
+  },
+  {
+   "started_utc": "2026-12-23T19:52:17.690886+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-24T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-23T19:52:33.581787+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167757,7 +167766,8 @@
    "en": "2026-12-23T18:09:28.850379+00:00"
   },
   "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/": {
-   "fa": "2026-12-23T19:52:21.364008+00:00"
+   "fa": "2026-12-23T19:52:21.364008+00:00",
+   "en": "2026-12-23T19:52:21.364008+00:00"
   }
  },
  "news_archive": {
@@ -170695,14 +170705,11 @@
    "en": "2026-12-23"
   },
   "c41701a779727a08": {
-   "fa": "2026-12-23"
+   "fa": "2026-12-23",
+   "en": "2026-12-23"
   }
  },
  "news_title_recent": [
-  [
-   "b6e93ccac3598d81",
-   "apod 2026 november 5 enceladus in silhouette"
-  ],
   [
    "29317a13645ce783",
    "midwestern city lights"
