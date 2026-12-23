@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T15:21:14.019Z",
+ "generated_utc": "2026-12-23T15:45:20.216Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4275,6 +4275,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-5oeptw",
+   "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
+   "title_fa": null,
+   "summary": "The Liquid Oxygen Flight Demonstration, or LOXSAT payload successfully lifted off at 12:16 a.m. EST Wednesday, Dec. 23, beginning a mission that aims to advance technologies for storing and transferring cryogenic propellants in space. Developed by Eta Space through a NASA Tipping Point contract, the Liquid Oxygen Flight Demonstration, or LOXSAT, launched aboard a Rocket […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/loxsat-blog-image.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-23T15:16:33.000Z"
+  },
+  {
    "slug": "science-tf365h",
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
    "title_fa": "APOD: 23 دسامبر 2026 - جسد گمشده در SNR G156.2+5.7",
@@ -4513,18 +4525,6 @@
    "source": "ESA/Webb",
    "source_fa": "اسا/وب (جیمز وب)",
    "date_utc": "2026-12-18T13:00:00.000Z"
-  },
-  {
-   "slug": "nasa-21lh8e",
-   "title": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
-   "title_fa": "بیولوژی فضایی پیشرفته، وظایف لباس فضایی خدمه ایستگاه را مشغول نگه می دارد",
-   "summary": "Stem cell research and DNA sequencing took precedence aboard the International Space Station on Thursday to protect health on Earth and in space. The Expedition 75 crew members filled the rest of their shift servicing a variety of scientific hardware and configuring spacewalking gear.",
-   "summary_fa": "تحقیقات سلول های بنیادی و تعیین توالی DNA روز پنجشنبه در ایستگاه فضایی بین المللی برای محافظت از سلامت در زمین و فضا اولویت داشت. اعضای خدمه Expedition 75 بقیه شیفت خود را با سرویس انواع سخت افزارهای علمی و پیکربندی تجهیزات پیاده روی فضایی پر کردند.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-17T23:24:11.000Z"
   },
   {
    "slug": "esawebb-zfoa2n",
