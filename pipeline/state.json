@@ -167731,6 +167731,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/": {
    "fa": "2026-12-23T17:59:02.184700+00:00",
    "en": "2026-12-23T17:59:02.184700+00:00"
+  },
+  "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/": {
+   "fa": "2026-12-23T17:59:02.184700+00:00"
   }
  },
  "news_archive": {
@@ -167741,6 +167744,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-23T17:35:11+00:00",
+   "ts": "2026-12-23T17:59:02.184700+00:00"
+  },
+  "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/": {
+   "title": "هواپیماهای بدون سرنشین ماه ناسا در حال شکل گیری در JPL",
+   "summary": "با الهام از پروازهای پیشگامی که توسط هلیکوپتر ناسا Ingenuity Mars در آسمان سیاره سرخ انجام شده است، ماموریتی برای ارسال گروهی از پهپادهای پرنده به منطقه قطب جنوبی ماه در آزمایشگاه پیشرانش جت آژانس در جنوب کالیفرنیا در حال انجام است. این ماموریت، MoonFall، بخشی از فاز 1 پایگاه ماه، بشریت است",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-23T17:00:09+00:00",
    "ts": "2026-12-23T17:59:02.184700+00:00"
   },
   "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/": {
@@ -169073,15 +169085,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-01T08:04:49+00:00",
-   "ts": "2026-12-01T09:53:26.061715+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/": {
-   "title": "نزدیک شدن به ایستگاه حمل و نقل محموله Cygnus XL برای ضبط رباتیک",
-   "summary": "تقریباً در ساعت 2:35 بامداد به وقت شرقی، فضانوردان ناسا، جسیکا واتکینز و لوک دلانی، فضاپیمای Cygnus XL را با استفاده از بازوی رباتیک ایستگاه فضایی بین‌المللی Canadarm2 به تصویر می‌کشند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-01T06:11:41+00:00",
    "ts": "2026-12-01T09:53:26.061715+00:00"
   }
  },
@@ -170655,6 +170658,9 @@
   "eca088bf57609b53": {
    "fa": "2026-12-23",
    "en": "2026-12-23"
+  },
+  "af5d995b9559fd31": {
+   "fa": "2026-12-23"
   }
  },
  "news_title_recent": [
