@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T00:26:54.546Z",
+ "generated_utc": "2026-12-23T00:31:14.727Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4224,42 +4224,6 @@
  ],
  "news": [
   {
-   "slug": "nasa-1t5tti6",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "title_fa": "ناسا راه اندازی پشته کوتاه Artemis III، پوشش تست مخزن را تنظیم می کند",
-   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-   "summary_fa": "ناسا در حال آماده شدن برای گامی دیگر به سوی ماموریت آرتمیس III است، زیرا موشک SLS (سیستم پرتاب فضایی) خود به سکوی پرتاب 39B می‌رسد تا در مرکز فضایی کندی این آژانس در فلوریدا آزمایش تانک را انجام دهد. این آژانس نه زودتر از ساعت 6 صبح روز دوشنبه، 28 دسامبر، برای شروع چند ساعته، تقریباً 4 مایلی، هدف قرار داده است.",
-   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T22:28:49.000Z"
-  },
-  {
-   "slug": "nasa-usggaa",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "title_fa": "ناسا راهپیمایی های فضایی ایالات متحده را برای رفع مشکل حرارتی، جایگزینی ماژول پمپ پوشش می دهد",
-   "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
-   "summary_fa": "پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، ناسا برای بازگرداندن عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی که به تنظیم دما کمک می‌کند، یک سری پیاده‌روی فضایی ایالات متحده را پوشش خواهد داد. اولین پیاده‌روی فضایی قرار است در ساعت 7 صبح روز پنجشنبه 24 دسامبر به وقت شرقی آغاز شود.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T21:57:06.000Z"
-  },
-  {
-   "slug": "nasa-fjetti",
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "title_fa": "عصر طلایی ناسا: سال تاریخی 2026، از ماه تا مریخ",
-   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-   "summary_fa": "سال 2026 برای ناسا سالی تاریخی بود. اعزام فضانوردان به دور ماه برای اولین بار پس از بیش از 50 سال و بازگرداندن ایمن آنها به خانه در مأموریت آرتمیس II تنها آغاز کار بود. امسال ناسا همچنین برنامه‌هایی را برای ساخت اولین پایگاه انسانی در ماه اعلام کرد و تلسکوپ فضایی نسل بعدی خود، نانسی گریس رومن، را پرتاب کرد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg?w=1920",
-   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T20:29:55.000Z"
-  },
-  {
    "slug": "science-15gabgv",
    "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
    "title_fa": null,
@@ -4284,30 +4248,6 @@
    "date_utc": "2026-12-22T18:11:58.000Z"
   },
   {
-   "slug": "nasa-bxqg42",
-   "title": "Space Out in the Large Magellanic Cloud",
-   "title_fa": "فضا در ابر ماژلانی بزرگ",
-   "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-   "summary_fa": "در این تصویر که توسط تلسکوپ فضایی رومی نانسی گریس ناسا گرفته شده و در دسامبر 2026 منتشر شد، ابر ماژلانی بزرگ (LMC) با ستارگان می درخشد. LMC، کهکشان ماهواره ای راه شیری ما، آنقدر بزرگ و نزدیک است که در یک منطقه آسمانی دو برابر بلندتر و 10 برابر پهنای ماه کامل تر از یک ماه کامل است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T15:57:10.000Z"
-  },
-  {
-   "slug": "science-k2kpzm",
-   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "title_fa": "APOD: 22 دسامبر 2026 - ستارگان با گایا می رقصند و می خوانند",
-   "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 22 دسامبر –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویری از روز رقص ستارگان و",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T05:05:00.000Z"
-  },
-  {
    "slug": "nasa-106o1vy",
    "title": "NASA Troubleshooting Space Station Thermal System Issue",
    "title_fa": "مشکل سیستم حرارتی ایستگاه فضایی ناسا عیب یابی",
@@ -4318,66 +4258,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-22T00:40:13.000Z"
-  },
-  {
-   "slug": "science-u0r0w3",
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "title_fa": "وبلاگ کنجکاوی، Sols 5104-5110: تصویربرداری از ویژگی های رسوب شناسی در \"Valle Grande\"",
-   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-   "summary_fa": "نوشته شده توسط بنجامین توتولو، پروفسور دانشگاه کلگری تاریخ برنامه ریزی زمین: جمعه، 18 دسامبر 2026 این هفته، ما به صعود خود به سمت ویژگی \"Valle Grande\" در تلاش ادامه دار خود برای کشف در دهانه گیل ادامه دادیم. در مریخ زمستان است، بنابراین باید میزان نیروی موجود را در برنامه ریزی خود در نظر بگیریم. با این حال، تیم ما",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T23:43:48.000Z"
-  },
-  {
-   "slug": "nasa-1acd8yn",
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "title_fa": "ناسا قراردادهایی را برای گسترش توسعه پایگاه ماه منعقد می کند",
-   "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-   "summary_fa": "ناسا به Voyager Technologies قراردادی برای تحویل محموله LID-1 ناسا (Lunar Infrastructure Demonstration-1) توسعه یافته توسط Northrop Grumman به منطقه قطب جنوب قمری به عنوان بخشی از فاز اول توسعه پایگاه ماه اعطا کرد. ارزش این قرارداد، شامل دو گزینه، تقریباً 160 میلیون دلار برای ادغام، آزمایش و تحویل LID-1 به سطح ماه است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T22:06:50.000Z"
-  },
-  {
-   "slug": "nasa-2pvutk",
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "title_fa": "نمایشگاه \"Moon Joy\" ناسا Artemis II را با مسافران Orlando به اشتراک می گذارد",
-   "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-   "summary_fa": "بازدیدکنندگان فرودگاه بین‌المللی اورلاندو در فلوریدا می‌توانند ماه را از نگاه فضانوردان آرتمیس دوم در «شادی ماه»، یک نمایشگاه جدید عکاسی ناسا که شامل تصاویر انتخاب شده توسط خدمه و همراه با بازتاب‌های شخصی آن‌ها است، تجربه کنند. رید وایزمن، ویکتور گلاور و کریستینا کخ فضانوردان ناسا به همراه فضانورد CSA (آژانس فضایی کانادا)",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
-   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T21:27:20.000Z"
-  },
-  {
-   "slug": "nasa-v09buy",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "title_fa": "ناسا به کنترل ماموریت پایگاه ماه نگاه می کند",
-   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "summary_fa": "رهبران ناسا و ژن کرانز، مدیر پرواز آپولو، در مرکز فضایی جانسون گرد هم آمدند تا دیدگاه آژانس را برای کنترل ماموریت پایگاه ماه به اشتراک بگذارند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T21:05:16.000Z"
-  },
-  {
-   "slug": "science-1yuq3bj",
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "title_fa": "ناسا نحوه پرواز با فضاپیما را برای چندین دهه با یک مخزن سوخت آموخت",
-   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "summary_fa": "LRO عملاً نیاز به شلیک رانشگرهای خود را برای انجام یک مانور حیاتی که قبلاً بیشترین مصرف سوخت فضاپیما را به خود اختصاص می داد، حذف کرده است.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
-   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T20:28:21.000Z"
   },
   {
    "slug": "nasa-9pwli5",
