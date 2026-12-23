@@ -167741,9 +167741,21 @@
   },
   "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/": {
    "fa": "2026-12-23T17:59:02.184700+00:00"
+  },
+  "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": {
+   "fa": "2026-12-23T18:09:28.850379+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": {
+   "title": "مریخ نورد کنجکاوی ناسا به طولانی ترین ماموریت سطحی تبدیل شد",
+   "summary": "روز چهارشنبه، مریخ نورد کنجکاوی ناسا رکورد طولانی ترین ماموریت عملیاتی بر روی سطح مریخ را شکست و در انتظار این نقطه عطف، سلفی گرفت. از زمان فرود در دهانه گیل در سال 2012، مریخ نورد به مدت 5112 روز مریخی یا sols (یک روز مریخی 24 ساعت و 39 دقیقه است) کار کرده است که یک روز بیشتر است.",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-23T16:02:41+00:00",
+   "ts": "2026-12-23T18:09:28.850379+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/": {
    "title": "خدمه اکسپدیشن ۷۵ برای پیاده روی فضایی شب کریسمس آماده می شوند",
    "summary": "اکسپدیشن 75 در حال آماده شدن برای یک جفت پیاده روی فضایی برای جایگزینی یک ماژول پمپ خارجی شکست خورده است که آمونیاک را برای خنک کردن سیستم های ایستگاه فضایی بین المللی به گردش در می آورد. اولین راهپیمایی فضایی شاهد خروج دو فضانورد از پاسگاه مداری در شب کریسمس برای انجام تعمیرات حرارتی در خلاء فضا خواهد بود. مهندسان پرواز آنیل منون از ناسا",
@@ -169084,15 +169096,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-01T10:51:23+00:00",
    "ts": "2026-12-01T16:33:58.786112+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/": {
-   "title": "فضاپیمای باری Cygnus XL با بازوی رباتیک گرفته شد",
-   "summary": "در ساعت 2:54 بامداد به وقت شرق آمریکا، جسیکا واتکینز، فضانورد ناسا، با کمک لوک دلانی، فضانورد ناسا، فضاپیمای Cygnus XL نورث روپ گرومن را با استفاده از بازوی روباتیک Canadarm2 ایستگاه فضایی بین‌المللی به تصویر کشید.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-01T08:04:49+00:00",
-   "ts": "2026-12-01T09:53:26.061715+00:00"
   }
  },
  "news_title_fp": {
@@ -170667,6 +170670,9 @@
    "en": "2026-12-23"
   },
   "af5d995b9559fd31": {
+   "fa": "2026-12-23"
+  },
+  "80d2ec2e885ed578": {
    "fa": "2026-12-23"
   }
  },
