@@ -167709,9 +167709,21 @@
   "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/": {
    "fa": "2026-12-22T23:46:33.691863+00:00",
    "en": "2026-12-22T23:46:33.691863+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/": {
+   "fa": "2026-12-23T10:31:50.218069+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/": {
+   "title": "APOD: 23 دسامبر 2026 - جسد گمشده در SNR G156.2+5.7",
+   "summary": "APOD Science APOD APOD: 2026 23 دسامبر - … آرشیو APOD امروز مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز گمشده",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-23T05:05:00+00:00",
+   "ts": "2026-12-23T10:31:50.218069+00:00"
+  },
   "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/": {
    "title": "ناسا راه اندازی پشته کوتاه Artemis III، پوشش تست مخزن را تنظیم می کند",
    "summary": "ناسا در حال آماده شدن برای گامی دیگر به سوی ماموریت آرتمیس III است، زیرا موشک SLS (سیستم پرتاب فضایی) خود به سکوی پرتاب 39B می‌رسد تا در مرکز فضایی کندی این آژانس در فلوریدا آزمایش تانک را انجام دهد. این آژانس نه زودتر از ساعت 6 صبح روز دوشنبه، 28 دسامبر، برای شروع چند ساعته، تقریباً 4 مایلی، هدف قرار داده است.",
@@ -169052,15 +169064,6 @@
    "source_fa": "ناسا",
    "date": "2026-11-30T16:16:57+00:00",
    "ts": "2026-11-30T21:06:31.431427+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/": {
-   "title": "APOD: 30 نوامبر 2026 - ابرماه در برابر خوشه ستاره‌ای",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت‌انگیز ما به همراه یک توضیح مختصر نوشته‌شده توسط یک منجم حرفه‌ای ارائه می‌شود. ابرماه قبل از ستاره",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-11-30T05:05:00+00:00",
-   "ts": "2026-11-30T07:42:56.610962+00:00"
   }
  },
  "news_title_fp": {
@@ -170621,6 +170624,9 @@
   "319ef0db591ddeb2": {
    "fa": "2026-12-22",
    "en": "2026-12-22"
+  },
+  "ec9e46669638ec7f": {
+   "fa": "2026-12-23"
   }
  },
  "news_title_recent": [
