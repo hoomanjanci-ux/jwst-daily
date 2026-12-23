@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T16:03:11.098Z",
+ "generated_utc": "2026-12-23T16:25:18.979Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4275,6 +4275,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1315t02",
+   "title": "Christmas in Low Earth Orbit",
+   "title_fa": null,
+   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-23T15:53:02.000Z"
+  },
+  {
    "slug": "nasa-5oeptw",
    "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
    "title_fa": "LOXSAT برای پیشبرد فناوری‌های برودتی در فضا پرتاب می‌شود",
@@ -4429,18 +4441,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-21T21:27:20.000Z"
-  },
-  {
-   "slug": "nasa-v09buy",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "title_fa": "ناسا به کنترل ماموریت پایگاه ماه نگاه می کند",
-   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "summary_fa": "رهبران ناسا و ژن کرانز، مدیر پرواز آپولو، در مرکز فضایی جانسون گرد هم آمدند تا دیدگاه آژانس را برای کنترل ماموریت پایگاه ماه به اشتراک بگذارند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T21:05:16.000Z"
   },
   {
    "slug": "nasa-9pwli5",
