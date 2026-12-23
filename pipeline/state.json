@@ -167745,6 +167745,9 @@
   "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": {
    "fa": "2026-12-23T18:09:28.850379+00:00",
    "en": "2026-12-23T18:09:28.850379+00:00"
+  },
+  "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/": {
+   "fa": "2026-12-23T18:09:28.850379+00:00"
   }
  },
  "news_archive": {
@@ -167755,6 +167758,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-23T16:02:41+00:00",
+   "ts": "2026-12-23T18:09:28.850379+00:00"
+  },
+  "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/": {
+   "title": "کریسمس در مدار پایین زمین",
+   "summary": "آنیل منون، فضانورد ناسا، این تصویر را در 17 دسامبر 2026 با عنوان \"در مدار پایین زمین بسیار شبیه کریسمس به نظر می رسد...\" در X منتشر کرد. خدمه ایستگاه فضایی بین المللی روز شکرگزاری، کریسمس، هانوکا، سال نو، تولدها و تعطیلات ملی را در حالی که هر 90 دقیقه دور سیاره می چرخند، علامت گذاری کرده اند. ادامه دهید",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-23T15:53:02+00:00",
    "ts": "2026-12-23T18:09:28.850379+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/": {
@@ -169088,15 +169100,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-01T16:13:32+00:00",
    "ts": "2026-12-02T04:43:31.313299+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/": {
-   "title": "Cygnus XL در ایستگاه برای عملیات باری نصب شده است",
-   "summary": "فضاپیمای باری Cygnus XL نورث روپ گرومن در ساعت 5:37 صبح امروز به وقت شرق شرقی در بندر رو به زمین ماژول یونیتی نصب شد و سفر دو روزه خود به ایستگاه فضایی بین‌المللی را تکمیل کرد. Cygnus XL با بازوی رباتیک Canadarm2 که توسط فضانوردان ناسا جسیکا واتکینز و لوک دیلینی در ساعت 2:54 بامداد امروز اداره می‌شود، ضبط شد. Watkins و Delaney قبل از باز کردن دریچه‌های بین پست مداری و Cygnus اواخر امروز صبح، بررسی نشت را انجام خواهند داد تا تخلیه محموله‌های آن را آغاز کنند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-01T10:51:23+00:00",
-   "ts": "2026-12-01T16:33:58.786112+00:00"
   }
  },
  "news_title_fp": {
@@ -170676,6 +170679,9 @@
   "80d2ec2e885ed578": {
    "fa": "2026-12-23",
    "en": "2026-12-23"
+  },
+  "2f6ccb677faf323b": {
+   "fa": "2026-12-23"
   }
  },
  "news_title_recent": [
