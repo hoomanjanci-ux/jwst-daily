@@ -167727,9 +167727,21 @@
   "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/": {
    "fa": "2026-12-23T16:02:55.699762+00:00",
    "en": "2026-12-23T16:02:55.699762+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/": {
+   "fa": "2026-12-23T17:59:02.184700+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/": {
+   "title": "خدمه اکسپدیشن ۷۵ برای پیاده روی فضایی شب کریسمس آماده می شوند",
+   "summary": "اکسپدیشن 75 در حال آماده شدن برای یک جفت پیاده روی فضایی برای جایگزینی یک ماژول پمپ خارجی شکست خورده است که آمونیاک را برای خنک کردن سیستم های ایستگاه فضایی بین المللی به گردش در می آورد. اولین راهپیمایی فضایی شاهد خروج دو فضانورد از پاسگاه مداری در شب کریسمس برای انجام تعمیرات حرارتی در خلاء فضا خواهد بود. مهندسان پرواز آنیل منون از ناسا",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-23T17:35:11+00:00",
+   "ts": "2026-12-23T17:59:02.184700+00:00"
+  },
   "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/": {
    "title": "LOXSAT برای پیشبرد فناوری‌های برودتی در فضا پرتاب می‌شود",
    "summary": "نمایش پرواز اکسیژن مایع یا محموله LOXSAT در ساعت 12:16 بامداد چهارشنبه، 23 دسامبر، با موفقیت از زمین بلند شد و ماموریتی را آغاز کرد که هدف آن پیشرفت فناوری برای ذخیره و انتقال پیشرانه های برودتی در فضا است. LOXSAT که توسط Eta Space از طریق قرارداد Tipping Point ناسا توسعه داده شده است، با موشک Rocket Lab Electron از مجتمع پرتاب پرتاب شد.",
@@ -169070,15 +169082,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-01T06:11:41+00:00",
    "ts": "2026-12-01T09:53:26.061715+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/": {
-   "title": "خدمه منتظر رسیدن ماموریت محموله هستند، بررسی های بهداشتی پیشرفته را انجام می دهند",
-   "summary": "اکسپدیشن ۷۵ در حال آماده‌سازی نهایی است و منتظر ورود فضاپیمای باری Cygnus XL نورثروپ گرومن است که برای اوایل سه‌شنبه برنامه‌ریزی شده است. تحقیقات در ایستگاه فضایی بین‌المللی همچنان ادامه داشت، زیرا ساکنان مدار در آغاز هفته تحقیقات انسانی و میکروبیولوژیکی را مورد مطالعه قرار دادند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-11-30T16:41:50+00:00",
-   "ts": "2026-11-30T21:06:31.431427+00:00"
   }
  },
  "news_title_fp": {
@@ -170647,6 +170650,9 @@
   "8babc8e7d81c182b": {
    "fa": "2026-12-23",
    "en": "2026-12-23"
+  },
+  "eca088bf57609b53": {
+   "fa": "2026-12-23"
   }
  },
  "news_title_recent": [
