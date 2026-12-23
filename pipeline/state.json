@@ -167755,9 +167755,21 @@
   "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/": {
    "fa": "2026-12-23T18:09:28.850379+00:00",
    "en": "2026-12-23T18:09:28.850379+00:00"
+  },
+  "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/": {
+   "fa": "2026-12-23T19:52:21.364008+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/": {
+   "title": "ناسا آماده سازی آزمایش موشک آرتمیس III، ساخت فضاپیما را ارتقا می دهد",
+   "summary": "آماده‌سازی در مرکز فضایی کندی ناسا در فلوریدا ادامه دارد، جایی که تیم‌ها در حال آماده‌سازی موشک SLS (سیستم پرتاب فضایی) و تقویت‌کننده‌های موشک جامد دوقلو برای عرضه از ساختمان مونتاژ خودرو به سکوی پرتاب 39B هستند. تکنسین‌ها اخیراً آزمایش‌های مهندسی مرحله اصلی و تقویت‌کننده‌ها را برای اطمینان از برقراری ارتباط سخت‌افزار با",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-23T19:20:32+00:00",
+   "ts": "2026-12-23T19:52:21.364008+00:00"
+  },
   "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": {
    "title": "مریخ نورد کنجکاوی ناسا به طولانی ترین ماموریت سطحی تبدیل شد",
    "summary": "روز چهارشنبه، مریخ نورد کنجکاوی ناسا رکورد طولانی ترین ماموریت عملیاتی بر روی سطح مریخ را شکست و در انتظار این نقطه عطف، سلفی گرفت. از زمان فرود در دهانه گیل در سال 2012، مریخ نورد به مدت 5112 روز مریخی یا sols (یک روز مریخی 24 ساعت و 39 دقیقه است) کار کرده است که یک روز بیشتر است.",
@@ -169097,15 +169109,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-01T20:00:48+00:00",
-   "ts": "2026-12-02T04:43:31.313299+00:00"
-  },
-  "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/": {
-   "title": "هابل دریای ستارگان را می بیند",
-   "summary": "در این تصویر 25 نوامبر 2026 که از تلسکوپ فضایی هابل ناسا گرفته شده، وسعتی از ستاره ها در رنگین کمانی از رنگ ها می درخشد. این تصویر، همراه با دو تصویر دیگر، بر ناحیه ای از آسمان به سمت برآمدگی کهکشانی متمرکز شده است، ناحیه ای کروی و متراکم از ستاره ها که مرکز قرص کهکشان را احاطه کرده است. این مشاهدات هابل",
-   "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-01T16:13:32+00:00",
    "ts": "2026-12-02T04:43:31.313299+00:00"
   }
  },
@@ -170690,6 +170693,9 @@
   "2f6ccb677faf323b": {
    "fa": "2026-12-23",
    "en": "2026-12-23"
+  },
+  "c41701a779727a08": {
+   "fa": "2026-12-23"
   }
  },
  "news_title_recent": [
