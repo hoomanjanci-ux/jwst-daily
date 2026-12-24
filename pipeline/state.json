@@ -168039,9 +168039,21 @@
   "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/": {
    "fa": "2026-12-24T11:43:40.622289+00:00",
    "en": "2026-12-24T11:43:40.622289+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/": {
+   "fa": "2026-12-24T13:41:39.367666+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/": {
+   "title": "راهپیمایان فضایی از ایستگاه خارج می شوند تا پمپ معیوب را با پمپ یدکی جایگزین کنند",
+   "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:22 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند تا جایگزینی یک ماژول پمپ خراب در یکی از حلقه‌های خنک‌کننده خارجی ایستگاه فضایی را آغاز کنند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-24T12:25:40+00:00",
+   "ts": "2026-12-24T13:41:39.367666+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/": {
    "title": "راهپیمایان فضایی برای رفع مشکل حرارتی، جایگزینی ماژول پمپ آماده می شوند",
    "summary": "ناسا همزمان با آماده شدن دو فضانورد برای پیاده روی فضایی در خارج از ایستگاه فضایی بین المللی برای بازگرداندن عملکرد یکی از دو حلقه خنک کننده خارجی مجموعه مداری که به تنظیم دما کمک می کند، پوشش زنده پخش می کند. حلقه به طور غیرمنتظره در 21 دسامبر بسته شد.",
@@ -169382,15 +169394,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-02T17:04:56+00:00",
    "ts": "2026-12-03T05:40:48.156987+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/": {
-   "title": "تن ها علم و لوازم جدید بسته بندی و فعال شده در ایستگاه",
-   "summary": "دو فضاپیمای باری جدید در عرض یک هفته از یکدیگر به ایستگاه فضایی بین‌المللی رسیدند و خدمه Expedition 75 را با نزدیک به 9 تن علم و تجهیزات تکمیل کردند. هفت ساکن مدار از روز شکرگزاری مشغول باز کردن محموله‌های تازه و فعال کردن آزمایش‌های علمی جدید بوده‌اند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-02T20:39:32+00:00",
-   "ts": "2026-12-03T05:19:17.351265+00:00"
   }
  },
  "news_title_fp": {
@@ -170994,6 +170997,9 @@
   "b9f5cca0d7b67b41": {
    "fa": "2026-12-24",
    "en": "2026-12-24"
+  },
+  "442aaa597b14e367": {
+   "fa": "2026-12-24"
   }
  },
  "news_title_recent": [
