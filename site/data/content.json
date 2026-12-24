@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T12:35:15.411Z",
+ "generated_utc": "2026-12-24T12:55:11.844Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4394,6 +4394,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-royd2f",
+   "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+   "title_fa": null,
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. EST outside the International Space Station to begin replacing a failed pump module on one of the space station’s external cooling loops.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-24T12:25:40.000Z"
+  },
+  {
    "slug": "nasa-xc1ytj",
    "title": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
    "title_fa": "راهپیمایان فضایی برای رفع مشکل حرارتی، جایگزینی ماژول پمپ آماده می شوند",
@@ -4620,18 +4632,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-21T14:06:48.000Z"
-  },
-  {
-   "slug": "nasa-1lysk75",
-   "title": "Crew Redocks Dragon Spacecraft to Different Station Port",
-   "title_fa": "خدمه فضاپیمای اژدها را به بندر ایستگاه های مختلف منتقل می کند",
-   "summary": "At 7:08 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov relocated their SpaceX Dragon spacecraft to the space-facing port of the International Space Station's Harmony module.",
-   "summary_fa": "در ساعت 7:08 صبح به وقت شرقی، فضانوردان ناسا جسیکا واتکینز و لوک دلانی، فضانورد CSA (آژانس فضایی کانادا)، جاشوا کوتریک، و فضانورد Roscosmos، سرگئی تتریاتنیکوف، فضاپیمای SpaceX Dragon خود را به ماژول فضایی بین‌المللی هارمون منتقل کردند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2023/05/iss-12-21-26.png?w=1280",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T12:11:53.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
