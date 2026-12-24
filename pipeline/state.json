@@ -168014,9 +168014,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/": {
    "fa": "2026-12-24T09:35:59.195692+00:00",
    "en": "2026-12-24T09:35:59.195692+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/": {
+   "fa": "2026-12-24T11:43:40.622289+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/": {
+   "title": "راهپیمایان فضایی برای رفع مشکل حرارتی، جایگزینی ماژول پمپ آماده می شوند",
+   "summary": "ناسا همزمان با آماده شدن دو فضانورد برای پیاده روی فضایی در خارج از ایستگاه فضایی بین المللی برای بازگرداندن عملکرد یکی از دو حلقه خنک کننده خارجی مجموعه مداری که به تنظیم دما کمک می کند، پوشش زنده پخش می کند. حلقه به طور غیرمنتظره در 21 دسامبر بسته شد.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-24T11:00:56+00:00",
+   "ts": "2026-12-24T11:43:40.622289+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/": {
    "title": "APOD: 24 دسامبر 2026 - خوشه ستاره ای درخت کریسمس در اشعه ایکس",
    "summary": "APOD علم APOD APOD: 24 دسامبر 2026 – … APOD امروز آرشیو آثار ارسالی جستجو تقویم APOD RSS آموزش درباره بحث APOD تصویر نجومی روز اپتیکال +",
@@ -169357,15 +169369,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-02T20:22:56+00:00",
    "ts": "2026-12-03T05:19:17.351265+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/": {
-   "title": "APOD: 2 دسامبر 2026 - مورد عجیب آبل 35",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. کنجکاو",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-02T05:05:00+00:00",
-   "ts": "2026-12-02T07:47:51.597528+00:00"
   }
  },
  "news_title_fp": {
@@ -170961,6 +170964,9 @@
   "837df8b1a2e7ae9e": {
    "fa": "2026-12-24",
    "en": "2026-12-24"
+  },
+  "7592373947594c31": {
+   "fa": "2026-12-24"
   }
  },
  "news_title_recent": [
