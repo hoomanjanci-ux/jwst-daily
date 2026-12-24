@@ -27577,7 +27577,9 @@
   },
   "jw12567002001_02101_00010_nrcalong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F250M",
+   "sha256": "244426db900dd614091ab6000609a144b1f4f583ee31e29eb2f224b19d611457"
   },
   "jw12567002001_02101_00010_nrcb1_i2d.fits": {
    "channels": {},
@@ -27597,7 +27599,9 @@
   },
   "jw12567002001_02101_00010_nrcblong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F250M",
+   "sha256": "a1c0f4ea25754108948007824ead4e9b24f3a5213f70a2b9df568ea8b6c9680a"
   },
   "jw12567002001_02101_00007_nrca1_i2d.fits": {
    "channels": {},
@@ -27617,7 +27621,9 @@
   },
   "jw12567002001_02101_00007_nrcalong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F250M",
+   "sha256": "c9755431060ba99da69011eef3f6f1807b7edc4d5b725a34b6082aec86f684ba"
   },
   "jw12567002001_02101_00007_nrcb1_i2d.fits": {
    "channels": {},
@@ -134979,7 +134985,81 @@
   },
   "jw11079002001_04103_00009_nrcalong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "ready",
+   "score": 51.23,
+   "analyzed_utc": "2026-12-24T03:04:24.783399+00:00",
+   "analysis": "analyses/2026/12/24/jw11079002001_04103_00009_nrcalong_rate.fits.json",
+   "cand": {
+    "filename": "jw11079002001_04103_00009_nrcalong_rate.fits",
+    "size_mb": 80.082,
+    "uri": "mast:JWST/product/jw11079002001_04103_00009_nrcalong_rate.fits",
+    "proposal": "11079",
+    "obs_id": "jw11079002001_04103_00009_nrcalong",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw11079002001_04103_00009_nrcalong_rate.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw11079002001_04103_00009_nrcalong_rate.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw11079002001_04103_00009_nrcalong_rate.jpg"
+   },
+   "meta_TARGNAME": "2MASS J17430448+6655015",
+   "meta_FILTER": "F335M",
+   "meta_INSTRUME": "NIRCAM",
+   "combo": "2MASS J17430448+6655015|NIRCAM|F335M",
+   "sha256": "cbbfd465e5c54724339cf0be05bff508aadd09bdb130aaa3d368cc9598b4ed2b",
+   "bytes": 83972160,
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6582,
+      "brightness": 0.6052,
+      "range": 1.0,
+      "roi": 0.5123,
+      "score": 79.93
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 350,
+      "brightest_quadrant_percent": 34.286,
+      "width": 2048,
+      "height": 2048,
+      "sample_stride": 3,
+      "sample_count": 449596,
+      "finite_fraction": 0.963787,
+      "median": -0.007964418269693851,
+      "robust_scatter": 0.18209522019401192,
+      "above_5scatter_percent": 0.0778,
+      "p99_above_median_scatter": 2.551,
+      "bunit": "DN/s"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6582,
+      "brightness": 0.6052,
+      "range": 1.0,
+      "roi": 0.5123,
+      "score": 79.93
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 350,
+      "brightest_quadrant_percent": 34.286,
+      "width": 2048,
+      "height": 2048,
+      "sample_stride": 3,
+      "sample_count": 449596,
+      "finite_fraction": 0.963787,
+      "median": -0.007964418269693851,
+      "robust_scatter": 0.18209522019401192,
+      "above_5scatter_percent": 0.0778,
+      "p99_above_median_scatter": 2.551,
+      "bunit": "DN/s"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-24T03:04:41.151399+00:00"
   },
   "jw12782003001_03101_00001_nrcblong_i2d.fits": {
    "channels": {},
@@ -172022,8 +172102,8 @@
  },
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
-  "day": "2026-12-23",
-  "bytes": 898168320
+  "day": "2026-12-24",
+  "bytes": 444804480
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -176924,7 +177004,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-24T02:41:03.742199+00:00",
+ "paired_prepare_attempt_utc": "2026-12-24T03:01:12.278981+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
