@@ -168015,9 +168015,21 @@
   "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/": {
    "fa": "2026-12-24T00:07:21.269464+00:00",
    "en": "2026-12-24T00:07:21.269464+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/": {
+   "fa": "2026-12-24T09:35:59.195692+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/": {
+   "title": "APOD: 24 دسامبر 2026 - خوشه ستاره ای درخت کریسمس در اشعه ایکس",
+   "summary": "APOD علم APOD APOD: 24 دسامبر 2026 – … APOD امروز آرشیو آثار ارسالی جستجو تقویم APOD RSS آموزش درباره بحث APOD تصویر نجومی روز اپتیکال +",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-24T05:05:00+00:00",
+   "ts": "2026-12-24T09:35:59.195692+00:00"
+  },
   "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/": {
    "title": "وبلاگ مریخ‌نورد کنجکاوی، سول‌های 5111-5124: در این فصل تعطیلات در مریخ از مریخ‌نورد لذت ببرید",
    "summary": "نوشته شده توسط لوسی تامپسون، دانشمند ارشد تحقیقاتی، دانشگاه نیوبرانزویک، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 21 دسامبر 2026، من این امتیاز را دارم که آخرین وبلاگ سال خود را بنویسم، در حالی که ما 14 سال از فعالیت های تعطیلات خود را برنامه ریزی می کنیم، و چه سالی برای کنجکاوی و تیم علم و مهندس بود.",
@@ -169357,15 +169369,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-02T05:05:00+00:00",
-   "ts": "2026-12-02T07:47:51.597528+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/": {
-   "title": "APOD: 1 دسامبر 2026 - سیارک های دیدیموس و دیمورفوس پس از برخورد",
-   "summary": "کیهان را کشف کنید! هر روز یک تصویر یا عکس متفاوت از جهان شگفت انگیز ما همراه با توضیح مختصری که توسط یک ستاره شناس حرفه ای نوشته شده است، نمایش داده می شود. سیارک های مشروح اصلی Didymos",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-01T05:05:00+00:00",
    "ts": "2026-12-02T07:47:51.597528+00:00"
   }
  },
@@ -170958,6 +170961,9 @@
   "4b960638ef4945e2": {
    "fa": "2026-12-24",
    "en": "2026-12-24"
+  },
+  "837df8b1a2e7ae9e": {
+   "fa": "2026-12-24"
   }
  },
  "news_title_recent": [
