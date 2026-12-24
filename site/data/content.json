@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T23:45:15.920Z",
+ "generated_utc": "2026-12-24T00:05:11.044Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4275,6 +4275,18 @@
  ],
  "news": [
   {
+   "slug": "science-3vev29",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "title_fa": null,
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-23T22:42:08.000Z"
+  },
+  {
    "slug": "nasa-1h3vsgx",
    "title": "NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
    "title_fa": "ناسا آماده سازی آزمایش موشک آرتمیس III، ساخت فضاپیما را ارتقا می دهد",
@@ -4453,18 +4465,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-22T00:40:13.000Z"
-  },
-  {
-   "slug": "science-u0r0w3",
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "title_fa": "وبلاگ کنجکاوی، Sols 5104-5110: تصویربرداری از ویژگی های رسوب شناسی در \"Valle Grande\"",
-   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-   "summary_fa": "نوشته شده توسط بنجامین توتولو، پروفسور دانشگاه کلگری تاریخ برنامه ریزی زمین: جمعه، 18 دسامبر 2026 این هفته، ما به صعود خود به سمت ویژگی \"Valle Grande\" در تلاش ادامه دار خود برای کشف در دهانه گیل ادامه دادیم. در مریخ زمستان است، بنابراین باید میزان نیروی موجود را در برنامه ریزی خود در نظر بگیریم. با این حال، تیم ما",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-21T23:43:48.000Z"
   },
   {
    "slug": "nasa-9pwli5",
