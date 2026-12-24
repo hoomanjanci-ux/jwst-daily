@@ -167771,9 +167771,21 @@
   "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/": {
    "fa": "2026-12-23T19:52:21.364008+00:00",
    "en": "2026-12-23T19:52:21.364008+00:00"
+  },
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/": {
+   "fa": "2026-12-24T00:07:21.269464+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/": {
+   "title": "وبلاگ مریخ‌نورد کنجکاوی، سول‌های 5111-5124: در این فصل تعطیلات در مریخ از مریخ‌نورد لذت ببرید",
+   "summary": "نوشته شده توسط لوسی تامپسون، دانشمند ارشد تحقیقاتی، دانشگاه نیوبرانزویک، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 21 دسامبر 2026، من این امتیاز را دارم که آخرین وبلاگ سال خود را بنویسم، در حالی که ما 14 سال از فعالیت های تعطیلات خود را برنامه ریزی می کنیم، و چه سالی برای کنجکاوی و تیم علم و مهندس بود.",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-23T22:42:08+00:00",
+   "ts": "2026-12-24T00:07:21.269464+00:00"
+  },
   "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/": {
    "title": "ناسا آماده سازی آزمایش موشک آرتمیس III، ساخت فضاپیما را ارتقا می دهد",
    "summary": "آماده‌سازی در مرکز فضایی کندی ناسا در فلوریدا ادامه دارد، جایی که تیم‌ها در حال آماده‌سازی موشک SLS (سیستم پرتاب فضایی) و تقویت‌کننده‌های موشک جامد دوقلو برای عرضه از ساختمان مونتاژ خودرو به سکوی پرتاب 39B هستند. تکنسین‌ها اخیراً آزمایش‌های مهندسی مرحله اصلی و تقویت‌کننده‌ها را برای اطمینان از برقراری ارتباط سخت‌افزار با",
@@ -169114,15 +169126,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-01T05:05:00+00:00",
    "ts": "2026-12-02T07:47:51.597528+00:00"
-  },
-  "https://science.nasa.gov/science-research/biological-foundation-model-open-source/": {
-   "title": "ناسا مدل بنیادی را برای حمایت از تحقیقات پزشکی راه اندازی می کند",
-   "summary": "دانشمندان ناسا BridgeRNA را ایجاد کرده‌اند، یک مدل یادگیری ماشین منبع باز آموزش داده شده بر روی داده‌های بیولوژیکی، که دریچه‌ای را برای مطالعاتی باز می‌کند که می‌تواند نتایج سلامتی را در فضا و زمین بهبود بخشد.",
-   "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-01T20:00:48+00:00",
-   "ts": "2026-12-02T04:43:31.313299+00:00"
   }
  },
  "news_title_fp": {
@@ -170710,6 +170713,9 @@
   "c41701a779727a08": {
    "fa": "2026-12-23",
    "en": "2026-12-23"
+  },
+  "4b960638ef4945e2": {
+   "fa": "2026-12-24"
   }
  },
  "news_title_recent": [
