@@ -164963,32 +164963,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-23T21:41:15.531187+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-24T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-23T21:41:18.167554+00:00"
-  },
-  {
    "started_utc": "2026-12-23T22:01:05.840610+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166362,6 +166336,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-24T11:36:20.524631+00:00"
+  },
+  {
+   "started_utc": "2026-12-24T11:43:36.680417+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-24T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+     "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+     "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-24T11:44:03.222666+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168020,7 +168032,8 @@
    "en": "2026-12-24T11:43:40.622289+00:00"
   },
   "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/": {
-   "fa": "2026-12-24T11:43:40.622289+00:00"
+   "fa": "2026-12-24T11:43:40.622289+00:00",
+   "en": "2026-12-24T11:43:40.622289+00:00"
   }
  },
  "news_archive": {
@@ -170974,18 +170987,11 @@
    "en": "2026-12-24"
   },
   "b9f5cca0d7b67b41": {
-   "fa": "2026-12-24"
+   "fa": "2026-12-24",
+   "en": "2026-12-24"
   }
  },
  "news_title_recent": [
-  [
-   "b91b67b23e98e568",
-   "spacewalk begins to install last roll out solar array"
-  ],
-  [
-   "548af7bf03093734",
-   "hubble learns galactic history from stars"
-  ],
   [
    "8d3f32bc5491e7a3",
    "apod 2026 november 6 a farewell to swift"
