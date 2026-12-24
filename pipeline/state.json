@@ -168018,6 +168018,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/": {
    "fa": "2026-12-24T11:43:40.622289+00:00",
    "en": "2026-12-24T11:43:40.622289+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/": {
+   "fa": "2026-12-24T11:43:40.622289+00:00"
   }
  },
  "news_archive": {
@@ -168028,6 +168031,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-24T11:00:56+00:00",
+   "ts": "2026-12-24T11:43:40.622289+00:00"
+  },
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/": {
+   "title": "تلسکوپ هابل ناسا میزبان اتمسفر سیاره است که ستاره را از بین می برد",
+   "summary": "ستاره شناسان با استفاده از هابل سیاره ای را پیدا کردند که اتمسفر آن توسط میدان مغناطیسی ستاره حذف شده و به سمت ستاره هدایت می شود.",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-24T10:00:00+00:00",
    "ts": "2026-12-24T11:43:40.622289+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/": {
@@ -169360,15 +169372,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-02T20:39:32+00:00",
-   "ts": "2026-12-03T05:19:17.351265+00:00"
-  },
-  "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/": {
-   "title": "خدمه اکسپدیشن 74 در مورد ماموریت فکر می کنند، به تیم های روی زمین افتخار می کند",
-   "summary": "در 17 نوامبر، فضانوردان، فضانوردان، خانواده‌های آنها و اعضای نیروی کار ناسا در مرکز فضایی هیوستون گرد هم آمدند تا بازگشت خدمه اکسپدیشن 74 را از یک اکسپدیشن علمی در ایستگاه فضایی بین‌المللی جشن بگیرند. این رویداد همچنین تیم های روی زمین را برای کمک به اطمینان از انجام یک ماموریت ایمن و موفقیت آمیز به رسمیت شناخت. شب با سخنانی از",
-   "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-02T20:22:56+00:00",
    "ts": "2026-12-03T05:19:17.351265+00:00"
   }
  },
@@ -170969,6 +170972,9 @@
   "7592373947594c31": {
    "fa": "2026-12-24",
    "en": "2026-12-24"
+  },
+  "b9f5cca0d7b67b41": {
+   "fa": "2026-12-24"
   }
  },
  "news_title_recent": [
