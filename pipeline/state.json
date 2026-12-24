@@ -167977,9 +167977,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/": {
    "fa": "2026-12-24T13:41:39.367666+00:00",
    "en": "2026-12-24T13:41:39.367666+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/": {
+   "fa": "2026-12-24T19:11:23.117032+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/": {
+   "title": "فضانوردان اولین راهپیمایی فضایی را برای تعمیرات حرارتی کامل کردند",
+   "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:42 بعد از ظهر به پایان رساندند. EST.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-24T18:52:02+00:00",
+   "ts": "2026-12-24T19:11:23.117032+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/": {
    "title": "راهپیمایان فضایی از ایستگاه خارج می شوند تا پمپ معیوب را با پمپ یدکی جایگزین کنند",
    "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:22 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند تا جایگزینی یک ماژول پمپ خراب در یکی از حلقه‌های خنک‌کننده خارجی ایستگاه فضایی را آغاز کنند.",
@@ -169319,15 +169331,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-02T18:18:09+00:00",
-   "ts": "2026-12-03T05:40:48.156987+00:00"
-  },
-  "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/": {
-   "title": "برنامه تالار شهر ناسا در نشست پاییز AGU",
-   "summary": "اتحادیه ژئوفیزیک آمریکا (AGU) 2026 دوشنبه، 7 دسامبر، ساعت 11:45 AMO افتتاحیه عمومی: از زمین تا فضا: مشاهدات اولین نگاه تلسکوپ علمی و رومی ناسا، مدیر ناسا جارد ایساکمن [NASA HQ] 158 – South MC12:15 PMMeeting Generation Next Landsat Magazines ابتکار انتقال نینا پهلوان [سازمان ناساس] کریستوفر نای [GSFC] 2007 – غرب MC6:00 PMNASA هوای فضایی",
-   "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-02T17:04:56+00:00",
    "ts": "2026-12-03T05:40:48.156987+00:00"
   }
  },
@@ -170936,6 +170939,9 @@
   "442aaa597b14e367": {
    "fa": "2026-12-24",
    "en": "2026-12-24"
+  },
+  "7feab1aaa081f3fa": {
+   "fa": "2026-12-24"
   }
  },
  "news_title_recent": [
