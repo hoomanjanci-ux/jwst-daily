@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T19:30:16.835Z",
+ "generated_utc": "2026-12-24T19:50:15.194Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4394,6 +4394,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-5n77h5",
+   "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
+   "title_fa": "فضانوردان اولین راهپیمایی فضایی را برای تعمیرات حرارتی کامل کردند",
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:42 p.m. EST.",
+   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:42 بعد از ظهر به پایان رساندند. EST.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg?w=1600",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-24T18:52:02.000Z"
+  },
+  {
    "slug": "nasa-royd2f",
    "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
    "title_fa": "راهپیمایان فضایی از ایستگاه خارج می شوند تا پمپ معیوب را با پمپ یدکی جایگزین کنند",
@@ -4620,18 +4632,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-21T20:20:18.000Z"
-  },
-  {
-   "slug": "nasa-1qi4839",
-   "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
-   "title_fa": "ناسا اولین بالن فصل 2026-2027 قطب جنوب را پرتاب کرد",
-   "summary": "The first scientific balloon flight of this year’s NASA Long-Duration Balloon campaign from Antarctica reached its float altitude after lifting off from the agency’s facility located near the U.S. National Science Foundation’s McMurdo Station on the Ross Ice Shelf at 9:50 a.m. on Saturday, Dec. 19 NZDT (3:50 p.m. Friday, Dec. 18 EST). The balloon […]",
-   "summary_fa": "اولین پرواز علمی بالن در کمپین بالون طولانی مدت ناسا امسال از قطب جنوب پس از بلند شدن از تأسیسات آژانس واقع در نزدیکی ایستگاه مک‌مردو بنیاد ملی علوم ایالات متحده در فلات یخی راس ساعت 9:50 صبح روز جمعه، 18 دسامبر 19 دسامبر (19 دسامبر 2018) به ارتفاع شناور رسید. EST). بالن",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hrk01034.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T14:06:48.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
