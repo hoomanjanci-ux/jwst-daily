@@ -168016,7 +168016,8 @@
    "en": "2026-12-24T09:35:59.195692+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/": {
-   "fa": "2026-12-24T11:43:40.622289+00:00"
+   "fa": "2026-12-24T11:43:40.622289+00:00",
+   "en": "2026-12-24T11:43:40.622289+00:00"
   }
  },
  "news_archive": {
@@ -170966,7 +170967,8 @@
    "en": "2026-12-24"
   },
   "7592373947594c31": {
-   "fa": "2026-12-24"
+   "fa": "2026-12-24",
+   "en": "2026-12-24"
   }
  },
  "news_title_recent": [
@@ -172173,6 +172175,10 @@
   [
    "7592373947594c31",
    "spacewalkers prepare to fix thermal issue replace pump module"
+  ],
+  [
+   "b9f5cca0d7b67b41",
+   "nasa s hubble telescope spots host star stripping planet s atmosphere"
   ]
  ],
  "combo_seen": {
