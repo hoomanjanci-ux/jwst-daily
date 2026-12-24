@@ -176920,11 +176920,11 @@
    "end": "2026-12-24T03:30:00.000Z",
    "status": "waiting",
    "product": null,
-   "note": null,
+   "note": "no approved paired reserve",
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-24T02:21:11.864809+00:00",
+ "paired_prepare_attempt_utc": "2026-12-24T02:41:03.742199+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
