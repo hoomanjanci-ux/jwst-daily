@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T11:35:05.295Z",
+ "generated_utc": "2026-12-24T11:36:22.414Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4394,6 +4394,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-xc1ytj",
+   "title": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
+   "title_fa": null,
+   "summary": "NASA is streaming live coverage as two astronauts prepare for a spacewalk outside the International Space Station to restore functionality to one of the orbiting complex’s two external cooling loops, which help regulate temperatures. The loop shut down unexpectedly Dec. 21.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926b.jpg?w=1100",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-24T11:00:56.000Z"
+  },
+  {
    "slug": "science-1kae4jg",
    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
    "title_fa": null,
@@ -4620,18 +4632,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-21T12:11:53.000Z"
-  },
-  {
-   "slug": "nasa-c4kc",
-   "title": "Dragon Spacecraft Undocks from Station to Switch Ports",
-   "title_fa": "فضاپیمای Dragon از ایستگاه به سوئیچ پورت باز می شود",
-   "summary": "The SpaceX Dragon spacecraft carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov undocked at 6:20 a.m. EST from the forward-facing port of the International Space Station's Harmony module.",
-   "summary_fa": "فضاپیمای اسپیس ایکس دراگون حامل فضانوردان ناسا جسیکا واتکینز و لوک دیلینی، جاشوا کوتریک فضانورد CSA (آژانس فضایی کانادا) و سرگئی تتریاتنیکوف فضانورد Roscosmos در ساعت 6:20 صبح به وقت شرق از بندرگاه بین‌المللی هارمون رو به جلو در St.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T11:23:01.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
