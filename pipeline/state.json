@@ -26956,15 +26956,21 @@
   },
   "jw09263007001_03201_00001_nrca2_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F150W",
+   "sha256": "164dd9b1071b75136af4ccf114ef43540d83ea9b9760182339e0935716f60204"
   },
   "jw09263007001_03201_00001_nrca4_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F150W",
+   "sha256": "1c4079aeff23274d3d93020f1ad51f68f6d24c3b5044b106f702238f800604b9"
   },
   "jw09263007001_03201_00001_nrcb2_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F150W",
+   "sha256": "12fafe79ceb515df3de472e7f3dba41ba253fe57de4e81d4fb18e791f14f0bf2"
   },
   "jw09263007001_03201_00001_nrcb4_i2d.fits": {
    "channels": {},
@@ -127339,67 +127345,99 @@
   },
   "jw12525111001_0210g_00002_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "3ffa5059d147c4c4745ad83475e800565a533952d4ed572cc79811ed9d17b6bc"
   },
   "jw12525111001_0210g_00001_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "71c457a68eec9ff744d99b8c6ebf6cba2d1b1248635df2acf2076c6ab00a057f"
   },
   "jw12525111001_0210g_00003_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "0ad342e7e4384dfdce1fd0f104add77e86e962b569b13ee7de41ba1d83cfb49c"
   },
   "jw12525111001_0210g_00004_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "d85b004f54821877b8979b5d37adee304019febe770296bcdf5c93044d83b771"
   },
   "jw12525111001_02104_00004_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "e8ec180783bf88aa60e94c466950cfdc9d0c5c20a709e1e04f9246813fb8d521"
   },
   "jw12525111001_02104_00003_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "64cdfdaf563821007533c3790c6f21e632abd6693a590e0bc2eb311198b4be7e"
   },
   "jw12525111001_02104_00002_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "447b76dd8355a809207fbc620de6314df4d14aab4f021fd3b8bff1e3d42ed32e"
   },
   "jw12525111001_02104_00001_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "979621c286a0501124f0a57e59cc572a255082c4a5866de48c80c7729dda95f9"
   },
   "jw12525111001_02108_00003_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "13afb64c2603d019659f3fc679d5b0f8f4df8e2c7e33e828ca00c6eb3a623b78"
   },
   "jw12525111001_02108_00001_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "442b6e25f2679318bdddbd90cc51bd561a0d0d0a91466753e63afdb7281ec884"
   },
   "jw12525111001_0210c_00004_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "a78d5495eb4f2c63ebf80dda1ad91bff1fc9d5a5cdd11f9969b448f7968b5b03"
   },
   "jw12525111001_02108_00002_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "a372ae56cddf4cad716748aafbc341fbc6215f9e9d111b530ba831b2633c927c"
   },
   "jw12525111001_02108_00004_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "874f458964105c87326df9cbea5751057dabefe67d30423b69f6d42691953b17"
   },
   "jw12525111001_0210c_00002_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "def14ae4a96614da7646e5ba6f9164e017f77197ab629c7fd29d1c34d0a5d41d"
   },
   "jw12525111001_0210c_00001_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "411d16e6c334251be7c41377d901ac0a1b880cf7b7e5e2fcb99bb512b2b02362"
   },
   "jw12525111001_0210c_00003_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "3cc47cab3066ba627e9d0dc338d2985b7cbe57bf4ac995b87f7b3aba7b925fc5"
   },
   "jw09263006002_02101_00001_nrca1_cal.fits": {
    "channels": {},
@@ -127883,27 +127921,39 @@
   },
   "jw12525111001_0210g_00002_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "6a05299ba24e89abdc31cd8dcb0f5e1b07122581c31f4f1694b103dc777978e4"
   },
   "jw12525111001_0210g_00001_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "61a6dac2a049985d7a30ef6e5a7dbc65e2870531af4130d5588c13981ccbab41"
   },
   "jw12525111001_0210g_00003_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "e84f98cf345ecf3b04992d75427b5557bf8125872ec2baa5e6306fa681dc4a76"
   },
   "jw12525111001_0210g_00004_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "f2520ff5910388d931bf754229dd15067cc16ab434a5edcdd1703b8f72f15653"
   },
   "jw12525111001_02104_00004_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "6fa8c025808ebd8d27e98463ece94650753c8e373cff7e0ac5e947ef4f38edc7"
   },
   "jw12525111001_02104_00003_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F322W2",
+   "sha256": "74808a83eacc9498b3e63d5397048a18a6458abdcdd6bfd55de57c7001ce0d8a"
   },
   "jw12525111001_02104_00002_nrcblong_rate.fits": {
    "channels": {},
@@ -172056,7 +172106,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-24",
-  "bytes": 444804480
+  "bytes": 830779200
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -176983,7 +177033,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-24T03:01:12.278981+00:00",
+ "paired_prepare_attempt_utc": "2026-12-24T04:16:22.649621+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
