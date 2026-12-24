@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T05:36:18.081Z",
+ "generated_utc": "2026-12-24T05:55:00.095Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4343,6 +4343,18 @@
  ],
  "news": [
   {
+   "slug": "science-9barq5",
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-24T05:05:00.000Z"
+  },
+  {
    "slug": "science-3vev29",
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
    "title_fa": "وبلاگ مریخ‌نورد کنجکاوی، سول‌های 5111-5124: در این فصل تعطیلات در مریخ از مریخ‌نورد لذت ببرید",
@@ -4509,18 +4521,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-22T15:57:10.000Z"
-  },
-  {
-   "slug": "science-k2kpzm",
-   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "title_fa": "APOD: 22 دسامبر 2026 - ستارگان با گایا می رقصند و می خوانند",
-   "summary": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ESA’s Gaia […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 22 دسامبر –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویری از روز رقص ستارگان و",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T05:05:00.000Z"
   },
   {
    "slug": "nasa-106o1vy",
