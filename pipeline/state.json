@@ -164963,32 +164963,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-23T19:06:09.219169+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-24T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-23T19:06:12.292737+00:00"
-  },
-  {
    "started_utc": "2026-12-23T19:21:05.016478+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166367,6 +166341,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-24T09:35:07.732825+00:00"
+  },
+  {
+   "started_utc": "2026-12-24T09:35:55.623924+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-24T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-24T09:36:12.069313+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168017,7 +168027,8 @@
    "en": "2026-12-24T00:07:21.269464+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/": {
-   "fa": "2026-12-24T09:35:59.195692+00:00"
+   "fa": "2026-12-24T09:35:59.195692+00:00",
+   "en": "2026-12-24T09:35:59.195692+00:00"
   }
  },
  "news_archive": {
@@ -170963,14 +170974,11 @@
    "en": "2026-12-24"
   },
   "837df8b1a2e7ae9e": {
-   "fa": "2026-12-24"
+   "fa": "2026-12-24",
+   "en": "2026-12-24"
   }
  },
  "news_title_recent": [
-  [
-   "56ec74aad323985a",
-   "nasa astronauts to answer questions from florida students"
-  ],
   [
    "b91b67b23e98e568",
    "spacewalk begins to install last roll out solar array"
