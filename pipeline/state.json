@@ -164963,38 +164963,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-23T23:16:31.867504+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-24T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-23T23:16:35.463733+00:00"
-  },
-  {
    "started_utc": "2026-12-23T23:21:05.338163+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166379,6 +166347,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-24T12:55:08.617273+00:00"
+  },
+  {
+   "started_utc": "2026-12-24T13:41:35.575374+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-24T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-24T13:41:50.111768+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168041,7 +168045,8 @@
    "en": "2026-12-24T11:43:40.622289+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/": {
-   "fa": "2026-12-24T13:41:39.367666+00:00"
+   "fa": "2026-12-24T13:41:39.367666+00:00",
+   "en": "2026-12-24T13:41:39.367666+00:00"
   }
  },
  "news_archive": {
@@ -170999,14 +171004,11 @@
    "en": "2026-12-24"
   },
   "442aaa597b14e367": {
-   "fa": "2026-12-24"
+   "fa": "2026-12-24",
+   "en": "2026-12-24"
   }
  },
  "news_title_recent": [
-  [
-   "8d3f32bc5491e7a3",
-   "apod 2026 november 6 a farewell to swift"
-  ],
   [
    "83abe7b9dad66cf1",
    "m30 s sparkling stars"
