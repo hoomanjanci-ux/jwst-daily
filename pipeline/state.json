@@ -167990,9 +167990,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/": {
    "fa": "2026-12-24T19:11:23.117032+00:00",
    "en": "2026-12-24T19:11:23.117032+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/": {
+   "fa": "2026-12-25T02:48:37.137670+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/": {
+   "title": "ناسا تاریخ های راهپیمایی فضایی را برای جایگزینی ماژول پمپ ایستگاه فضایی به روز می کند",
+   "summary": "ناسا پوشش خود را زودتر از یکشنبه، 27 دسامبر، برای دومین مورد از سری پیاده‌روی‌های فضایی ایالات متحده ادامه خواهد داد تا عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی را که به تنظیم دما کمک می‌کند، پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، بازگرداند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-24T23:53:35+00:00",
+   "ts": "2026-12-25T02:48:37.137670+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/": {
    "title": "فضانوردان اولین راهپیمایی فضایی را برای تعمیرات حرارتی کامل کردند",
    "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:42 بعد از ظهر به پایان رساندند. EST.",
@@ -169333,15 +169345,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-03T07:12:31+00:00",
    "ts": "2026-12-03T10:05:17.267429+00:00"
-  },
-  "https://www.nasa.gov/image-article/approach-above-africa/": {
-   "title": "رویکرد فراتر از آفریقا",
-   "summary": "در این تصویر 26 نوامبر 2026، یک فضاپیمای باری Progress 97، حامل حدود سه تن غذا، سوخت و آذوقه، به ایستگاه فضایی بین‌المللی بر فراز تپه‌های ماسه‌ای، فلات‌های صخره‌ای و تپه‌های سنگی جدا شده دره صائورا الجزایر نزدیک می‌شود. این فضاپیما در ساعت 7:08 صبح پنجشنبه به وقت شرق به طور مستقل پهلو گرفت. دریافت به روز رسانی در مورد فعالیت ایستگاه فضایی، از جمله",
-   "link": "https://www.nasa.gov/image-article/approach-above-africa/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-02T18:18:09+00:00",
-   "ts": "2026-12-03T05:40:48.156987+00:00"
   }
  },
  "news_title_fp": {
@@ -170953,6 +170956,9 @@
   "7feab1aaa081f3fa": {
    "fa": "2026-12-24",
    "en": "2026-12-24"
+  },
+  "c2e245a8a5e8acb1": {
+   "fa": "2026-12-25"
   }
  },
  "news_title_recent": [
