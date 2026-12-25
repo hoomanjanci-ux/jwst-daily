@@ -164945,6 +164945,15 @@
   "jw10790148001_03201_00003_nrcalong_rate.fits": {
    "channels": {},
    "status": "legacy_v01"
+  },
+  "jw10790148001_03201_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw10790148001_03201_00003_nrca3_rate.fits": {
+   "channels": {}
   }
  },
  "runs": [
@@ -177274,7 +177283,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-25T14:11:07.505878+00:00",
+ "paired_prepare_attempt_utc": "2026-12-25T14:31:10.519006+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
