@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T07:39:14.843Z",
+ "generated_utc": "2026-12-25T08:00:22.502Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4428,18 +4428,6 @@
  ],
  "news": [
   {
-   "slug": "science-1vsxp2c",
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "title_fa": "APOD: 25 دسامبر 2026 - منطقه ستاره‌زا S106: فرشته برفی آسمانی",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 25 دسامبر –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر منطقه شکل گیری ستاره روز",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-25T05:05:00.000Z"
-  },
-  {
    "slug": "nasa-cnpdf0",
    "title": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
    "title_fa": "ناسا تاریخ های راهپیمایی فضایی را برای جایگزینی ماژول پمپ ایستگاه فضایی به روز می کند",
@@ -4488,42 +4476,6 @@
    "date_utc": "2026-12-24T11:00:56.000Z"
   },
   {
-   "slug": "science-1kae4jg",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "title_fa": "تلسکوپ هابل ناسا میزبان اتمسفر سیاره است که ستاره را از بین می برد",
-   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "summary_fa": "ستاره شناسان با استفاده از هابل سیاره ای را پیدا کردند که اتمسفر آن توسط میدان مغناطیسی ستاره حذف شده و به سمت ستاره هدایت می شود.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-24T10:00:00.000Z"
-  },
-  {
-   "slug": "science-9barq5",
-   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "title_fa": "APOD: 24 دسامبر 2026 - خوشه ستاره ای درخت کریسمس در اشعه ایکس",
-   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
-   "summary_fa": "APOD علم APOD APOD: 24 دسامبر 2026 – … APOD امروز آرشیو آثار ارسالی جستجو تقویم APOD RSS آموزش درباره بحث APOD تصویر نجومی روز اپتیکال +",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-24T05:05:00.000Z"
-  },
-  {
-   "slug": "science-3vev29",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "title_fa": "وبلاگ مریخ‌نورد کنجکاوی، سول‌های 5111-5124: در این فصل تعطیلات در مریخ از مریخ‌نورد لذت ببرید",
-   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-   "summary_fa": "نوشته شده توسط لوسی تامپسون، دانشمند ارشد تحقیقاتی، دانشگاه نیوبرانزویک، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 21 دسامبر 2026، من این امتیاز را دارم که آخرین وبلاگ سال خود را بنویسم، در حالی که ما 14 سال از فعالیت های تعطیلات خود را برنامه ریزی می کنیم، و چه سالی برای کنجکاوی و تیم علم و مهندس بود.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T22:42:08.000Z"
-  },
-  {
    "slug": "nasa-1h3vsgx",
    "title": "NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
    "title_fa": "ناسا آماده سازی آزمایش موشک آرتمیس III، ساخت فضاپیما را ارتقا می دهد",
@@ -4548,42 +4500,6 @@
    "date_utc": "2026-12-23T17:35:11.000Z"
   },
   {
-   "slug": "nasa-kfhsrv",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "title_fa": "هواپیماهای بدون سرنشین ماه ناسا در حال شکل گیری در JPL",
-   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
-   "summary_fa": "با الهام از پروازهای پیشگامی که توسط هلیکوپتر ناسا Ingenuity Mars در آسمان سیاره سرخ انجام شده است، ماموریتی برای ارسال گروهی از پهپادهای پرنده به منطقه قطب جنوبی ماه در آزمایشگاه پیشرانش جت آژانس در جنوب کالیفرنیا در حال انجام است. این ماموریت، MoonFall، بخشی از فاز 1 پایگاه ماه، بشریت است",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T17:00:09.000Z"
-  },
-  {
-   "slug": "nasa-1mliae0",
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "title_fa": "مریخ نورد کنجکاوی ناسا به طولانی ترین ماموریت سطحی تبدیل شد",
-   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
-   "summary_fa": "روز چهارشنبه، مریخ نورد کنجکاوی ناسا رکورد طولانی ترین ماموریت عملیاتی بر روی سطح مریخ را شکست و در انتظار این نقطه عطف، سلفی گرفت. از زمان فرود در دهانه گیل در سال 2012، مریخ نورد به مدت 5112 روز مریخی یا sols (یک روز مریخی 24 ساعت و 39 دقیقه است) کار کرده است که یک روز بیشتر است.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T16:02:41.000Z"
-  },
-  {
-   "slug": "nasa-1315t02",
-   "title": "Christmas in Low Earth Orbit",
-   "title_fa": "کریسمس در مدار پایین زمین",
-   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-   "summary_fa": "آنیل منون، فضانورد ناسا، این تصویر را در 17 دسامبر 2026 با عنوان \"در مدار پایین زمین بسیار شبیه کریسمس به نظر می رسد...\" در X منتشر کرد. خدمه ایستگاه فضایی بین المللی روز شکرگزاری، کریسمس، هانوکا، سال نو، تولدها و تعطیلات ملی را در حالی که هر 90 دقیقه دور سیاره می چرخند، علامت گذاری کرده اند. ادامه دهید",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
-   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T15:53:02.000Z"
-  },
-  {
    "slug": "nasa-5oeptw",
    "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
    "title_fa": "LOXSAT برای پیشبرد فناوری‌های برودتی در فضا پرتاب می‌شود",
@@ -4594,42 +4510,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-23T15:16:33.000Z"
-  },
-  {
-   "slug": "science-tf365h",
-   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "title_fa": "APOD: 23 دسامبر 2026 - جسد گمشده در SNR G156.2+5.7",
-   "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 23 دسامبر - … آرشیو APOD امروز مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز گمشده",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T05:05:00.000Z"
-  },
-  {
-   "slug": "nasa-1t5tti6",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "title_fa": "ناسا راه اندازی پشته کوتاه Artemis III، پوشش تست مخزن را تنظیم می کند",
-   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-   "summary_fa": "ناسا در حال آماده شدن برای گامی دیگر به سوی ماموریت آرتمیس III است، زیرا موشک SLS (سیستم پرتاب فضایی) خود به سکوی پرتاب 39B می‌رسد تا در مرکز فضایی کندی این آژانس در فلوریدا آزمایش تانک را انجام دهد. این آژانس نه زودتر از ساعت 6 صبح روز دوشنبه، 28 دسامبر، برای شروع چند ساعته، تقریباً 4 مایلی، هدف قرار داده است.",
-   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T22:28:49.000Z"
-  },
-  {
-   "slug": "nasa-usggaa",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "title_fa": "ناسا راهپیمایی های فضایی ایالات متحده را برای رفع مشکل حرارتی، جایگزینی ماژول پمپ پوشش می دهد",
-   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-   "summary_fa": "پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، ناسا برای بازگرداندن عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی که به تنظیم دما کمک می‌کند، یک سری پیاده‌روی فضایی ایالات متحده را پوشش خواهد داد. اولین پیاده‌روی فضایی قرار است در ساعت 7 صبح روز پنجشنبه 24 دسامبر به وقت شرقی آغاز شود.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T21:57:06.000Z"
   },
   {
    "slug": "science-15gabgv",
