@@ -164915,38 +164915,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-24T16:56:02.086799+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-25T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-24T16:56:05.713824+00:00"
-  },
-  {
    "started_utc": "2026-12-24T17:11:03.867625+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166316,6 +166284,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-25T06:16:04.840934+00:00"
+  },
+  {
+   "started_utc": "2026-12-25T06:30:52.868539+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-25T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-25T06:31:12.270048+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -167990,7 +167994,8 @@
    "en": "2026-12-25T02:48:37.137670+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/": {
-   "fa": "2026-12-25T06:30:58.416895+00:00"
+   "fa": "2026-12-25T06:30:58.416895+00:00",
+   "en": "2026-12-25T06:30:58.416895+00:00"
   }
  },
  "news_archive": {
@@ -170960,14 +170965,11 @@
    "en": "2026-12-25"
   },
   "2275f06d455f9128": {
-   "fa": "2026-12-25"
+   "fa": "2026-12-25",
+   "en": "2026-12-25"
   }
  },
  "news_title_recent": [
-  [
-   "56131ce95093e9ae",
-   "apod 2026 november 7 de gerlache kocher massif"
-  ],
   [
    "5bc87b9becf23402",
    "nasa seeks next generation of explorers to join astronaut corps"
