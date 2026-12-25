@@ -177144,7 +177144,7 @@
   "2026-12-25/09": {
    "start": "2026-12-25T05:30:00.000Z",
    "end": "2026-12-25T06:30:00.000Z",
-   "status": "waiting",
+   "status": "missed",
    "product": null,
    "note": "no approved paired reserve",
    "sender": "cloudflare"
