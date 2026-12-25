@@ -167988,9 +167988,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/": {
    "fa": "2026-12-25T02:48:37.137670+00:00",
    "en": "2026-12-25T02:48:37.137670+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/": {
+   "fa": "2026-12-25T06:30:58.416895+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/": {
+   "title": "APOD: 25 دسامبر 2026 - منطقه ستاره‌زا S106: فرشته برفی آسمانی",
+   "summary": "APOD Science APOD APOD: 2026 25 دسامبر –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر منطقه شکل گیری ستاره روز",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-25T05:05:00+00:00",
+   "ts": "2026-12-25T06:30:58.416895+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/": {
    "title": "ناسا تاریخ های راهپیمایی فضایی را برای جایگزینی ماژول پمپ ایستگاه فضایی به روز می کند",
    "summary": "ناسا پوشش خود را زودتر از یکشنبه، 27 دسامبر، برای دومین مورد از سری پیاده‌روی‌های فضایی ایالات متحده ادامه خواهد داد تا عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی را که به تنظیم دما کمک می‌کند، پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، بازگرداند.",
@@ -169331,15 +169343,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-03T07:56:43+00:00",
    "ts": "2026-12-03T16:49:05.063559+00:00"
-  },
-  "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/": {
-   "title": "وبلاگ کنجکاوی، Sols 5077-5083: بررسی لایه ها",
-   "summary": "نوشته شده توسط آملی رابرتز، دانشمند پژوهشی در دانشگاه جان هاپکینز تاریخ برنامه ریزی زمین: جمعه، 19 نوامبر 2026 این هفته، کنجکاوی بخش بزرگی از زمان اختصاصی علمی خود را به تصویربرداری از این لبه های راه راه زیبا در ارتفاع صدها متری مریخ نورد اختصاص داد. مشاهدات ما شامل یک پانورامای Mastcam 360 درجه بود که زمینه وسیع‌تری از ته‌ها را فراهم می‌کرد.",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-03T07:12:31+00:00",
-   "ts": "2026-12-03T10:05:17.267429+00:00"
   }
  },
  "news_title_fp": {
@@ -170955,6 +170958,9 @@
   "c2e245a8a5e8acb1": {
    "fa": "2026-12-25",
    "en": "2026-12-25"
+  },
+  "2275f06d455f9128": {
+   "fa": "2026-12-25"
   }
  },
  "news_title_recent": [
