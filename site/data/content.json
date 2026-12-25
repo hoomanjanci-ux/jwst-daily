@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T23:59:14.104Z",
+ "generated_utc": "2026-12-25T00:00:40.131Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4394,6 +4394,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-pfkbu7",
+   "title": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+   "title_fa": null,
+   "summary": "NASA will continue its coverage no earlier than Sunday, Dec. 27, for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The U.S. spacewalk 103 is scheduled to […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-24T23:53:35.000Z"
+  },
+  {
    "slug": "nasa-5n77h5",
    "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
    "title_fa": "فضانوردان اولین راهپیمایی فضایی را برای تعمیرات حرارتی کامل کردند",
@@ -4620,18 +4632,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-22T00:40:13.000Z"
-  },
-  {
-   "slug": "nasa-9pwli5",
-   "title": "NASA’s Ascent Spacecraft Completes Initial Thruster Tests",
-   "title_fa": "فضاپیمای صعود ناسا آزمایشات اولیه رانشگر را تکمیل کرد",
-   "summary": "NASA’s APDM (ASCENT Propulsion Dual Mode) spacecraft is officially warming up its engines in low Earth orbit. On Dec. 12, APDM executed the first priming pulses of its chemical thruster. These brief, controlled pulses allow engineers to assess the thruster’s baseline performance and ensure the plumbing and valves are ready for more demanding operations. Then […]",
-   "summary_fa": "فضاپیمای APDM (ASCENT Propulsion Dual Mode) ناسا به طور رسمی موتورهای خود را در مدار پایین زمین گرم می کند. در 12 دسامبر، APDM اولین پالس های پرایمینگ رانشگر شیمیایی خود را اجرا کرد. این پالس‌های کوتاه و کنترل‌شده به مهندسان این امکان را می‌دهد تا عملکرد پایه رانشگر را ارزیابی کنند و اطمینان حاصل کنند که لوله‌کشی و شیرها برای عملیات سخت‌تر آماده هستند. سپس",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/screenshot-16.png",
-   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-21T20:20:18.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
