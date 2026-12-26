@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T05:41:26.869Z",
+ "generated_utc": "2026-12-26T06:16:24.342Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4428,6 +4428,18 @@
  ],
  "news": [
   {
+   "slug": "science-1cb8y6g",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-26T05:05:00.000Z"
+  },
+  {
    "slug": "science-1vsxp2c",
    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
    "title_fa": "APOD: 25 دسامبر 2026 - منطقه ستاره‌زا S106: فرشته برفی آسمانی",
@@ -4618,18 +4630,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-22T22:28:49.000Z"
-  },
-  {
-   "slug": "nasa-usggaa",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "title_fa": "ناسا راهپیمایی های فضایی ایالات متحده را برای رفع مشکل حرارتی، جایگزینی ماژول پمپ پوشش می دهد",
-   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-   "summary_fa": "پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، ناسا برای بازگرداندن عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی که به تنظیم دما کمک می‌کند، یک سری پیاده‌روی فضایی ایالات متحده را پوشش خواهد داد. اولین پیاده‌روی فضایی قرار است در ساعت 7 صبح روز پنجشنبه 24 دسامبر به وقت شرقی آغاز شود.",
-   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T21:57:06.000Z"
   },
   {
    "slug": "science-15gabgv",
