@@ -164959,32 +164959,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-25T17:06:18.310537+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-26T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-25T17:06:21.970369+00:00"
-  },
-  {
    "started_utc": "2026-12-25T17:26:06.245151+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166354,6 +166328,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-26T08:31:21.435856+00:00"
+  },
+  {
+   "started_utc": "2026-12-26T08:48:38.712356+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": "2026-12-26/12",
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "sent",
+    "ready_pairs": 0,
+    "next_window": "2026-12-26T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-26T08:48:51.822989+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168032,7 +168042,8 @@
    "en": "2026-12-25T06:30:58.416895+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/": {
-   "fa": "2026-12-26T08:48:42.191329+00:00"
+   "fa": "2026-12-26T08:48:42.191329+00:00",
+   "en": "2026-12-26T08:48:42.191329+00:00"
   }
  },
  "news_archive": {
@@ -171006,14 +171017,11 @@
    "en": "2026-12-25"
   },
   "287f126d4da76a15": {
-   "fa": "2026-12-26"
+   "fa": "2026-12-26",
+   "en": "2026-12-26"
   }
  },
  "news_title_recent": [
-  [
-   "5bc87b9becf23402",
-   "nasa seeks next generation of explorers to join astronaut corps"
-  ],
   [
    "4d08f0f110a1e893",
    "nasa awards moon base transportation technology science projects"
