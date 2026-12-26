@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T23:46:36.320Z",
+ "generated_utc": "2026-12-26T23:47:45.824Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4428,18 +4428,6 @@
  ],
  "news": [
   {
-   "slug": "nasa-8adk1e",
-   "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module",
-   "title_fa": null,
-   "summary": "After NASA mission managers and engineers met over last two days, the teams have polled “Go” for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Stations’ two external cooling loops, which help regulate temperatures on the orbiting laboratory after one of the loops shutdown unexpectedly on Dec. 21.",
-   "summary_fa": null,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926b-1.jpg?w=1100",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-26T23:25:01.000Z"
-  },
-  {
    "slug": "science-1cb8y6g",
    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
    "title_fa": "APOD: 2026 26 دسامبر - شب پرستاره اثر ژان فرانسوا میله",
@@ -4666,6 +4654,18 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-22T18:11:58.000Z"
+  },
+  {
+   "slug": "nasa-106o1vy",
+   "title": "NASA Troubleshooting Space Station Thermal System Issue",
+   "title_fa": "مشکل سیستم حرارتی ایستگاه فضایی ناسا عیب یابی",
+   "summary": "NASA ground teams are assessing an issue with one of the International Space Station’s two external cooling loops, which help regulate temperatures to keep station systems operating. At approximately 8:30 a.m. CST Monday, the affected loop, known as cooling Loop B, unexpectedly shut down. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating norm",
+   "summary_fa": "تیم‌های زمینی ناسا در حال ارزیابی مشکل یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی هستند که به تنظیم دما برای حفظ عملکرد سیستم‌های ایستگاه کمک می‌کند. تقریباً در ساعت 8:30 صبح دوشنبه CST، حلقه آسیب‌دیده، که به عنوان حلقه خنک‌کننده B شناخته می‌شود، به طور غیرمنتظره‌ای خاموش شد. خدمه امن هستند، و ایستگاه در یک پیکربندی عملیاتی پایدار با حلقه خنک کننده دوم، حلقه A، که به طور عادی کار می کند، باقی می ماند.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-22T00:40:13.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
