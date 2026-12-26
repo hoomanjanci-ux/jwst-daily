@@ -168033,9 +168033,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/": {
    "fa": "2026-12-26T08:48:42.191329+00:00",
    "en": "2026-12-26T08:48:42.191329+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/": {
+   "fa": "2026-12-26T23:57:47.566389+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/": {
+   "title": "ناسا برای جایگزینی ماژول پمپ به راهپیمایی فضایی 103 آمریکا بروید",
+   "summary": "پس از ملاقات مدیران و مهندسان ناسا در دو روز گذشته، تیم‌ها برای دومین بار در یک سری پیاده‌روی فضایی ایالات متحده، «برو» را نظرسنجی کردند تا عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی را بازیابی کنند، که به تنظیم دما در آزمایشگاه در مدار پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در Dec کمک می‌کند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-26T23:25:01+00:00",
+   "ts": "2026-12-26T23:57:47.566389+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/": {
    "title": "APOD: 2026 26 دسامبر - شب پرستاره اثر ژان فرانسوا میله",
    "summary": "APOD Science APOD APOD: 2026 دسامبر 26 –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD Astronomy تصویر شب پرستاره روز توسط",
@@ -169376,15 +169388,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-04T00:28:26+00:00",
    "ts": "2026-12-04T06:08:18.805040+00:00"
-  },
-  "https://www.nasa.gov/image-article/astronaut-installs-irosa/": {
-   "title": "فضانورد IROSA را نصب می کند",
-   "summary": "آنیل منون، فضانورد ناسا، در این عکس 5 نوامبر 2026، پانل آرایه خورشیدی رول-آتش ایستگاه فضایی بین‌المللی (IROSA) را در نمای بیرونی ایستگاه نصب می‌کند. این IROSA نهایی، همراه با هفت مورد دیگر، توان موجود آزمایشگاه مداری را برای تحقیقات و عملیات تا بیش از 160 کیلو وات افزایش می‌دهد. اعتبار تصویر: CSA/Joshua Kutryk",
-   "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-03T15:40:36+00:00",
-   "ts": "2026-12-03T16:49:05.063559+00:00"
   }
  },
  "news_title_fp": {
@@ -171008,6 +171011,9 @@
   "287f126d4da76a15": {
    "fa": "2026-12-26",
    "en": "2026-12-26"
+  },
+  "42b3fc26cd995c6a": {
+   "fa": "2026-12-26"
   }
  },
  "news_title_recent": [
