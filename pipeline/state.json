@@ -164959,40 +164959,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-25T19:42:21.782421+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-26T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {
-     "NASA Blogs": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/blogs/feed/"
-    },
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-25T19:42:24.755875+00:00"
-  },
-  {
    "started_utc": "2026-12-25T20:01:03.580594+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166375,6 +166341,33 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-26T10:35:18.538195+00:00"
+  },
+  {
+   "started_utc": "2026-12-26T10:51:11.887424+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 0,
+    "next_window": "2026-12-26T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-26T10:55:17.962167+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
