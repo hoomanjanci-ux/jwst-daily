@@ -168030,9 +168030,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/": {
    "fa": "2026-12-25T06:30:58.416895+00:00",
    "en": "2026-12-25T06:30:58.416895+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/": {
+   "fa": "2026-12-26T08:48:42.191329+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/": {
+   "title": "APOD: 2026 26 دسامبر - شب پرستاره اثر ژان فرانسوا میله",
+   "summary": "APOD Science APOD APOD: 2026 دسامبر 26 –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD Astronomy تصویر شب پرستاره روز توسط",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-26T05:05:00+00:00",
+   "ts": "2026-12-26T08:48:42.191329+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/": {
    "title": "APOD: 25 دسامبر 2026 - منطقه ستاره‌زا S106: فرشته برفی آسمانی",
    "summary": "APOD Science APOD APOD: 2026 25 دسامبر –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر منطقه شکل گیری ستاره روز",
@@ -169372,15 +169384,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-03T15:40:36+00:00",
-   "ts": "2026-12-03T16:49:05.063559+00:00"
-  },
-  "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/": {
-   "title": "وبلاگ کنجکاوی، Sols 5084–5090: طرح شکرگزاری مملو از علم عالی",
-   "summary": "نوشته شده توسط کاترین اوکانل-کوپر، دانشمند پژوهشی، برنامه ریز استراتژیک APXS و سرپرست بارگذاری بارگذاری/پیوند بالا، دانشگاه نیوبرانزویک، NB، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 23 نوامبر 2026، این پنجشنبه، همکاران آمریکایی ما روز شکرگزاری را جشن خواهند گرفت، فرصتی برای توقف، استراحت و استراحت با دوستان و دوستان. قطعا تیم MSL",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-03T07:56:43+00:00",
    "ts": "2026-12-03T16:49:05.063559+00:00"
   }
  },
@@ -171001,6 +171004,9 @@
   "2275f06d455f9128": {
    "fa": "2026-12-25",
    "en": "2026-12-25"
+  },
+  "287f126d4da76a15": {
+   "fa": "2026-12-26"
   }
  },
  "news_title_recent": [
