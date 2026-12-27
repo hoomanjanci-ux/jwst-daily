@@ -168037,9 +168037,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/": {
    "fa": "2026-12-26T23:57:47.566389+00:00",
    "en": "2026-12-26T23:57:47.566389+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/": {
+   "fa": "2026-12-27T06:03:20.804027+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/": {
+   "title": "APOD: 2026 27 دسامبر: شهاب سنگ جوزا بر فراز آبشار مانگیو",
+   "summary": "APOD Science APOD APOD: 2026، 27 دسامبر:… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز شهاب‌سنگ‌های Geminid با شرح اصلی",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-27T05:05:00+00:00",
+   "ts": "2026-12-27T06:03:20.804027+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/": {
    "title": "ناسا برای جایگزینی ماژول پمپ به راهپیمایی فضایی 103 آمریکا بروید",
    "summary": "پس از ملاقات مدیران و مهندسان ناسا در دو روز گذشته، تیم‌ها برای دومین بار در یک سری پیاده‌روی فضایی ایالات متحده، «برو» را نظرسنجی کردند تا عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی را بازیابی کنند، که به تنظیم دما در آزمایشگاه در مدار پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در Dec کمک می‌کند.",
@@ -169380,15 +169392,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-03T21:14:28+00:00",
    "ts": "2026-12-04T06:24:03.286473+00:00"
-  },
-  "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/": {
-   "title": "ناسا اروپا Clipper کمک گرانشی زمین را با موفقیت کامل کرد",
-   "summary": "در ساعت 15:14 در روز سه‌شنبه، 3 دسامبر، در EST، ناسا اروپا Clipper در ارتفاع تنها 2006 مایل (3228 کیلومتر) کنار زمین حرکت کرد. این فضاپیما در وضعیت خوبی قرار دارد، به طور عادی کار می کند و در مسیر قمر مشتری یعنی اروپا قرار دارد، جایی که در سال 2030 به آنجا خواهد رسید. دانشمندان از این فرصت برای کالیبره کردن مجموعه فضاپیما استفاده کردند.",
-   "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-04T00:28:26+00:00",
-   "ts": "2026-12-04T06:08:18.805040+00:00"
   }
  },
  "news_title_fp": {
@@ -171016,6 +171019,9 @@
   "42b3fc26cd995c6a": {
    "fa": "2026-12-26",
    "en": "2026-12-26"
+  },
+  "efc1ac794f7f141f": {
+   "fa": "2026-12-27"
   }
  },
  "news_title_recent": [
