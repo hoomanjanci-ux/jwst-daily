@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T05:40:08.474Z",
+ "generated_utc": "2026-12-27T05:56:13.180Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4428,6 +4428,18 @@
  ],
  "news": [
   {
+   "slug": "science-1r2ecqf",
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-27T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-8adk1e",
    "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module",
    "title_fa": "ناسا برای جایگزینی ماژول پمپ به راهپیمایی فضایی 103 آمریکا بروید",
@@ -4630,18 +4642,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-23T05:05:00.000Z"
-  },
-  {
-   "slug": "nasa-1t5tti6",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "title_fa": "ناسا راه اندازی پشته کوتاه Artemis III، پوشش تست مخزن را تنظیم می کند",
-   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-   "summary_fa": "ناسا در حال آماده شدن برای گامی دیگر به سوی ماموریت آرتمیس III است، زیرا موشک SLS (سیستم پرتاب فضایی) خود به سکوی پرتاب 39B می‌رسد تا در مرکز فضایی کندی این آژانس در فلوریدا آزمایش تانک را انجام دهد. این آژانس نه زودتر از ساعت 6 صبح روز دوشنبه، 28 دسامبر، برای شروع چند ساعته، تقریباً 4 مایلی، هدف قرار داده است.",
-   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-22T22:28:49.000Z"
   },
   {
    "slug": "science-15gabgv",
