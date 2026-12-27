@@ -168047,6 +168047,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/": {
    "fa": "2026-12-27T13:53:06.443546+00:00",
    "en": "2026-12-27T13:53:06.443546+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/": {
+   "fa": "2026-12-27T13:53:06.443546+00:00"
   }
  },
  "news_archive": {
@@ -168057,6 +168060,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-27T12:21:42+00:00",
+   "ts": "2026-12-27T13:53:06.443546+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/": {
+   "title": "فضانوردان برای ادامه تعمیرات حرارتی برای پیاده روی فضایی آماده می شوند",
+   "summary": "ناسا همزمان با آماده شدن دو فضانورد برای دومین راهپیمایی فضایی ایالات متحده برای بازگرداندن عملکرد یکی از دو حلقه خنک کننده خارجی ایستگاه فضایی بین المللی، پوشش زنده را پخش می کند. این حلقه‌ها به تنظیم دمای آزمایشگاه در مدار کمک می‌کنند و یکی از آنها به طور غیرمنتظره‌ای در 21 دسامبر خاموش می‌شود.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-27T11:03:52+00:00",
    "ts": "2026-12-27T13:53:06.443546+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/": {
@@ -169390,15 +169402,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-03T19:00:01+00:00",
    "ts": "2026-12-04T07:07:10.255905+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/": {
-   "title": "APOD: 4 دسامبر 2026 - بخش شمالی عطارد از دیدگاه BepiColombo",
-   "summary": "APOD Science APOD APOD: 2026 4 دسامبر -… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز عطارد شمالی از",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-04T05:05:00+00:00",
-   "ts": "2026-12-04T06:24:03.286473+00:00"
   }
  },
  "news_title_fp": {
@@ -171034,6 +171037,9 @@
   "4c24fa66b0bba139": {
    "fa": "2026-12-27",
    "en": "2026-12-27"
+  },
+  "e98a4a45af3e223d": {
+   "fa": "2026-12-27"
   }
  },
  "news_title_recent": [
