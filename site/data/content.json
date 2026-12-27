@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T19:14:05.991Z",
+ "generated_utc": "2026-12-27T19:25:13.047Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4428,6 +4428,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1sdwg7b",
+   "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+   "title_fa": "Spacewalkers با موفقیت ماژول پمپ یدکی را نصب کردند",
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:23 p.m. EST after six hours and nine minutes.",
+   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:23 بعد از ظهر به پایان رساندند. EST بعد از شش ساعت و نه دقیقه.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg?w=1200",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-27T18:56:46.000Z"
+  },
+  {
    "slug": "nasa-5qvdse",
    "title": "Second Spacewalk Begins to Replace Failed Pump Module",
    "title_fa": "دومین راهپیمایی فضایی شروع به جایگزینی ماژول خراب پمپ می کند",
@@ -4642,18 +4654,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-23T15:53:02.000Z"
-  },
-  {
-   "slug": "nasa-5oeptw",
-   "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
-   "title_fa": "LOXSAT برای پیشبرد فناوری‌های برودتی در فضا پرتاب می‌شود",
-   "summary": "The Liquid Oxygen Flight Demonstration, or LOXSAT payload successfully lifted off at 12:16 a.m. EST Wednesday, Dec. 23, beginning a mission that aims to advance technologies for storing and transferring cryogenic propellants in space. Developed by Eta Space through a NASA Tipping Point contract, LOXSAT launched aboard a Rocket Lab Electron rocket from Launch Complex […]",
-   "summary_fa": "نمایش پرواز اکسیژن مایع یا محموله LOXSAT در ساعت 12:16 بامداد چهارشنبه، 23 دسامبر، با موفقیت از زمین بلند شد و ماموریتی را آغاز کرد که هدف آن پیشرفت فناوری برای ذخیره و انتقال پیشرانه های برودتی در فضا است. LOXSAT که توسط Eta Space از طریق قرارداد Tipping Point ناسا توسعه داده شده است، با موشک Rocket Lab Electron از مجتمع پرتاب پرتاب شد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/loxsat-blog-image.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-23T15:16:33.000Z"
   },
   {
    "slug": "science-tf365h",
