@@ -168043,9 +168043,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/": {
    "fa": "2026-12-27T06:03:20.804027+00:00",
    "en": "2026-12-27T06:03:20.804027+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/": {
+   "fa": "2026-12-27T13:53:06.443546+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/": {
+   "title": "دومین راهپیمایی فضایی شروع به جایگزینی ماژول خراب پمپ می کند",
+   "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:14 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند. در طول راهپیمایی فضایی ایالات متحده 103، اعضای خدمه به تعویض یک ماژول پمپ خراب که یکی از حلقه های خنک کننده خارجی ایستگاه را پشتیبانی می کند (حلقه B) ادامه خواهند داد.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-27T12:21:42+00:00",
+   "ts": "2026-12-27T13:53:06.443546+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/": {
    "title": "APOD: 2026 27 دسامبر: شهاب سنگ جوزا بر فراز آبشار مانگیو",
    "summary": "APOD Science APOD APOD: 2026، 27 دسامبر:… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز شهاب‌سنگ‌های Geminid با شرح اصلی",
@@ -169385,15 +169397,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-04T05:05:00+00:00",
-   "ts": "2026-12-04T06:24:03.286473+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/": {
-   "title": "لوری گلیز، رئیس پرواز فضایی انسانی ناسا پس از 19 سال بازنشسته می شود",
-   "summary": "دکتر لوری گلیز، معاون مدیر اداره ماموریت پروازهای فضایی انسانی (HSMD) در مقر ناسا در واشنگتن، از روز پنجشنبه، 31 دسامبر، بازنشسته خواهد شد. او بیش از 19 سال در آژانس خدمت کرده است. گلیز تلاش‌های ناسا برای پروازهای فضایی انسانی را در یک زمان مهم برای کشور رهبری کرد، زیرا ناسا آمریکایی‌ها را به محیط ماه بازگرداند.",
-   "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-03T21:14:28+00:00",
    "ts": "2026-12-04T06:24:03.286473+00:00"
   }
  },
@@ -171026,6 +171029,9 @@
   "efc1ac794f7f141f": {
    "fa": "2026-12-27",
    "en": "2026-12-27"
+  },
+  "4c24fa66b0bba139": {
+   "fa": "2026-12-27"
   }
  },
  "news_title_recent": [
