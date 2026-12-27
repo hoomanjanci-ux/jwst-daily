@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T11:50:15.429Z",
+ "generated_utc": "2026-12-27T12:40:33.136Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4428,6 +4428,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-5qvdse",
+   "title": "Second Spacewalk Begins to Replace Failed Pump Module",
+   "title_fa": null,
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:14 a.m. EST outside the International Space Station. During U.S. spacewalk 103, the crew members will continue replacing a failed pump module supporting one of the station’s external cooling loops (Loop B).",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-kutryk-useva-102-122726c.jpg?w=1200",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-27T12:21:42.000Z"
+  },
+  {
+   "slug": "nasa-1t2zqh",
+   "title": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
+   "title_fa": null,
+   "summary": "NASA is streaming live coverage as two astronauts prepare for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate temperatures aboard the orbiting laboratory, and one shut down unexpectedly on Dec. 21.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926a.jpg?w=1100",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-27T11:03:52.000Z"
+  },
+  {
    "slug": "science-1r2ecqf",
    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
    "title_fa": "APOD: 2026 27 دسامبر: شهاب سنگ جوزا بر فراز آبشار مانگیو",
@@ -4642,30 +4666,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-23T05:05:00.000Z"
-  },
-  {
-   "slug": "science-15gabgv",
-   "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
-   "title_fa": null,
-   "summary": "For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and the first of that data reached NASA’s Deep Space Network on Dec. 19. Voyager 1 stopped […]",
-   "summary_fa": null,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/images/1_Voyager_artist_concept.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-22T20:21:04.000Z"
-  },
-  {
-   "slug": "science-1e0lnvd",
-   "title": "NASA’s Roman Coronagraph Achieves Key Goal",
-   "title_fa": "کرونوگراف رُمان ناسا به هدف اصلی خود رسید",
-   "summary": "The Coronagraph Instrument on NASA’s Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor of more than 10 million. This surpasses the minimum level of achievement required by the agency […]",
-   "summary_fa": "ابزار کورونوگراف تلسکوپ فضایی نانسی گریس رومن ناسا از یک نقطه عطف مهم عبور کرد. این ابزار که نور ستارگان دوردست را مهار می‌کند تا سیارات کم‌نور اطراف آنها را آشکار کند، نور یک ستاره را بیش از 10 میلیون برابر مسدود کرد. این میزان از حداقل سطح عملکرد مورد نیاز ناسا فراتر است.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/web-images/1-main-image.jpg?w=2048&h=1368&fit=clip",
-   "link": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-22T18:11:58.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
