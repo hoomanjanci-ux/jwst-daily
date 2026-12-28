@@ -2391,7 +2391,7 @@
   },
   "jw10678135001_02101_00001_nrca3_i2d.fits": {
    "channels": {},
-   "status": "analyzed",
+   "status": "ready",
    "score": 52.92,
    "analyzed_utc": "2026-10-31T05:33:07.618749+00:00",
    "analysis": "analyses/2026/10/31/jw10678135001_02101_00001_nrca3_i2d.fits.json",
@@ -2411,7 +2411,61 @@
    "combo": "|NIRCAM|F212N",
    "sha256": "f3ee203efb669d0ff190bde478da7856325df7ec0fe2fa9fa15b4cfd9c8ea405",
    "bytes": 119047680,
-   "published_utc": null
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.7143,
+      "brightness": 0.7001,
+      "range": 1.0,
+      "roi": 0.5292,
+      "score": 82.73
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 25526,
+      "brightest_quadrant_percent": 34.847,
+      "width": 2058,
+      "height": 2064,
+      "sample_stride": 3,
+      "sample_count": 462985,
+      "finite_fraction": 0.980967,
+      "median": 4.2741289138793945,
+      "robust_scatter": 2.474059481906891,
+      "above_5scatter_percent": 5.5134,
+      "p99_above_median_scatter": 34.083,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.7143,
+      "brightness": 0.7001,
+      "range": 1.0,
+      "roi": 0.5292,
+      "score": 82.73
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 25526,
+      "brightest_quadrant_percent": 34.847,
+      "width": 2058,
+      "height": 2064,
+      "sample_stride": 3,
+      "sample_count": 462985,
+      "finite_fraction": 0.980967,
+      "median": 4.2741289138793945,
+      "robust_scatter": 2.474059481906891,
+      "above_5scatter_percent": 5.5134,
+      "p99_above_median_scatter": 34.083,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-28T08:35:55.324373+00:00"
   },
   "jw12522082001_0310n_00005_nrcalong_rate.fits": {
    "channels": {
@@ -177357,7 +177411,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-28T08:11:02.713164+00:00",
+ "paired_prepare_attempt_utc": "2026-12-28T08:31:19.313627+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
