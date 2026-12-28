@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T20:47:49.880Z",
+ "generated_utc": "2026-12-28T21:10:15.941Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4530,6 +4530,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-g6ea6v",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "title_fa": null,
+   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-28T20:58:44.000Z"
+  },
+  {
    "slug": "nasa-ibfwq2",
    "title": "Webb Telescope Brings Hidden Stars to Light",
    "title_fa": "تلسکوپ وب ستاره های پنهان را به نور می آورد",
@@ -4720,18 +4732,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-24T05:05:00.000Z"
-  },
-  {
-   "slug": "science-3vev29",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "title_fa": "وبلاگ مریخ‌نورد کنجکاوی، سول‌های 5111-5124: در این فصل تعطیلات در مریخ از مریخ‌نورد لذت ببرید",
-   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-   "summary_fa": "نوشته شده توسط لوسی تامپسون، دانشمند ارشد تحقیقاتی، دانشگاه نیوبرانزویک، کانادا تاریخ برنامه ریزی زمین: دوشنبه، 21 دسامبر 2026، من این امتیاز را دارم که آخرین وبلاگ سال خود را بنویسم، در حالی که ما 14 سال از فعالیت های تعطیلات خود را برنامه ریزی می کنیم، و چه سالی برای کنجکاوی و تیم علم و مهندس بود.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T22:42:08.000Z"
   },
   {
    "slug": "nasa-1h3vsgx",
