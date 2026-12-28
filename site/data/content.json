@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T06:55:35.838Z",
+ "generated_utc": "2026-12-28T07:45:18.140Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,23 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw11079002001-04105-00009-nrca4-rate",
+   "product": "jw11079002001_04105_00009_nrca4_rate.fits",
+   "published_utc": "2026-12-28T07:44:50.484792+00:00",
+   "target": "2MASS J17430448+6655015",
+   "instrument": "NIRCAM",
+   "detector": "NRCA4",
+   "filter": "F070W",
+   "obs_date": "2026-10-01",
+   "proposal": "11079",
+   "score": 36.16,
+   "quality_score": 73.89,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw10790213001-05201-00003-nrcalong-rate",
    "product": "jw10790213001_05201_00003_nrcalong_rate.fits",
