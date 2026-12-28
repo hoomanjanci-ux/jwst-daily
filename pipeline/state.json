@@ -124700,15 +124700,21 @@
   },
   "jw12525108001_02104_00007_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "24f9453af6387b07f5a85ba8fe4a5833ceb127f0ed2eabcb877b4463100f7a2a"
   },
   "jw12525108001_02104_00006_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "9a743541db809c3e2c6563e43d74383b7fdbd06747b7a4a372fbcfb0bbed1d37"
   },
   "jw12525108001_02104_00001_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "cdf1391dfb8501cc69803a8026c9a6924d6746ca7e05f55538b5fcf2eb55c3d1"
   },
   "jw12525108001_02106_00007_nrcb1_cal.fits": {
    "channels": {},
@@ -124724,7 +124730,9 @@
   },
   "jw12525108001_02104_00004_nrcblong_cal.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "98e406f0cceeb963e8436bc28433a91aedc82bf9e64f3b70ab6787e19bc0c8ed"
   },
   "jw12525108001_02106_00003_nrcb1_cal.fits": {
    "channels": {},
@@ -124750,23 +124758,33 @@
   },
   "jw12525108001_02104_00002_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "eb000c9dfd1d0616312a59f745251bc778e369603c4f55e851794855f4382888"
   },
   "jw12525108001_02104_00005_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "534c18ec0bdfcf2466afdb4dc953463c656a8485518b7a63292c7eb9cdc02ea0"
   },
   "jw12525108001_02104_00007_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "b71881e4224c31642773214c2baa5f12a9995e9b94683234aa9dbef760a4111c"
   },
   "jw12525108001_02104_00006_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "2732644a18652a9e4cefbda272d6f3045eab27e0563cc74494cb9f617ad97282"
   },
   "jw12525108001_02104_00001_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "745f19a357a85c420c35b67f1c10de1a989522b00c9a8ddc0b857ac3cfe6128c"
   },
   "jw12525108001_02106_00007_nrcb1_rate.fits": {
    "channels": {},
@@ -124784,7 +124802,9 @@
   },
   "jw12525108001_02104_00004_nrcblong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "BD+60 1753|NIRCAM|F444W",
+   "sha256": "7e7ba9971bbc55753fb6ff6bf192f0ce55e95238f95b108b63dbfa28737db042"
   },
   "jw12525108001_02106_00003_nrcb1_rate.fits": {
    "channels": {},
@@ -172589,7 +172609,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-28",
-  "bytes": 884427840
+  "bytes": 898810560
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -177400,7 +177420,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-28T10:06:06.854138+00:00",
+ "paired_prepare_attempt_utc": "2026-12-28T10:26:04.178443+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
