@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T12:45:27.078Z",
+ "generated_utc": "2026-12-28T13:33:58.878Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4530,6 +4530,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-183voe3",
+   "title": "Artemis III SLS Short Stack Rolls to Pad for Tanking Test",
+   "title_fa": null,
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft, began rolling to Launch Pad 39B shortly after 6 a.m. EST on Monday, Dec. 28, at the agency’s Kennedy Space Center in Florida. A live feed […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/sls-short-stack-roll-out-dec-2026.jpg?w=2048",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-28T12:38:40.000Z"
+  },
+  {
    "slug": "science-mt32h5",
    "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
    "title_fa": "APOD: 28 دسامبر 2026 - تاج ماه، هاله و کمان بر فراز منیتوبا",
@@ -4720,18 +4732,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-23T19:20:32.000Z"
-  },
-  {
-   "slug": "nasa-1blbl5j",
-   "title": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
-   "title_fa": "خدمه اکسپدیشن ۷۵ برای پیاده روی فضایی شب کریسمس آماده می شوند",
-   "summary": "Expedition 75 is preparing for a pair of spacewalks to replace a failed external pump module that circulates ammonia to cool International Space Station systems. The first spacewalk will see two astronauts exit the orbital outpost on Christmas Eve for the thermal maintenance job in the vacuum of space. Flight engineers Anil Menon of NASA […]",
-   "summary_fa": "اکسپدیشن 75 در حال آماده شدن برای یک جفت پیاده روی فضایی برای جایگزینی یک ماژول پمپ خارجی شکست خورده است که آمونیاک را برای خنک کردن سیستم های ایستگاه فضایی بین المللی به گردش در می آورد. اولین راهپیمایی فضایی شاهد خروج دو فضانورد از پاسگاه مداری در شب کریسمس برای انجام تعمیرات حرارتی در خلاء فضا خواهد بود. مهندسان پرواز آنیل منون از ناسا",
-   "image": "https://images-assets.nasa.gov/image/iss075e0311075/iss075e0311075~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-23T17:35:11.000Z"
   },
   {
    "slug": "nasa-kfhsrv",
