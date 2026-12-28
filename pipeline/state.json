@@ -168235,7 +168235,8 @@
    "en": "2026-12-28T07:55:28.531369+00:00"
   },
   "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/": {
-   "fa": "2026-12-28T18:51:16.713119+00:00"
+   "fa": "2026-12-28T18:51:16.713119+00:00",
+   "en": "2026-12-28T18:51:16.713119+00:00"
   }
  },
  "news_archive": {
@@ -171237,7 +171238,8 @@
    "en": "2026-12-28"
   },
   "5126221e9cba01f6": {
-   "fa": "2026-12-28"
+   "fa": "2026-12-28",
+   "en": "2026-12-28"
   }
  },
  "news_title_recent": [
@@ -172444,6 +172446,10 @@
   [
    "5126221e9cba01f6",
    "webb telescope brings hidden stars to light"
+  ],
+  [
+   "aa2871e984f158a6",
+   "artemis iii sls short stack rolls to pad for tanking test"
   ]
  ],
  "combo_seen": {
