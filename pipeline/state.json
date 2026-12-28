@@ -168233,9 +168233,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/": {
    "fa": "2026-12-28T07:55:28.531369+00:00",
    "en": "2026-12-28T07:55:28.531369+00:00"
+  },
+  "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/": {
+   "fa": "2026-12-28T18:51:16.713119+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/": {
+   "title": "تلسکوپ وب ستاره های پنهان را به نور می آورد",
+   "summary": "NGC 602، یک خوشه ستاره ای در ابر ماژلانی کوچک، در این تصویر 18 دسامبر از تلسکوپ فضایی جیمز وب ناسا نشان داده شده است. این منطقه احتمالاً ۸ میلیون سال پیش، زمانی که دو پوسته گاز هیدروژن به یکدیگر برخورد کردند، سفر ستاره‌زایی خود را آغاز کرد. اولین ستاره ها در اینجا شروع به درخشش 4 یا 5 میلیون کردند",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-28T15:13:01+00:00",
+   "ts": "2026-12-28T18:51:16.713119+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/": {
    "title": "APOD: 28 دسامبر 2026 - تاج ماه، هاله و کمان بر فراز منیتوبا",
    "summary": "APOD Science APOD APOD: 2026 دسامبر 28 –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تاج ماه، هاله،",
@@ -169575,15 +169587,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-03T18:00:00+00:00",
-   "ts": "2026-12-04T09:17:42.560574+00:00"
-  },
-  "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/": {
-   "title": "من آرتمیس هستم: پاتریشیا اورتیز",
-   "summary": "هنگامی که کپسول اوریون در طی پرواز آزمایشی تاریخی آرتمیس II وارد جو زمین شد، پاتریشیا اورتیز روی سپر حرارتی متمرکز شد. تیم او سیستمی برای جمع‌آوری داده‌های تشعشعات لایه شوک در هنگام ورود به اتمسفر طراحی کرد که به بهبود ایمنی فضانوردان برای مأموریت‌های آینده کمک می‌کند. اورتیز سرپرست پروژه های فضایی و مشارکت در پرواز آرمسترانگ ناسا است.",
-   "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-03T17:00:00+00:00",
    "ts": "2026-12-04T09:17:42.560574+00:00"
   }
  },
@@ -171232,6 +171235,9 @@
   "e0001f305698be80": {
    "fa": "2026-12-28",
    "en": "2026-12-28"
+  },
+  "5126221e9cba01f6": {
+   "fa": "2026-12-28"
   }
  },
  "news_title_recent": [
