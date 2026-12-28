@@ -168248,9 +168248,21 @@
   },
   "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/": {
    "en": "2026-12-28T18:51:16.713119+00:00"
+  },
+  "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/": {
+   "fa": "2026-12-28T22:45:31.167682+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/": {
+   "title": "ناسا و شرکای توافق آرتمیس برای اکتشاف ماه شتاب ایجاد می کنند",
+   "summary": "ناسا در سال 2027 با 40 درصد از کشورهای جهان از طریق توافقنامه آرتمیس با این آژانس همکاری خواهد کرد تا اکتشافات فضایی شفاف، صلح آمیز، مسئولانه و ایمن را پیش ببرد. با این رشد، حدود دو سوم کشورهای طرف معاهده فضای ماورای جو در سال 1967 نیز توافقنامه آرتمیس را امضا کرده اند. رکورد 20 کشور",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-28T20:58:44+00:00",
+   "ts": "2026-12-28T22:45:31.167682+00:00"
+  },
   "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/": {
    "title": "تلسکوپ وب ستاره های پنهان را به نور می آورد",
    "summary": "NGC 602، یک خوشه ستاره ای در ابر ماژلانی کوچک، در این تصویر 18 دسامبر از تلسکوپ فضایی جیمز وب ناسا نشان داده شده است. این منطقه احتمالاً ۸ میلیون سال پیش، زمانی که دو پوسته گاز هیدروژن به یکدیگر برخورد کردند، سفر ستاره‌زایی خود را آغاز کرد. اولین ستاره ها در اینجا شروع به درخشش 4 یا 5 میلیون کردند",
@@ -169591,15 +169603,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-02T15:45:00+00:00",
    "ts": "2026-12-04T15:05:47.751710+00:00"
-  },
-  "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
-   "title": "اولین بخش از پروژه موتور جت هیبریدی ناسا موفقیت آمیز بود",
-   "summary": "برای سال‌ها، ناسا با شرکای صنعتی کار کرده است تا موتور هواپیمای هیبریدی را فعال کند که کارآمدتر از بهترین موتورهای کلاس مدرن باشد. اکنون، با پایان کار در نیمه راه، ناسا وارد مرحله جدیدی از فشار خود می شود تا این فناوری را در سریع ترین زمان ممکن به بازار عرضه کند. زمانی که تقریباً پنج سال راه اندازی شد",
-   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-03T18:00:00+00:00",
-   "ts": "2026-12-04T09:17:42.560574+00:00"
   }
  },
  "news_title_fp": {
@@ -171254,6 +171257,9 @@
   },
   "aa2871e984f158a6": {
    "en": "2026-12-28"
+  },
+  "fd32c4b4f3aa943d": {
+   "fa": "2026-12-28"
   }
  },
  "news_title_recent": [
