@@ -165188,32 +165188,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-27T17:21:06.175813+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-28T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-27T17:21:09.148288+00:00"
-  },
-  {
    "started_utc": "2026-12-27T17:41:05.804648+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166582,6 +166556,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-28T07:51:11.451940+00:00"
+  },
+  {
+   "started_utc": "2026-12-28T07:55:24.022815+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-28T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-28T07:55:39.383233+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168284,7 +168294,8 @@
    "en": "2026-12-27T19:06:29.288868+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/": {
-   "fa": "2026-12-28T07:55:28.531369+00:00"
+   "fa": "2026-12-28T07:55:28.531369+00:00",
+   "en": "2026-12-28T07:55:28.531369+00:00"
   }
  },
  "news_archive": {
@@ -171282,14 +171293,11 @@
    "en": "2026-12-27"
   },
   "e0001f305698be80": {
-   "fa": "2026-12-28"
+   "fa": "2026-12-28",
+   "en": "2026-12-28"
   }
  },
  "news_title_recent": [
-  [
-   "8d06edbfb8b4cf9d",
-   "astronauts across generations share the stage"
-  ],
   [
    "95b0fc79158edd7a",
    "max power nasa s inaugural aerospace expo ignites america s future"
