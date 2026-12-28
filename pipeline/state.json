@@ -172567,142 +172567,6 @@
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
-  "2026-11-13/18": {
-   "start": "2026-11-13T14:30:00.000Z",
-   "end": "2026-11-13T15:30:00.000Z",
-   "status": "sent",
-   "product": "jw06882001001_04101_00002_nrcb4_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       346,
-       347,
-       348,
-       349
-      ],
-      "utc": "2026-11-13T14:30:37.781Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       341,
-       342,
-       343,
-       344
-      ],
-      "utc": "2026-11-13T14:30:36.752Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-13T14:30:38.040Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-13/12": {
-   "start": "2026-11-13T08:30:00.000Z",
-   "end": "2026-11-13T09:30:00.000Z",
-   "status": "sent",
-   "product": "jw09637203001_03103_00001_nrca2_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       342,
-       343,
-       344,
-       345
-      ],
-      "utc": "2026-11-13T08:30:37.809Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       337,
-       338,
-       339,
-       340
-      ],
-      "utc": "2026-11-13T08:30:36.817Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-13T08:30:38.040Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-13/09": {
-   "start": "2026-11-13T05:30:00.000Z",
-   "end": "2026-11-13T06:30:00.000Z",
-   "status": "sent",
-   "product": "jw06570018001_03106_00004_nrcalong_rate.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       338,
-       339,
-       340,
-       341
-      ],
-      "utc": "2026-11-13T05:30:35.394Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       333,
-       334,
-       335,
-       336
-      ],
-      "utc": "2026-11-13T05:30:34.674Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-13T05:30:35.497Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-13/06": {
-   "start": "2026-11-13T02:30:00.000Z",
-   "end": "2026-11-13T03:30:00.000Z",
-   "status": "sent",
-   "product": "jw12517014001_03104_00004_nrcb1_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       334,
-       335,
-       336,
-       337
-      ],
-      "utc": "2026-11-13T02:30:36.403Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       329,
-       330,
-       331,
-       332
-      ],
-      "utc": "2026-11-13T02:30:35.562Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-13T02:30:36.624Z",
-   "sender": "cloudflare"
-  },
   "2026-11-14/18": {
    "start": "2026-11-14T14:30:00.000Z",
    "end": "2026-11-14T15:30:00.000Z",
@@ -177398,9 +177262,41 @@
    },
    "completed_utc": "2026-12-28T02:30:37.397Z",
    "sender": "cloudflare"
+  },
+  "2026-12-29/18": {
+   "start": "2026-12-29T14:30:00.000Z",
+   "end": "2026-12-29T15:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2026-12-29/12": {
+   "start": "2026-12-29T08:30:00.000Z",
+   "end": "2026-12-29T09:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2026-12-29/09": {
+   "start": "2026-12-29T05:30:00.000Z",
+   "end": "2026-12-29T06:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2026-12-29/06": {
+   "start": "2026-12-29T02:30:00.000Z",
+   "end": "2026-12-29T03:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-28T19:56:25.592025+00:00",
+ "paired_prepare_attempt_utc": "2026-12-28T20:46:08.430272+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
