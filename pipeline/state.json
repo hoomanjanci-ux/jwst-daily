@@ -168282,9 +168282,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/": {
    "fa": "2026-12-27T19:06:29.288868+00:00",
    "en": "2026-12-27T19:06:29.288868+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/": {
+   "fa": "2026-12-28T07:55:28.531369+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/": {
+   "title": "APOD: 28 دسامبر 2026 - تاج ماه، هاله و کمان بر فراز منیتوبا",
+   "summary": "APOD Science APOD APOD: 2026 دسامبر 28 –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تاج ماه، هاله،",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-28T05:05:00+00:00",
+   "ts": "2026-12-28T07:55:28.531369+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/": {
    "title": "Spacewalkers با موفقیت ماژول پمپ یدکی را نصب کردند",
    "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:23 بعد از ظهر به پایان رساندند. EST بعد از شش ساعت و نه دقیقه.",
@@ -169625,15 +169637,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-03T17:00:00+00:00",
    "ts": "2026-12-04T09:17:42.560574+00:00"
-  },
-  "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/": {
-   "title": "تیم در حال بررسی مشکل ارتباط با ماموریت EZIE ناسا است",
-   "summary": "ناسا در حال تلاش برای برقراری ارتباط با یکی از سه فضاپیمای EZIE (Electrojet Zeeman Imaging Explorer) است که در اوایل اکتبر ارتباط خود را با ایستگاه های زمینی متوقف کرد. اعضای تیم بر این باورند که فضاپیما در حالت ایمن قرار دارد، یک حالت حفاظتی که برای حفظ نیرو و به حداکثر رساندن فرصت‌ها برای ارتباط با زمین طراحی شده است. سه کیوب ست، ماهواره های کوچک ماموریت",
-   "link": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-03T21:03:28+00:00",
-   "ts": "2026-12-04T07:07:10.255905+00:00"
   }
  },
  "news_title_fp": {
@@ -171277,6 +171280,9 @@
   "6950d05664e7caeb": {
    "fa": "2026-12-27",
    "en": "2026-12-27"
+  },
+  "e0001f305698be80": {
+   "fa": "2026-12-28"
   }
  },
  "news_title_recent": [
