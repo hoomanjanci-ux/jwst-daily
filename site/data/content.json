@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T05:35:25.777Z",
+ "generated_utc": "2026-12-28T05:55:15.075Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4513,6 +4513,18 @@
  ],
  "news": [
   {
+   "slug": "science-mt32h5",
+   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-28T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-1sdwg7b",
    "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
    "title_fa": "Spacewalkers با موفقیت ماژول پمپ یدکی را نصب کردند",
@@ -4727,30 +4739,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-23T16:02:41.000Z"
-  },
-  {
-   "slug": "nasa-1315t02",
-   "title": "Christmas in Low Earth Orbit",
-   "title_fa": "کریسمس در مدار پایین زمین",
-   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-   "summary_fa": "آنیل منون، فضانورد ناسا، این تصویر را در 17 دسامبر 2026 با عنوان \"در مدار پایین زمین بسیار شبیه کریسمس به نظر می رسد...\" در X منتشر کرد. خدمه ایستگاه فضایی بین المللی روز شکرگزاری، کریسمس، هانوکا، سال نو، تولدها و تعطیلات ملی را در حالی که هر 90 دقیقه دور سیاره می چرخند، علامت گذاری کرده اند. ادامه دهید",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
-   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T15:53:02.000Z"
-  },
-  {
-   "slug": "science-tf365h",
-   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "title_fa": "APOD: 23 دسامبر 2026 - جسد گمشده در SNR G156.2+5.7",
-   "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 23 دسامبر - … آرشیو APOD امروز مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز گمشده",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-23T05:05:00.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
