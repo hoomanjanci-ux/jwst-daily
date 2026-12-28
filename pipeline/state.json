@@ -165152,33 +165152,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-28T06:51:08.385785+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-28T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-28T06:55:24.551930+00:00"
-  },
-  {
    "started_utc": "2026-12-28T07:41:20.482183+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166537,6 +166510,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-28T22:30:15.919808+00:00"
+  },
+  {
+   "started_utc": "2026-12-28T22:45:26.159410+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-29T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+    ],
+    "en": [
+     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {
+     "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-s:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-28T22:45:41.799178+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168250,7 +168261,8 @@
    "en": "2026-12-28T18:51:16.713119+00:00"
   },
   "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/": {
-   "fa": "2026-12-28T22:45:31.167682+00:00"
+   "fa": "2026-12-28T22:45:31.167682+00:00",
+   "en": "2026-12-28T22:45:31.167682+00:00"
   }
  },
  "news_archive": {
@@ -171259,14 +171271,11 @@
    "en": "2026-12-28"
   },
   "fd32c4b4f3aa943d": {
-   "fa": "2026-12-28"
+   "fa": "2026-12-28",
+   "en": "2026-12-28"
   }
  },
  "news_title_recent": [
-  [
-   "523486872cec016d",
-   "la nasa destina un mill n de d lares al reto estudiantil base lunar"
-  ],
   [
    "21cb6a0ceaa6cf25",
    "nasa s escapade completes powered earth flybys now en route to mars"
