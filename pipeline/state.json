@@ -165169,44 +165169,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-27T13:53:02.602915+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 0,
-    "next_window": "2026-12-27T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/"
-    ],
-    "en": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/"
-    ],
-    "mode": "fresh (2 unseen)",
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-27T13:53:25.394185+00:00"
-  },
-  {
    "started_utc": "2026-12-27T14:03:13.965377+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -166575,6 +166537,33 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-28T04:15:14.104474+00:00"
+  },
+  {
+   "started_utc": "2026-12-28T04:31:15.404781+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "prepared": 0,
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-28T09:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "note": "not invoked by analysis-only worker"
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-28T04:35:23.052972+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
