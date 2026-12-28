@@ -165152,33 +165152,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-28T03:31:10.041132+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-28T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-28T03:35:16.055261+00:00"
-  },
-  {
    "started_utc": "2026-12-28T03:51:06.945492+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166529,6 +166502,45 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-28T18:49:34.136938+00:00"
+  },
+  {
+   "started_utc": "2026-12-28T18:51:12.434777+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 1,
+    "next_window": "2026-12-29T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+     "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {
+     "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-s:fa": "ValueError: Persian news translation unavailable; held for retry"
+    },
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-28T18:51:33.426511+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168236,6 +168248,9 @@
   },
   "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/": {
    "fa": "2026-12-28T18:51:16.713119+00:00",
+   "en": "2026-12-28T18:51:16.713119+00:00"
+  },
+  "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/": {
    "en": "2026-12-28T18:51:16.713119+00:00"
   }
  },
@@ -171240,17 +171255,12 @@
   "5126221e9cba01f6": {
    "fa": "2026-12-28",
    "en": "2026-12-28"
+  },
+  "aa2871e984f158a6": {
+   "en": "2026-12-28"
   }
  },
  "news_title_recent": [
-  [
-   "95b0fc79158edd7a",
-   "max power nasa s inaugural aerospace expo ignites america s future"
-  ],
-  [
-   "fde7505268b847fc",
-   "nasa advanced mid power electric rocket challenge"
-  ],
   [
    "523486872cec016d",
    "la nasa destina un mill n de d lares al reto estudiantil base lunar"
