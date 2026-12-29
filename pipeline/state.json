@@ -68629,7 +68629,9 @@
   },
   "jw10678135001_02101_00001_nrcb2_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F212N",
+   "sha256": "125d3e7b31fda7d058ca4b43775ae3ea4d6a7f8365a4d400540156c0a9e0f752"
   },
   "jw10678135001_02101_00001_nrca4_i2d.fits": {
    "channels": {},
@@ -172688,7 +172690,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-29",
-  "bytes": 713721600
+  "bytes": 832426560
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -177447,7 +177449,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-29T01:41:07.834813+00:00",
+ "paired_prepare_attempt_utc": "2026-12-29T02:31:15.308064+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
