@@ -170983,9 +170983,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/": {
    "fa": "2026-12-29T21:22:13.805915+00:00",
    "en": "2026-12-29T21:22:13.805915+00:00"
+  },
+  "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/": {
+   "fa": "2026-12-29T21:30:34.678224+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/": {
+   "title": "ناسا سپر حرارتی ماموریت SkyFall را می سازد",
+   "summary": "زمانی که کپسول حامل هلیکوپترهای SkyFall ناسا در سال 2030 به مریخ برسد، رسیدن ایمن به سطح سیاره به سیستم حیاتی طراحی، توسعه و ساخته شده در داخل بستگی دارد. ناسا در حال ساخت سیستم حفاظت حرارتی سیاره ای خود است تا از نمای بیرونی SkyFall و سه هلیکوپتر داخل آن در برابر گرمای شدید ورود کپسول محافظت کند.",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-29T18:00:00+00:00",
+   "ts": "2026-12-29T21:30:34.678224+00:00"
+  },
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/": {
    "title": "بوئینگ استارلاینر-1 ناسا: سوخت رسانی فضاپیما آغاز شد",
    "summary": "پرسنل بوئینگ چندین روز فعالیت های سوخت رسانی را در این هفته برای بارگیری پیشران فضاپیمای استارلاینر قبل از پرتاب ماه آینده آغاز کردند. پرتاب زودتر از ساعت 2:35 بعد از ظهر هدف گذاری شده است. EST سه شنبه، 19 ژانویه، از مجتمع پرتاب فضایی 41 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا. با فضاپیمای استارلاینر که در داخل بوئینگ قرار گرفته است",
@@ -172326,15 +172338,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T15:19:57+00:00",
    "ts": "2026-12-07T15:46:16.370440+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/": {
-   "title": "APOD: 7 دسامبر 2026 - آندرومدا عمیق",
-   "summary": "APOD Science APOD APOD: 2026 7 دسامبر... فهرست مطالب ارسالی بایگانی APOD امروز جستجوی تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز Deep Andromeda توضیح: چه",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T05:05:00+00:00",
-   "ts": "2026-12-07T08:52:59.226733+00:00"
   }
  },
  "news_title_fp": {
@@ -174018,6 +174021,9 @@
   "9616aa4999dd2e81": {
    "fa": "2026-12-29",
    "en": "2026-12-29"
+  },
+  "c001daaa929901d8": {
+   "fa": "2026-12-29"
   }
  },
  "news_title_recent": [
