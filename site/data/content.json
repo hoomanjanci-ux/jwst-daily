@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T12:41:40.381Z",
+ "generated_utc": "2026-12-29T12:59:32.666Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,57 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw12517014001-03106-00004-nrcblong-i2d",
+   "product": "jw12517014001_03106_00004_nrcblong_i2d.fits",
+   "published_utc": "2026-12-29T12:59:10.411309+00:00",
+   "target": "SDSS J161814.23+000008.6",
+   "instrument": "NIRCAM",
+   "detector": "NRCBLONG",
+   "filter": "F322W2",
+   "obs_date": "2026-08-07",
+   "proposal": "12517",
+   "score": 30.33,
+   "quality_score": 73.92,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw12517014001-0310a-00002-nrcblong-i2d",
+   "product": "jw12517014001_0310a_00002_nrcblong_i2d.fits",
+   "published_utc": "2026-12-29T12:59:00.473131+00:00",
+   "target": "SDSS J161814.23+000008.6",
+   "instrument": "NIRCAM",
+   "detector": "NRCBLONG",
+   "filter": "F277W",
+   "obs_date": "2026-08-07",
+   "proposal": "12517",
+   "score": 21.67,
+   "quality_score": 66.6,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw12517014001-03108-00003-nrcblong-i2d",
+   "product": "jw12517014001_03108_00003_nrcblong_i2d.fits",
+   "published_utc": "2026-12-29T12:58:49.976185+00:00",
+   "target": "SDSS J161814.23+000008.6",
+   "instrument": "NIRCAM",
+   "detector": "NRCBLONG",
+   "filter": "F277W",
+   "obs_date": "2026-08-07",
+   "proposal": "12517",
+   "score": 29.89,
+   "quality_score": 72.68,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw12517014001-0310a-00003-nrcblong-i2d",
    "product": "jw12517014001_0310a_00003_nrcblong_i2d.fits",
