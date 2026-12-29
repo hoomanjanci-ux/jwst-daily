@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T21:28:49.900Z",
+ "generated_utc": "2026-12-29T21:30:48.112Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4862,9 +4862,9 @@
   {
    "slug": "science-mkd5bl",
    "title": "NASA Builds SkyFall Mission’s Heat Shield",
-   "title_fa": null,
+   "title_fa": "ناسا سپر حرارتی ماموریت SkyFall را می سازد",
    "summary": "When the capsule carrying NASA’s SkyFall helicopters reaches Mars in 2030, getting safely to the planet’s surface will depend on a critical system designed, developed, and built in-house. NASA is constructing its own planetary thermal protection system to shield SkyFall’s exterior and the three helicopters inside from the intense heat of the capsule’s entry through […]",
-   "summary_fa": null,
+   "summary_fa": "زمانی که کپسول حامل هلیکوپترهای SkyFall ناسا در سال 2030 به مریخ برسد، رسیدن ایمن به سطح سیاره به سیستم حیاتی طراحی، توسعه و ساخته شده در داخل بستگی دارد. ناسا در حال ساخت سیستم حفاظت حرارتی سیاره ای خود است تا از نمای بیرونی SkyFall و سه هلیکوپتر داخل آن در برابر گرمای شدید ورود کپسول محافظت کند.",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/SkyFall%20Heat%20Sheild%20C-PICA%20NASA%20Ames.jpg?w=1280&h=853&fit=clip",
    "link": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
    "source": "NASA Blogs",
@@ -5026,6 +5026,18 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-27T05:05:00.000Z"
+  },
+  {
+   "slug": "science-1cb8y6g",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "title_fa": "APOD: 2026 26 دسامبر - شب پرستاره اثر ژان فرانسوا میله",
+   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+   "summary_fa": "APOD Science APOD APOD: 2026 دسامبر 26 –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD Astronomy تصویر شب پرستاره روز توسط",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-26T05:05:00.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",

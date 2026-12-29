@@ -167841,38 +167841,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-29T05:00:26.802733+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-29T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-29T05:00:30.283155+00:00"
-  },
-  {
    "started_utc": "2026-12-29T05:03:08.776707+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -169243,6 +169211,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-29T21:28:47.066222+00:00"
+  },
+  {
+   "started_utc": "2026-12-29T21:30:28.310750+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 4,
+    "next_window": "2026-12-30T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/"
+    ],
+    "en": [
+     "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-29T21:30:45.374447+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -170985,7 +170989,8 @@
    "en": "2026-12-29T21:22:13.805915+00:00"
   },
   "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/": {
-   "fa": "2026-12-29T21:30:34.678224+00:00"
+   "fa": "2026-12-29T21:30:34.678224+00:00",
+   "en": "2026-12-29T21:30:34.678224+00:00"
   }
  },
  "news_archive": {
@@ -174023,14 +174028,11 @@
    "en": "2026-12-29"
   },
   "c001daaa929901d8": {
-   "fa": "2026-12-29"
+   "fa": "2026-12-29",
+   "en": "2026-12-29"
   }
  },
  "news_title_recent": [
-  [
-   "e654eae7e33eb885",
-   "curiosity blog sols 5050 5055 it s nazca our 49th drill hole"
-  ],
   [
    "d544f07a993cce68",
    "apod 2026 november 10 saturn behind the moon"
