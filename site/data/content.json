@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T05:31:27.522Z",
+ "generated_utc": "2026-12-29T05:53:10.556Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4632,6 +4632,18 @@
  ],
  "news": [
   {
+   "slug": "science-1cw14oz",
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "title_fa": null,
+   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-29T05:05:00.000Z"
+  },
+  {
    "slug": "nasa-1p7g837",
    "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
    "title_fa": null,
@@ -4822,30 +4834,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-24T11:00:56.000Z"
-  },
-  {
-   "slug": "science-1kae4jg",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "title_fa": "تلسکوپ هابل ناسا میزبان اتمسفر سیاره است که ستاره را از بین می برد",
-   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "summary_fa": "ستاره شناسان با استفاده از هابل سیاره ای را پیدا کردند که اتمسفر آن توسط میدان مغناطیسی ستاره حذف شده و به سمت ستاره هدایت می شود.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-24T10:00:00.000Z"
-  },
-  {
-   "slug": "science-9barq5",
-   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "title_fa": "APOD: 24 دسامبر 2026 - خوشه ستاره ای درخت کریسمس در اشعه ایکس",
-   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
-   "summary_fa": "APOD علم APOD APOD: 24 دسامبر 2026 – … APOD امروز آرشیو آثار ارسالی جستجو تقویم APOD RSS آموزش درباره بحث APOD تصویر نجومی روز اپتیکال +",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-24T05:05:00.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
