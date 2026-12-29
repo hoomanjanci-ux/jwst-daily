@@ -168700,6 +168700,9 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/": {
    "fa": "2026-12-29T13:44:28.620248+00:00",
    "en": "2026-12-29T13:44:28.620248+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/": {
+   "fa": "2026-12-29T13:44:28.620248+00:00"
   }
  },
  "news_archive": {
@@ -168710,6 +168713,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-29T12:11:56+00:00",
+   "ts": "2026-12-29T13:44:28.620248+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/": {
+   "title": "راهپیمایان فضایی برای خروج از ایستگاه و تعمیرات حرارتی کامل آماده می شوند",
+   "summary": "ناسا همزمان با آماده شدن دو فضانورد برای سومین راهپیمایی فضایی ایالات متحده برای بازگرداندن عملکرد یکی از دو حلقه خنک کننده خارجی ایستگاه فضایی بین المللی، پوشش زنده را پخش می کند. این حلقه‌ها به تنظیم دمای آزمایشگاه در مدار کمک می‌کنند و یکی از آنها به طور غیرمنتظره‌ای در 21 دسامبر خاموش می‌شود.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-29T11:02:32+00:00",
    "ts": "2026-12-29T13:44:28.620248+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/": {
@@ -170043,15 +170055,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-04T19:56:41+00:00",
    "ts": "2026-12-04T22:37:17.318859+00:00"
-  },
-  "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/": {
-   "title": "خدمه آرتمیس III اوریون را بازرسی می کند",
-   "summary": "در این عکس 17 نوامبر 2026، فضانوردان ناسا رندی برسنیک (چپ) و فرانک روبیو (وسط سمت چپ)، فضانورد ESA (آژانس فضایی اروپا) لوکا پارمیتانو (وسط سمت راست) و فضانورد ناسا آندره داگلاس (راست) لبخند می‌زنند. در طول ماموریت آرتمیس III، اعضای خدمه میعادگاه و تست های لنگر انداختن را انجام خواهند داد.",
-   "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-04T17:19:39+00:00",
-   "ts": "2026-12-04T18:18:10.439047+00:00"
   }
  },
  "news_title_fp": {
@@ -171719,6 +171722,9 @@
   "cfdc66f1f95370ad": {
    "fa": "2026-12-29",
    "en": "2026-12-29"
+  },
+  "3b52083c9894f3de": {
+   "fa": "2026-12-29"
   }
  },
  "news_title_recent": [
