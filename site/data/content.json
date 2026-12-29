@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T18:41:43.438Z",
+ "generated_utc": "2026-12-29T19:18:57.270Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4836,6 +4836,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-1bul82u",
+   "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+   "title_fa": null,
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:33 p.m. EST, completing work to restore full functionality to one of the space station’s two external cooling loops.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T18:49:36.000Z"
+  },
+  {
+   "slug": "science-mkd5bl",
+   "title": "NASA Builds SkyFall Mission’s Heat Shield",
+   "title_fa": null,
+   "summary": "When the capsule carrying NASA’s SkyFall helicopters reaches Mars in 2030, getting safely to the planet’s surface will depend on a critical system designed, developed, and built in-house. NASA is constructing its own planetary thermal protection system to shield SkyFall’s exterior and the three helicopters inside from the intense heat of the capsule’s entry through […]",
+   "summary_fa": null,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/SkyFall%20Heat%20Sheild%20C-PICA%20NASA%20Ames.jpg?w=1280&h=853&fit=clip",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T18:00:00.000Z"
+  },
+  {
    "slug": "nasa-4nwp2",
    "title": "Dramatic, Colorful Scene in Orion A",
    "title_fa": "صحنه دراماتیک و رنگارنگ در Orion A",
@@ -5014,30 +5038,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-26T05:05:00.000Z"
-  },
-  {
-   "slug": "nasa-cnpdf0",
-   "title": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
-   "title_fa": "ناسا تاریخ های راهپیمایی فضایی را برای جایگزینی ماژول پمپ ایستگاه فضایی به روز می کند",
-   "summary": "NASA will continue its coverage no earlier than Sunday, Dec. 27, for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The U.S. spacewalk 103 is scheduled to […]",
-   "summary_fa": "ناسا پوشش خود را زودتر از یکشنبه، 27 دسامبر، برای دومین مورد از سری پیاده‌روی‌های فضایی ایالات متحده ادامه خواهد داد تا عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی را که به تنظیم دما کمک می‌کند، پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در 21 دسامبر، بازگرداند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-24T23:53:35.000Z"
-  },
-  {
-   "slug": "nasa-5n77h5",
-   "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
-   "title_fa": "فضانوردان اولین راهپیمایی فضایی را برای تعمیرات حرارتی کامل کردند",
-   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:42 p.m. EST.",
-   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:42 بعد از ظهر به پایان رساندند. EST.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg?w=1600",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-24T18:52:02.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
