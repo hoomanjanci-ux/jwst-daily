@@ -1,0 +1,60 @@
+{
+ "ts": "2026-12-29T12:19:29.906778+00:00",
+ "product": "jw12517014001_03108_00004_nrcblong_i2d.fits",
+ "uri": "mast:JWST/product/jw12517014001_03108_00004_nrcblong_i2d.fits",
+ "proposal": "12517",
+ "meta": {
+  "TELESCOP": "JWST",
+  "INSTRUME": "NIRCAM",
+  "DETECTOR": "NRCBLONG",
+  "FILTER": "F277W",
+  "PUPIL": "CLEAR",
+  "DATE-OBS": "2026-08-07",
+  "TARGNAME": "SDSS J161814.23+000008.6",
+  "PROGRAM": "12517",
+  "n_hdus": 9
+ },
+ "region": {
+  "x0": 207,
+  "y0": 207,
+  "x1": 369,
+  "y1": 369,
+  "fx0": 0.5175,
+  "fy0": 0.5149,
+  "fx1": 0.9225,
+  "fy1": 0.9179,
+  "score": 19.77
+ },
+ "score": 23.35,
+ "quality": {
+  "sharp": 1.0,
+  "contrast": 0.4974,
+  "brightness": 0.4237,
+  "range": 1.0,
+  "roi": 0.2335,
+  "score": 69.81
+ },
+ "mock_analysis": {
+  "mock": true,
+  "warning": "MOCK ANALYSIS - not a scientific AI result",
+  "telescope": "JWST",
+  "instrument": "NIRCAM",
+  "detector": "NRCBLONG",
+  "filter": "F277W",
+  "exptime_s": null,
+  "target": "SDSS J161814.23+000008.6",
+  "obs_date": "2026-08-07",
+  "proposal_id": null,
+  "note": "Vision model runs OUTSIDE this pipeline (owner-provided API). This stub keeps the release path testable."
+ },
+ "prior_refs": [
+  "jw12517014001_03106_00004_nrcb1_i2d.fits",
+  "jw12517014001_0310a_00004_nrcblong_i2d.fits",
+  "jw12517014001_03108_00003_nrcb1_i2d.fits",
+  "jw12517014001_0310a_00001_nrcb1_i2d.fits",
+  "jw12517014001_03106_00003_nrcb1_i2d.fits"
+ ],
+ "bytes": 4619520,
+ "sha256": "66e64c43e2ce6d8a88fed23861e1a8d1a7a0f5832d2be172cc3b4fdc776148c9",
+ "source": "MAST public data"
+}
