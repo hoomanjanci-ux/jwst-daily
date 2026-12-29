@@ -168367,9 +168367,21 @@
   "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/": {
    "fa": "2026-12-28T22:45:31.167682+00:00",
    "en": "2026-12-28T22:45:31.167682+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/": {
+   "fa": "2026-12-29T10:46:34.408947+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/": {
+   "title": "APOD: 2026 29 دسامبر - حلقه ها و قمرهای اورانوس",
+   "summary": "APOD Science APOD APOD: 2026 29 دسامبر - … آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز اصلحاشیه",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-29T05:05:00+00:00",
+   "ts": "2026-12-29T10:46:34.408947+00:00"
+  },
   "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/": {
    "title": "موشک SLS مأموریت آرتمیس III با پیکربندی کوتاه به سکوی پرتاب منتقل می‌شود تا آزمایش سوخت‌گیری انجام شود",
    "summary": "موشک Artemis III SLS (سیستم پرتاب فضایی) ناسا در پیکربندی پشته کوتاه، که شامل مرحله هسته و تقویت کننده های موشک جامد بدون مرحله بالایی یا فضاپیمای اوریون است، اندکی پس از ساعت 6 صبح روز دوشنبه 28 دسامبر در مرکز فضایی آژانس در کندی در فلوریدا به سمت سکوی پرتاب 39B شروع به حرکت کرد. یک فید زنده",
@@ -169710,15 +169722,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-04T15:22:27+00:00",
    "ts": "2026-12-04T15:56:20.366763+00:00"
-  },
-  "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/": {
-   "title": "داوطلبان ناسا آرتمیس دوم را ردیابی کردند، می تواند به ماموریت های آینده کمک کند",
-   "summary": "در حالی که ناسا برای ماموریت های آتی آرتمیس و حضور پایدار انسان در ماه آماده می شود، این آژانس در حال ارزیابی راه های جدیدی برای گسترش قابلیت هایی است که فضاپیماها را به زمین متصل می کند. تجزیه و تحلیل داده‌های جمع‌آوری‌شده در طول کمپین ردیابی داوطلبانه Artemis II نشان می‌دهد که سازمان‌ها در سراسر جهان می‌توانند با موفقیت فضاپیماهای خدمه را که به فراسوی سفر می‌کنند ردیابی کنند.",
-   "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-04T15:01:22+00:00",
-   "ts": "2026-12-04T15:25:28.384895+00:00"
   }
  },
  "news_title_fp": {
@@ -171378,6 +171381,9 @@
   "fd32c4b4f3aa943d": {
    "fa": "2026-12-28",
    "en": "2026-12-28"
+  },
+  "813b5ae18199fb83": {
+   "fa": "2026-12-29"
   }
  },
  "news_title_recent": [
