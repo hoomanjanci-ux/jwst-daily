@@ -165320,33 +165320,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-28T09:30:59.399174+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 2,
-    "next_window": "2026-12-28T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-28T09:35:06.300846+00:00"
-  },
-  {
    "started_utc": "2026-12-28T09:46:05.451456+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166702,6 +166675,40 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-29T01:45:26.246930+00:00"
+  },
+  {
+   "started_utc": "2026-12-29T02:17:07.481978+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 2,
+    "next_window": "2026-12-29T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/"
+    ],
+    "en": [],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-29T02:17:20.329087+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -168412,7 +168419,8 @@
    "en": "2026-12-28T18:51:16.713119+00:00"
   },
   "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/": {
-   "en": "2026-12-28T18:51:16.713119+00:00"
+   "en": "2026-12-28T18:51:16.713119+00:00",
+   "fa": "2026-12-29T02:17:13.076275+00:00"
   },
   "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/": {
    "fa": "2026-12-28T22:45:31.167682+00:00",
@@ -168420,6 +168428,15 @@
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/": {
+   "title": "موشک SLS مأموریت آرتمیس III با پیکربندی کوتاه به سکوی پرتاب منتقل می‌شود تا آزمایش سوخت‌گیری انجام شود",
+   "summary": "موشک Artemis III SLS (سیستم پرتاب فضایی) ناسا در پیکربندی پشته کوتاه، که شامل مرحله هسته و تقویت کننده های موشک جامد بدون مرحله بالایی یا فضاپیمای اوریون است، اندکی پس از ساعت 6 صبح روز دوشنبه 28 دسامبر در مرکز فضایی آژانس در کندی در فلوریدا به سمت سکوی پرتاب 39B شروع به حرکت کرد. یک فید زنده",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-28T12:38:40+00:00",
+   "ts": "2026-12-29T02:17:13.076275+00:00"
+  },
   "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/": {
    "title": "ناسا و شرکای توافق آرتمیس برای اکتشاف ماه شتاب ایجاد می کنند",
    "summary": "ناسا در سال 2027 با 40 درصد از کشورهای جهان از طریق توافقنامه آرتمیس با این آژانس همکاری خواهد کرد تا اکتشافات فضایی شفاف، صلح آمیز، مسئولانه و ایمن را پیش ببرد. با این رشد، حدود دو سوم کشورهای طرف معاهده فضای ماورای جو در سال 1967 نیز توافقنامه آرتمیس را امضا کرده اند. رکورد 20 کشور",
@@ -169760,15 +169777,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-04T15:01:22+00:00",
    "ts": "2026-12-04T15:25:28.384895+00:00"
-  },
-  "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/": {
-   "title": "ناسا والوپس از پرتاب موشک کاوشگر در ماه دسامبر حمایت می‌کند",
-   "summary": "قرار است پایگاه پرتاب والوپس ناسا در ویرجینیا از پرتاب یک وسیله نقلیه زیرمداری در بازه زمانی 3 تا 18 دسامبر 2026 پشتیبانی کند. ممکن است پرتاب از منطقه محلی والوپس قابل مشاهده باشد. هیچ به‌روزرسانی وضعیت پرتاب در زمان واقعی یا پخش زنده در دسترس نخواهد بود.",
-   "link": "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-02T15:45:00+00:00",
-   "ts": "2026-12-04T15:05:47.751710+00:00"
   }
  },
  "news_title_fp": {
@@ -171422,7 +171430,8 @@
    "en": "2026-12-28"
   },
   "aa2871e984f158a6": {
-   "en": "2026-12-28"
+   "en": "2026-12-28",
+   "fa": "2026-12-29"
   },
   "fd32c4b4f3aa943d": {
    "fa": "2026-12-28",
