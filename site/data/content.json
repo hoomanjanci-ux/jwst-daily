@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T12:40:16.401Z",
+ "generated_utc": "2026-12-29T12:41:40.381Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4683,6 +4683,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-fya21o",
+   "title": "Spacewalk Begins to Complete Pump Module Installation on Station",
+   "title_fa": null,
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:06 a.m. EST outside the International Space Station to continue installing a spare pump module on one of the station’s external cooling loops.",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/iss075e0330117/iss075e0330117~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T12:11:56.000Z"
+  },
+  {
    "slug": "nasa-7206gf",
    "title": "Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance",
    "title_fa": null,
@@ -4873,18 +4885,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-24T18:52:02.000Z"
-  },
-  {
-   "slug": "nasa-royd2f",
-   "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
-   "title_fa": "راهپیمایان فضایی از ایستگاه خارج می شوند تا پمپ معیوب را با پمپ یدکی جایگزین کنند",
-   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. EST outside the International Space Station to begin replacing a failed pump module on one of the space station’s external cooling loops.",
-   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:22 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند تا جایگزینی یک ماژول پمپ خراب در یکی از حلقه‌های خنک‌کننده خارجی ایستگاه فضایی را آغاز کنند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-24T12:25:40.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
