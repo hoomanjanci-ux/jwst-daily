@@ -167841,33 +167841,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-29T04:46:09.570131+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-29T09:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-29T04:48:57.901106+00:00"
-  },
-  {
    "started_utc": "2026-12-29T04:51:58.537944+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -169237,6 +169210,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-29T20:23:57.670785+00:00"
+  },
+  {
+   "started_utc": "2026-12-29T21:22:05.336357+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 4,
+    "next_window": "2026-12-30T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-29T21:22:37.306445+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -170975,7 +170986,8 @@
    "en": "2026-12-29T21:22:13.805915+00:00"
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/": {
-   "fa": "2026-12-29T21:22:13.805915+00:00"
+   "fa": "2026-12-29T21:22:13.805915+00:00",
+   "en": "2026-12-29T21:22:13.805915+00:00"
   }
  },
  "news_archive": {
@@ -174009,18 +174021,11 @@
    "en": "2026-12-29"
   },
   "9616aa4999dd2e81": {
-   "fa": "2026-12-29"
+   "fa": "2026-12-29",
+   "en": "2026-12-29"
   }
  },
  "news_title_recent": [
-  [
-   "1d6d8e58bd6c26ce",
-   "newest sample oldest rock"
-  ],
-  [
-   "90bee6e9b407c3a8",
-   "curiosity blog sols 5056 5062 charging back up"
-  ],
   [
    "e654eae7e33eb885",
    "curiosity blog sols 5050 5055 it s nazca our 49th drill hole"
