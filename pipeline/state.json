@@ -165594,44 +165594,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-28T22:45:26.159410+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 1,
-    "next_window": "2026-12-29T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
-    ],
-    "en": [
-     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
-    ],
-    "mode": "fresh (2 unseen)",
-    "errors": {
-     "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-s:fa": "ValueError: Persian news translation unavailable; held for retry"
-    },
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-28T22:45:41.799178+00:00"
-  },
-  {
    "started_utc": "2026-12-28T23:47:34.915123+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -166987,6 +166949,40 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-29T13:44:51.428364+00:00"
+  },
+  {
+   "started_utc": "2026-12-29T13:53:43.918281+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 4,
+    "next_window": "2026-12-29T18:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {
+     "NASA Blogs": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/blogs/feed/"
+    },
+    "fa": [],
+    "en": [],
+    "mode": null,
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-29T13:53:49.829663+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
