@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T11:44:17.094Z",
+ "generated_utc": "2026-12-29T11:56:06.975Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4632,6 +4632,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-7206gf",
+   "title": "Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance",
+   "title_fa": null,
+   "summary": "NASA is streaming live coverage as two astronauts prepare for the third in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate temperatures aboard the orbiting laboratory, and one shut down unexpectedly Dec. 21.",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T11:02:32.000Z"
+  },
+  {
    "slug": "science-1cw14oz",
    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
    "title_fa": "APOD: 2026 29 دسامبر - حلقه ها و قمرهای اورانوس",
@@ -4822,18 +4834,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-24T12:25:40.000Z"
-  },
-  {
-   "slug": "nasa-xc1ytj",
-   "title": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
-   "title_fa": "راهپیمایان فضایی برای رفع مشکل حرارتی، جایگزینی ماژول پمپ آماده می شوند",
-   "summary": "NASA is streaming live coverage as two astronauts prepare for a spacewalk outside the International Space Station to restore functionality to one of the orbiting complex’s two external cooling loops, which help regulate temperatures. The loop shut down unexpectedly Dec. 21.",
-   "summary_fa": "ناسا همزمان با آماده شدن دو فضانورد برای پیاده روی فضایی در خارج از ایستگاه فضایی بین المللی برای بازگرداندن عملکرد یکی از دو حلقه خنک کننده خارجی مجموعه مداری که به تنظیم دما کمک می کند، پوشش زنده پخش می کند. حلقه به طور غیرمنتظره در 21 دسامبر بسته شد.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926b.jpg?w=1100",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-24T11:00:56.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
