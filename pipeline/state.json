@@ -170971,7 +170971,8 @@
    "en": "2026-12-29T18:41:29.472805+00:00"
   },
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/": {
-   "fa": "2026-12-29T21:22:13.805915+00:00"
+   "fa": "2026-12-29T21:22:13.805915+00:00",
+   "en": "2026-12-29T21:22:13.805915+00:00"
   }
  },
  "news_archive": {
@@ -174001,7 +174002,8 @@
    "en": "2026-12-29"
   },
   "93be317486283bb5": {
-   "fa": "2026-12-29"
+   "fa": "2026-12-29",
+   "en": "2026-12-29"
   }
  },
  "news_title_recent": [
@@ -175208,6 +175210,10 @@
   [
    "93be317486283bb5",
    "nasa s boeing starliner 1 spacecraft fueling begins"
+  ],
+  [
+   "9616aa4999dd2e81",
+   "astronauts complete spacewalk restore station cooling functionality"
   ]
  ],
  "combo_seen": {
