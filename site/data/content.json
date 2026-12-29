@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T19:18:57.270Z",
+ "generated_utc": "2026-12-29T20:24:00.491Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4836,6 +4836,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-1wb2osc",
+   "title": "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins",
+   "title_fa": null,
+   "summary": "Boeing personnel began several days of fueling activities this week to load the Starliner spacecraft with propellant ahead of launch next month. Launch remains targeted for no earlier than 2:35 p.m. EST Tuesday, Jan. 19, from Space Launch Complex 41 at Cape Canaveral Space Force Station in Florida. With the Starliner spacecraft positioned inside Boeing’s […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2024/06/blog_iss071e171074.jpg?w=900",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T19:30:40.000Z"
+  },
+  {
    "slug": "nasa-1bul82u",
    "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
    "title_fa": null,
@@ -5014,18 +5026,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-27T05:05:00.000Z"
-  },
-  {
-   "slug": "nasa-8adk1e",
-   "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module",
-   "title_fa": "ناسا برای جایگزینی ماژول پمپ به راهپیمایی فضایی 103 آمریکا بروید",
-   "summary": "After NASA mission managers and engineers met over last two days, the teams have polled “Go” for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Stations’ two external cooling loops, which help regulate temperatures on the orbiting laboratory after one of the loops shutdown unexpectedly on Dec. 21.",
-   "summary_fa": "پس از ملاقات مدیران و مهندسان ناسا در دو روز گذشته، تیم‌ها برای دومین بار در یک سری پیاده‌روی فضایی ایالات متحده، «برو» را نظرسنجی کردند تا عملکرد یکی از دو حلقه خنک‌کننده خارجی ایستگاه فضایی بین‌المللی را بازیابی کنند، که به تنظیم دما در آزمایشگاه در مدار پس از خاموش شدن غیرمنتظره یکی از حلقه‌ها در Dec کمک می‌کند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926b-1.jpg?w=1100",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date_utc": "2026-12-26T23:25:01.000Z"
   },
   {
    "slug": "science-1cb8y6g",
