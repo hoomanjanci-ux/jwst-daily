@@ -170960,9 +170960,21 @@
   "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/": {
    "fa": "2026-12-29T13:44:28.620248+00:00",
    "en": "2026-12-29T13:44:28.620248+00:00"
+  },
+  "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/": {
+   "fa": "2026-12-29T18:41:29.472805+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/": {
+   "title": "صحنه دراماتیک و رنگارنگ در Orion A",
+   "summary": "شکارچی A، ابری غول پیکر از گاز و غبار بین ستاره ای، در این تصویر منتشر شده در 16 دسامبر 2026 نشان داده شده است. ابرهایی مانند این مکان ایده آل برای تشکیل ستاره هستند. پرتوهای ایکس رصدخانه پرتو ایکس چاندرا و ESA (آژانس فضایی اروپا) XMM-Newton (صورتی و بنفش) ستاره‌های جوانی را نشان می‌دهند که انفجارهای پرتو ایکس و بادهای قوی را به بیرون می‌فرستند.",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-29T15:23:02+00:00",
+   "ts": "2026-12-29T18:41:29.472805+00:00"
+  },
   "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/": {
    "title": "Spacewalk شروع به تکمیل نصب ماژول پمپ در ایستگاه می کند",
    "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:06 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند تا به نصب ماژول پمپ یدکی روی یکی از حلقه‌های خنک‌کننده خارجی ایستگاه ادامه دهند.",
@@ -172303,15 +172315,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-05T00:20:06+00:00",
    "ts": "2026-12-05T01:17:28.827531+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/": {
-   "title": "مشاهدات سلول های بنیادی و عضلانی در ایستگاه پیشرفت سلامت انسان",
-   "summary": "بیولوژی فضایی و عملیات محموله هفته را در ایستگاه فضایی بین المللی به پایان رساندند. اکسپدیشن 75 از طریق میکروسکوپ‌های تخصصی به نمونه‌های سلول‌های بنیادی و عضلانی نگاه کرد، به باز کردن بسته‌بندی یک جفت فضاپیمای باری ادامه داد و سخت‌افزار علمی را روی پاسگاه مداری نگهداری کرد.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-04T19:56:41+00:00",
-   "ts": "2026-12-04T22:37:17.318859+00:00"
   }
  },
  "news_title_fp": {
@@ -173983,6 +173986,9 @@
   "3b52083c9894f3de": {
    "fa": "2026-12-29",
    "en": "2026-12-29"
+  },
+  "270b1bbe0d44154b": {
+   "fa": "2026-12-29"
   }
  },
  "news_title_recent": [
