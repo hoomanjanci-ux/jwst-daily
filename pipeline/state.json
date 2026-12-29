@@ -170973,6 +170973,9 @@
   "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/": {
    "fa": "2026-12-29T21:22:13.805915+00:00",
    "en": "2026-12-29T21:22:13.805915+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/": {
+   "fa": "2026-12-29T21:22:13.805915+00:00"
   }
  },
  "news_archive": {
@@ -170983,6 +170986,15 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-29T19:30:40+00:00",
+   "ts": "2026-12-29T21:22:13.805915+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/": {
+   "title": "فضانوردان پیاده‌روی فضایی را تکمیل کردند، عملکرد خنک‌کننده ایستگاه را بازیابی کردند",
+   "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:33 بعد از ظهر به پایان رساندند. EST، در حال تکمیل کار برای بازگرداندن عملکرد کامل به یکی از دو حلقه خنک کننده خارجی ایستگاه فضایی است.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-29T18:49:36+00:00",
    "ts": "2026-12-29T21:22:13.805915+00:00"
   },
   "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/": {
@@ -172316,15 +172328,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T05:05:00+00:00",
    "ts": "2026-12-07T08:52:59.226733+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/": {
-   "title": "APOD: 6 دسامبر 2026: پارکر: صداهای باد خورشیدی",
-   "summary": "APOD Science APOD APOD: 2026 6 دسامبر: Parker:… فهرست مطالب ارسالی بایگانی APOD امروز جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز برای مشاهده این",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-06T05:05:00+00:00",
-   "ts": "2026-12-06T09:25:40.252309+00:00"
   }
  },
  "news_title_fp": {
@@ -174004,6 +174007,9 @@
   "93be317486283bb5": {
    "fa": "2026-12-29",
    "en": "2026-12-29"
+  },
+  "9616aa4999dd2e81": {
+   "fa": "2026-12-29"
   }
  },
  "news_title_recent": [
