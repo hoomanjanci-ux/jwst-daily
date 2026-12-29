@@ -168696,9 +168696,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/": {
    "fa": "2026-12-29T10:46:34.408947+00:00",
    "en": "2026-12-29T10:46:34.408947+00:00"
+  },
+  "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/": {
+   "fa": "2026-12-29T13:44:28.620248+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/": {
+   "title": "Spacewalk شروع به تکمیل نصب ماژول پمپ در ایستگاه می کند",
+   "summary": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:06 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند تا به نصب ماژول پمپ یدکی روی یکی از حلقه‌های خنک‌کننده خارجی ایستگاه ادامه دهند.",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-29T12:11:56+00:00",
+   "ts": "2026-12-29T13:44:28.620248+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/": {
    "title": "APOD: 2026 29 دسامبر - حلقه ها و قمرهای اورانوس",
    "summary": "APOD Science APOD APOD: 2026 29 دسامبر - … آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز اصلحاشیه",
@@ -170039,15 +170051,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-04T17:19:39+00:00",
    "ts": "2026-12-04T18:18:10.439047+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/": {
-   "title": "ناسا، ایتالیا به‌روزرسانی برنامه‌های پایه ماه را ارائه می‌کند",
-   "summary": "ناسا در روز فضایی ایتالیا که به میزبانی سفارت ایتالیا در واشنگتن در روز سه‌شنبه، ۸ دسامبر برگزار می‌شود، شرکت خواهد کرد تا پیشرفت‌ها به سمت حضور پایدار در سطح ماه را با شرکای بین‌المللی و تجاری به اشتراک بگذارد. هیئت آژانس به رهبری جرد ایزاکمن، مدیر ناسا، در فعالیت های زیر در طول روز شرکت خواهد کرد (همه",
-   "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-04T15:22:27+00:00",
-   "ts": "2026-12-04T15:56:20.366763+00:00"
   }
  },
  "news_title_fp": {
@@ -171711,6 +171714,9 @@
   "813b5ae18199fb83": {
    "fa": "2026-12-29",
    "en": "2026-12-29"
+  },
+  "cfdc66f1f95370ad": {
+   "fa": "2026-12-29"
   }
  },
  "news_title_recent": [
