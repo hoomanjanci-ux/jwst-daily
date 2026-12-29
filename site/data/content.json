@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T15:11:12.698Z",
+ "generated_utc": "2026-12-29T15:35:33.916Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4785,6 +4785,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-4nwp2",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "title_fa": null,
+   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-29T15:23:02.000Z"
+  },
+  {
    "slug": "nasa-fya21o",
    "title": "Spacewalk Begins to Complete Pump Module Installation on Station",
    "title_fa": "Spacewalk شروع به تکمیل نصب ماژول پمپ در ایستگاه می کند",
@@ -4951,18 +4963,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-26T05:05:00.000Z"
-  },
-  {
-   "slug": "science-1vsxp2c",
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "title_fa": "APOD: 25 دسامبر 2026 - منطقه ستاره‌زا S106: فرشته برفی آسمانی",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 25 دسامبر –… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر منطقه شکل گیری ستاره روز",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-25T05:05:00.000Z"
   },
   {
    "slug": "nasa-cnpdf0",
