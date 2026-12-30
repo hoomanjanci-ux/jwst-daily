@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T16:45:02.602Z",
+ "generated_utc": "2026-12-30T17:49:14.186Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4921,6 +4921,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-xg31w8",
+   "title": "Snowy Chicago",
+   "title_fa": null,
+   "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
+   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-30T16:33:12.000Z"
+  },
+  {
    "slug": "science-6f1eem",
    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
    "title_fa": "APOD: 30 دسامبر 2026 - شهاب‌های جویباری دوشیزگان در بالای جاده‌ای به سوی سال نو",
@@ -5075,18 +5087,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-28T12:38:40.000Z"
-  },
-  {
-   "slug": "science-mt32h5",
-   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-   "title_fa": "APOD: 28 دسامبر 2026 - تاج ماه، هاله و کمان بر فراز منیتوبا",
-   "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 دسامبر 28 –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تاج ماه، هاله،",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-28T05:05:00.000Z"
   },
   {
    "slug": "nasa-1sdwg7b",
