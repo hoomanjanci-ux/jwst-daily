@@ -171277,9 +171277,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/": {
    "fa": "2026-12-30T07:46:44.453456+00:00",
    "en": "2026-12-30T07:46:44.453456+00:00"
+  },
+  "https://www.nasa.gov/image-article/snowy-chicago/": {
+   "fa": "2026-12-30T17:50:40.495710+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/image-article/snowy-chicago/": {
+   "title": "شیکاگوی برفی",
+   "summary": "مناظر زمستانی شیکاگو، ایلینویز، در امتداد خط ساحلی جنوبی دریاچه میشیگان را در این عکس در ۱۶ دسامبر ۲۰۲۶ احاطه کرده است، عکسی که از ایستگاه فضایی بین‌المللی هنگام گردش در مدار ۲۵۹ مایلی بالای زمین گرفته شده است. رودخانه Little Kankakee (سمت راست) ظاهراً از زمین پوشیده از برف می شکافد. با فعالیت ایستگاه فضایی در وبلاگ ایستگاه فضایی بین المللی همراه باشید.",
+   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-30T16:33:12+00:00",
+   "ts": "2026-12-30T17:50:40.495710+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/": {
    "title": "APOD: 30 دسامبر 2026 - شهاب‌های جویباری دوشیزگان در بالای جاده‌ای به سوی سال نو",
    "summary": "APOD Science APOD APOD: 30 دسامبر 2026 -… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز جوزاهای فوق‌العاده",
@@ -172620,15 +172632,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T20:36:13+00:00",
    "ts": "2026-12-08T04:21:03.388108+00:00"
-  },
-  "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/": {
-   "title": "ناسا اولین تصاویر را از تلسکوپ فضایی روم نانسی گریس منتشر کرد",
-   "summary": "هفت نمای جدید از تلسکوپ فضایی روم نانسی گریس ناسا، قدرت بررسی سریع کیهان را با وضوح بالا نشان می‌دهد و فناوری‌های جدیدی را ثابت می‌کند که در نهایت برای تصویربرداری مستقیم از سیارات خارج از منظومه شمسی استفاده می‌شوند. این اولین تصاویر روز دوشنبه در نشست سالانه اتحادیه ژئوفیزیک آمریکا در سانفرانسیسکو رونمایی شد. \"",
-   "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:37:09+00:00",
-   "ts": "2026-12-07T23:14:31.290565+00:00"
   }
  },
  "news_title_fp": {
@@ -174324,6 +174327,9 @@
   "831a1c1c9b447db4": {
    "fa": "2026-12-30",
    "en": "2026-12-30"
+  },
+  "a0575371fb89c317": {
+   "fa": "2026-12-30"
   }
  },
  "news_title_recent": [
