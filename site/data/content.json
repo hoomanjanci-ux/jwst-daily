@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T18:53:51.022Z",
+ "generated_utc": "2026-12-30T19:58:24.675Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4921,6 +4921,30 @@
  ],
  "news": [
   {
+   "slug": "nasa-107diol",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "title_fa": null,
+   "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+   "summary_fa": null,
+   "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-30T19:21:39.000Z"
+  },
+  {
+   "slug": "nasa-weuhor",
+   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "title_fa": null,
+   "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-30T19:07:59.000Z"
+  },
+  {
    "slug": "nasa-xg31w8",
    "title": "Snowy Chicago",
    "title_fa": "شیکاگوی برفی",
@@ -5063,18 +5087,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-28T20:58:44.000Z"
-  },
-  {
-   "slug": "nasa-ibfwq2",
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "title_fa": "تلسکوپ وب ستاره های پنهان را به نور می آورد",
-   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-   "summary_fa": "NGC 602، یک خوشه ستاره ای در ابر ماژلانی کوچک، در این تصویر 18 دسامبر از تلسکوپ فضایی جیمز وب ناسا نشان داده شده است. این منطقه احتمالاً ۸ میلیون سال پیش، زمانی که دو پوسته گاز هیدروژن به یکدیگر برخورد کردند، سفر ستاره‌زایی خود را آغاز کرد. اولین ستاره ها در اینجا شروع به درخشش 4 یا 5 میلیون کردند",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-28T15:13:01.000Z"
   },
   {
    "slug": "nasa-183voe3",
