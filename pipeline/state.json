@@ -168053,44 +168053,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-29T13:44:23.183156+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 4,
-    "next_window": "2026-12-29T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/"
-    ],
-    "en": [
-     "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/"
-    ],
-    "mode": "fresh (2 unseen)",
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-29T13:44:51.428364+00:00"
-  },
-  {
    "started_utc": "2026-12-29T13:53:43.918281+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -169525,6 +169487,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-30T17:49:11.375929+00:00"
+  },
+  {
+   "started_utc": "2026-12-30T17:50:33.833811+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 6,
+    "next_window": "2026-12-31T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/image-article/snowy-chicago/"
+    ],
+    "en": [
+     "https://www.nasa.gov/image-article/snowy-chicago/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-30T17:50:55.913252+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -171279,7 +171277,8 @@
    "en": "2026-12-30T07:46:44.453456+00:00"
   },
   "https://www.nasa.gov/image-article/snowy-chicago/": {
-   "fa": "2026-12-30T17:50:40.495710+00:00"
+   "fa": "2026-12-30T17:50:40.495710+00:00",
+   "en": "2026-12-30T17:50:40.495710+00:00"
   }
  },
  "news_archive": {
@@ -174329,14 +174328,11 @@
    "en": "2026-12-30"
   },
   "a0575371fb89c317": {
-   "fa": "2026-12-30"
+   "fa": "2026-12-30",
+   "en": "2026-12-30"
   }
  },
  "news_title_recent": [
-  [
-   "5e38a1fc989f2313",
-   "chapea crew leaves a mark"
-  ],
   [
    "13e2457362d78fe7",
    "microbiology spacesuits and cargo mission preps keep crew busy"
