@@ -171274,9 +171274,21 @@
   "https://www.nasa.gov/image-article/snowy-chicago/": {
    "fa": "2026-12-30T17:50:40.495710+00:00",
    "en": "2026-12-30T17:50:40.495710+00:00"
+  },
+  "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/": {
+   "fa": "2026-12-30T21:57:05.459409+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/": {
+   "title": "شمارش معکوس تست مخازن پشته کوتاه Artemis III ناسا توضیح داده شد",
+   "summary": "قبل از اینکه ماموریت آرتمیس III فضانوردان ناسا را ​​رندی برسنیک، آندره داگلاس، فرانک روبیو و لوکا پارمیتانو فضانورد ESA (آژانس فضایی اروپا) برای آزمایش یک سری اهداف قرار ملاقات و اتصال در مدار پایین زمین با نسخه‌های آزمایشی سیستم‌های فرود تجاری انسانی به ناسا بفرستد، تیم پرتاب در مرکز ناسا و اسپایس فلوریدا پشتیبانی می‌کنند.",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-30T19:21:39+00:00",
+   "ts": "2026-12-30T21:57:05.459409+00:00"
+  },
   "https://www.nasa.gov/image-article/snowy-chicago/": {
    "title": "شیکاگوی برفی",
    "summary": "مناظر زمستانی شیکاگو، ایلینویز، در امتداد خط ساحلی جنوبی دریاچه میشیگان را در این عکس در ۱۶ دسامبر ۲۰۲۶ احاطه کرده است، عکسی که از ایستگاه فضایی بین‌المللی هنگام گردش در مدار ۲۵۹ مایلی بالای زمین گرفته شده است. رودخانه Little Kankakee (سمت راست) ظاهراً از زمین پوشیده از برف می شکافد. با فعالیت ایستگاه فضایی در وبلاگ ایستگاه فضایی بین المللی همراه باشید.",
@@ -172616,15 +172628,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-07T23:12:16+00:00",
-   "ts": "2026-12-08T04:21:03.388108+00:00"
-  },
-  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/": {
-   "title": "رومن ناسا قلب راه شیری، خانه سیاه چاله هیولا را آشکار می کند",
-   "summary": "تصویر جدیدی از تلسکوپ فضایی رومی نانسی گریس ناسا، بخش بزرگی از نوار راه شیری را به نمایش می گذارد، نمای لبه ای ما از کهکشان مارپیچی خودمان. موزاییکی که دوشنبه منتشر شد، تصویری از فیلم‌های آینده راه شیری است که رومن در جستجوی مجموعه‌ای از سیارات سرگیجه‌آور خواهد ساخت.",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:36:13+00:00",
    "ts": "2026-12-08T04:21:03.388108+00:00"
   }
  },
@@ -174325,6 +174328,9 @@
   "a0575371fb89c317": {
    "fa": "2026-12-30",
    "en": "2026-12-30"
+  },
+  "3f223db490c0a766": {
+   "fa": "2026-12-30"
   }
  },
  "news_title_recent": [
