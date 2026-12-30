@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T11:51:50.720Z",
+ "generated_utc": "2026-12-30T13:59:05.226Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -4921,18 +4921,6 @@
  ],
  "news": [
   {
-   "slug": "science-6f1eem",
-   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-   "title_fa": "APOD: 30 دسامبر 2026 - شهاب‌های جویباری دوشیزگان در بالای جاده‌ای به سوی سال نو",
-   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
-   "summary_fa": "APOD Science APOD APOD: 30 دسامبر 2026 -… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز جوزاهای فوق‌العاده",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-30T05:05:00.000Z"
-  },
-  {
    "slug": "nasa-1vvv3aw",
    "title": "Second NASA Balloon Ready for Antarctica Flight",
    "title_fa": "دومین بالون ناسا برای پرواز قطب جنوب آماده است",
@@ -4981,18 +4969,6 @@
    "date_utc": "2026-12-29T18:00:00.000Z"
   },
   {
-   "slug": "nasa-4nwp2",
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "title_fa": "صحنه دراماتیک و رنگارنگ در Orion A",
-   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-   "summary_fa": "شکارچی A، ابری غول پیکر از گاز و غبار بین ستاره ای، در این تصویر منتشر شده در 16 دسامبر 2026 نشان داده شده است. ابرهایی مانند این مکان ایده آل برای تشکیل ستاره هستند. پرتوهای ایکس رصدخانه پرتو ایکس چاندرا و ESA (آژانس فضایی اروپا) XMM-Newton (صورتی و بنفش) ستاره‌های جوانی را نشان می‌دهند که انفجارهای پرتو ایکس و بادهای قوی را به بیرون می‌فرستند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-29T15:23:02.000Z"
-  },
-  {
    "slug": "nasa-fya21o",
    "title": "Spacewalk Begins to Complete Pump Module Installation on Station",
    "title_fa": "Spacewalk شروع به تکمیل نصب ماژول پمپ در ایستگاه می کند",
@@ -5017,18 +4993,6 @@
    "date_utc": "2026-12-29T11:02:32.000Z"
   },
   {
-   "slug": "science-1cw14oz",
-   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-   "title_fa": "APOD: 2026 29 دسامبر - حلقه ها و قمرهای اورانوس",
-   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 29 دسامبر - … آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز اصلحاشیه",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-29T05:05:00.000Z"
-  },
-  {
    "slug": "nasa-1p7g837",
    "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
    "title_fa": null,
@@ -5041,30 +5005,6 @@
    "date_utc": "2026-12-28T22:54:45.000Z"
   },
   {
-   "slug": "nasa-g6ea6v",
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "title_fa": "ناسا و شرکای توافق آرتمیس برای اکتشاف ماه شتاب ایجاد می کنند",
-   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
-   "summary_fa": "ناسا در سال 2027 با 40 درصد از کشورهای جهان از طریق توافقنامه آرتمیس با این آژانس همکاری خواهد کرد تا اکتشافات فضایی شفاف، صلح آمیز، مسئولانه و ایمن را پیش ببرد. با این رشد، حدود دو سوم کشورهای طرف معاهده فضای ماورای جو در سال 1967 نیز توافقنامه آرتمیس را امضا کرده اند. رکورد 20 کشور",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
-   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-28T20:58:44.000Z"
-  },
-  {
-   "slug": "nasa-ibfwq2",
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "title_fa": "تلسکوپ وب ستاره های پنهان را به نور می آورد",
-   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-   "summary_fa": "NGC 602، یک خوشه ستاره ای در ابر ماژلانی کوچک، در این تصویر 18 دسامبر از تلسکوپ فضایی جیمز وب ناسا نشان داده شده است. این منطقه احتمالاً ۸ میلیون سال پیش، زمانی که دو پوسته گاز هیدروژن به یکدیگر برخورد کردند، سفر ستاره‌زایی خود را آغاز کرد. اولین ستاره ها در اینجا شروع به درخشش 4 یا 5 میلیون کردند",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-28T15:13:01.000Z"
-  },
-  {
    "slug": "nasa-183voe3",
    "title": "Artemis III SLS Short Stack Rolls to Pad for Tanking Test",
    "title_fa": "موشک SLS مأموریت آرتمیس III با پیکربندی کوتاه به سکوی پرتاب منتقل می‌شود تا آزمایش سوخت‌گیری انجام شود",
@@ -5075,18 +5015,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-28T12:38:40.000Z"
-  },
-  {
-   "slug": "science-mt32h5",
-   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-   "title_fa": "APOD: 28 دسامبر 2026 - تاج ماه، هاله و کمان بر فراز منیتوبا",
-   "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-   "summary_fa": "APOD Science APOD APOD: 2026 دسامبر 28 –… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD RSS آموزش درباره بحث درباره APOD نجوم تصویر روز تاج ماه، هاله،",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-28T05:05:00.000Z"
   },
   {
    "slug": "nasa-1sdwg7b",
