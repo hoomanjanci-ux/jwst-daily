@@ -167841,33 +167841,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-29T05:51:06.817933+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": "2026-12-29/09",
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "sent",
-    "ready_pairs": 0,
-    "next_window": "2026-12-29T12:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-29T05:53:07.539765+00:00"
-  },
-  {
    "started_utc": "2026-12-29T06:11:03.314462+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -169250,6 +169223,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-29T23:39:58.969684+00:00"
+  },
+  {
+   "started_utc": "2026-12-30T00:19:37.837176+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 4,
+    "next_window": "2026-12-30T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/"
+    ],
+    "en": [
+     "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-30T00:19:54.735879+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -170996,7 +171005,8 @@
    "en": "2026-12-29T21:30:34.678224+00:00"
   },
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/": {
-   "fa": "2026-12-30T00:19:43.155610+00:00"
+   "fa": "2026-12-30T00:19:43.155610+00:00",
+   "en": "2026-12-30T00:19:43.155610+00:00"
   }
  },
  "news_archive": {
@@ -174038,14 +174048,11 @@
    "en": "2026-12-29"
   },
   "cf8c583ce0933f1f": {
-   "fa": "2026-12-30"
+   "fa": "2026-12-30",
+   "en": "2026-12-30"
   }
  },
  "news_title_recent": [
-  [
-   "d544f07a993cce68",
-   "apod 2026 november 10 saturn behind the moon"
-  ],
   [
    "f91cb19d7bedcb2e",
    "nasa scientists show how gravitational waves can reveal new worlds"
