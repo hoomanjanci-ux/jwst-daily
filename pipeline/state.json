@@ -170994,9 +170994,21 @@
   "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/": {
    "fa": "2026-12-29T21:30:34.678224+00:00",
    "en": "2026-12-29T21:30:34.678224+00:00"
+  },
+  "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/": {
+   "fa": "2026-12-30T00:19:43.155610+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/": {
+   "title": "دومین بالون ناسا برای پرواز قطب جنوب آماده است",
+   "summary": "محموله بالون علمی ADAPT (نمایشگر قطب جنوب برای تلسکوپ اخترفیزیک ذرات پیشرفته) ناسا قبل از پرواز چند روزه پیش بینی شده از قطب جنوب، بازبینی آمادگی خود را پشت سر گذاشت. این بخشی از کمپین بالون طولانی مدت 2026-2027 آژانس است. ماموریت ADAPT برای آزمایش آشکارسازهای جدید برای مطالعه جهان پرانرژی ما با رصدخانه های فضایی آینده طراحی شده است. را",
+   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-29T21:17:46+00:00",
+   "ts": "2026-12-30T00:19:43.155610+00:00"
+  },
   "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/": {
    "title": "ناسا سپر حرارتی ماموریت SkyFall را می سازد",
    "summary": "زمانی که کپسول حامل هلیکوپترهای SkyFall ناسا در سال 2030 به مریخ برسد، رسیدن ایمن به سطح سیاره به سیستم حیاتی طراحی، توسعه و ساخته شده در داخل بستگی دارد. ناسا در حال ساخت سیستم حفاظت حرارتی سیاره ای خود است تا از نمای بیرونی SkyFall و سه هلیکوپتر داخل آن در برابر گرمای شدید ورود کپسول محافظت کند.",
@@ -172337,15 +172349,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T20:36:30+00:00",
    "ts": "2026-12-07T23:14:31.290565+00:00"
-  },
-  "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/": {
-   "title": "جایزه هلیوفیزیک ناسا",
-   "summary": "جایزه هلیوفیزیک ناسا دستاوردهای تحقیقاتی اخیر در هلیوفیزیک را به رسمیت می شناسد و توسعه مداوم آنها را تسریع می بخشد. جایزه افتتاحیه از محققان دعوت می کند تا پیشرفت های قابل توجهی را در سه مسیر نشان دهند. جایزه: 1.5 میلیون دلار جوایز نقدی برنامه ریزی شده پیش ثبت نام تاریخ باز: 7 دسامبر 2026 تاریخ باز ارسال: 19 ژانویه 2027 مهلت ارسال: 5 مارس 2027 برای اطلاعات بیشتر",
-   "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T15:19:57+00:00",
-   "ts": "2026-12-07T15:46:16.370440+00:00"
   }
  },
  "news_title_fp": {
@@ -174033,6 +174036,9 @@
   "c001daaa929901d8": {
    "fa": "2026-12-29",
    "en": "2026-12-29"
+  },
+  "cf8c583ce0933f1f": {
+   "fa": "2026-12-30"
   }
  },
  "news_title_recent": [
