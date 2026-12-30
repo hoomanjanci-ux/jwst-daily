@@ -171278,6 +171278,9 @@
   "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/": {
    "fa": "2026-12-30T21:57:05.459409+00:00",
    "en": "2026-12-30T21:57:05.459409+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/": {
+   "fa": "2026-12-30T21:57:05.459409+00:00"
   }
  },
  "news_archive": {
@@ -171288,6 +171291,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-30T19:21:39+00:00",
+   "ts": "2026-12-30T21:57:05.459409+00:00"
+  },
+  "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/": {
+   "title": "TB 26-11: پارچه بافته شده برای استفاده در یک محیط با اکسیژن بالا",
+   "summary": "برای اطلاعات بیشتر، با کمیلی جی شاو، مرکز تحقیقات لنگلی، kamili.j.shaw@nasa.gov تماس بگیرید. PDF را از اینجا دانلود کنید نتایج آزمایش اشتعال پذیری برای پارچه بافته شده تجاری (COTS) برای استفاده در محیط های با اکسیژن بالا که برای ماموریت های بعدی ماه و مریخ پیش بینی شده است، گزارش شده است. پارچه بافته شده با پارچه جناغی خاکستری از Techs Santanderina در اسپانیا که از 93% Teijin Aramid Teijinconex® تشکیل شده است.",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-30T19:07:59+00:00",
    "ts": "2026-12-30T21:57:05.459409+00:00"
   },
   "https://www.nasa.gov/image-article/snowy-chicago/": {
@@ -172621,15 +172633,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T20:32:40+00:00",
    "ts": "2026-12-08T05:16:35.185991+00:00"
-  },
-  "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/": {
-   "title": "اولین تصاویر تلسکوپ فضایی رومی ناسا فاش شد",
-   "summary": "جرد آیزاکمن، مدیر ناسا، یکی از اولین تصاویر تلسکوپ فضایی روم نانسی گریس ناسا را ​​در این عکس 7 دسامبر 2026 به مخاطبان اتحادیه ژئوفیزیک آمریکا (AGU) ارائه می کند. تصویر میلیارد پیکسلی سحابی کارینا نشان می‌دهد که رومن چگونه می‌تواند بزرگترین و دقیق‌ترین نماهای صحنه‌های آسمانی را به دست آورد.",
-   "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T23:12:16+00:00",
-   "ts": "2026-12-08T04:21:03.388108+00:00"
   }
  },
  "news_title_fp": {
@@ -174333,6 +174336,9 @@
   "3f223db490c0a766": {
    "fa": "2026-12-30",
    "en": "2026-12-30"
+  },
+  "178e53313c6fae1f": {
+   "fa": "2026-12-30"
   }
  },
  "news_title_recent": [

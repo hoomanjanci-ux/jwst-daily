@@ -4926,6 +4926,9 @@
   "fa": {
    "status": "sent",
    "message_id": 474
+  },
+  "en": {
+   "status": "sending"
   }
  }
 }
