@@ -133084,9 +133084,81 @@
   },
   "jw16602001001_04101_00001_nrcalong_rate.fits": {
    "channels": {},
-   "status": "combo_cooldown",
+   "status": "ready",
    "combo": "AT2026abck|NIRCAM|F356W",
-   "sha256": "b5677113e3a037f0bef6e198ff4286778b608b1da82f3f87b57333cb8eda35d0"
+   "sha256": "b5677113e3a037f0bef6e198ff4286778b608b1da82f3f87b57333cb8eda35d0",
+   "score": 48.57,
+   "analyzed_utc": "2026-12-30T04:43:53.599203+00:00",
+   "analysis": "analyses/2026/12/30/jw16602001001_04101_00001_nrcalong_rate.fits.json",
+   "cand": {
+    "filename": "jw16602001001_04101_00001_nrcalong_rate.fits",
+    "size_mb": 80.082,
+    "uri": "mast:JWST/product/jw16602001001_04101_00001_nrcalong_rate.fits",
+    "proposal": "16602",
+    "obs_id": "jw16602001001_04101_00001_nrcalong",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw16602001001_04101_00001_nrcalong_rate.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw16602001001_04101_00001_nrcalong_rate.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw16602001001_04101_00001_nrcalong_rate.jpg"
+   },
+   "meta_TARGNAME": "AT2026abck",
+   "meta_FILTER": "F356W",
+   "meta_INSTRUME": "NIRCAM",
+   "bytes": 83972160,
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6325,
+      "brightness": 0.394,
+      "range": 1.0,
+      "roi": 0.4857,
+      "score": 75.85
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 7298,
+      "brightest_quadrant_percent": 32.968,
+      "width": 2048,
+      "height": 2048,
+      "sample_stride": 3,
+      "sample_count": 449448,
+      "finite_fraction": 0.96347,
+      "median": 0.22672827541828156,
+      "robust_scatter": 0.036103467585146425,
+      "above_5scatter_percent": 1.6238,
+      "p99_above_median_scatter": 8.686,
+      "bunit": "DN/s"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6325,
+      "brightness": 0.394,
+      "range": 1.0,
+      "roi": 0.4857,
+      "score": 75.85
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 7298,
+      "brightest_quadrant_percent": 32.968,
+      "width": 2048,
+      "height": 2048,
+      "sample_stride": 3,
+      "sample_count": 449448,
+      "finite_fraction": 0.96347,
+      "median": 0.22672827541828156,
+      "robust_scatter": 0.036103467585146425,
+      "above_5scatter_percent": 1.6238,
+      "p99_above_median_scatter": 8.686,
+      "bunit": "DN/s"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-30T04:44:08.447193+00:00"
   },
   "jw16602001001_04101_00002_nrcblong_rate.fits": {
    "channels": {},
@@ -175628,7 +175700,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-30",
-  "bytes": 798641280
+  "bytes": 882613440
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -180361,7 +180433,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-30T03:36:06.638444+00:00",
+ "paired_prepare_attempt_utc": "2026-12-30T04:41:07.453966+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
