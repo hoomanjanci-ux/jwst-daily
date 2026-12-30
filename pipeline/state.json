@@ -171296,9 +171296,21 @@
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/": {
    "fa": "2026-12-30T00:19:43.155610+00:00",
    "en": "2026-12-30T00:19:43.155610+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/": {
+   "fa": "2026-12-30T07:46:44.453456+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/": {
+   "title": "APOD: 30 دسامبر 2026 - شهاب‌های جویباری دوشیزگان در بالای جاده‌ای به سوی سال نو",
+   "summary": "APOD Science APOD APOD: 30 دسامبر 2026 -… آرشیو APOD امروزی مطالب ارسالی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز جوزاهای فوق‌العاده",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-30T05:05:00+00:00",
+   "ts": "2026-12-30T07:46:44.453456+00:00"
+  },
   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/": {
    "title": "دومین بالون ناسا برای پرواز قطب جنوب آماده است",
    "summary": "محموله بالون علمی ADAPT (نمایشگر قطب جنوب برای تلسکوپ اخترفیزیک ذرات پیشرفته) ناسا قبل از پرواز چند روزه پیش بینی شده از قطب جنوب، بازبینی آمادگی خود را پشت سر گذاشت. این بخشی از کمپین بالون طولانی مدت 2026-2027 آژانس است. ماموریت ADAPT برای آزمایش آشکارسازهای جدید برای مطالعه جهان پرانرژی ما با رصدخانه های فضایی آینده طراحی شده است. را",
@@ -172638,15 +172650,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-07T20:37:09+00:00",
-   "ts": "2026-12-07T23:14:31.290565+00:00"
-  },
-  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/": {
-   "title": "تصویر رومی ناسا از سحابی جبار تولد گسترده ستاره را به نمایش می گذارد",
-   "summary": "تصویر شکارچی رومن را کاوش کنید تا بیاموزید که چگونه رصدخانه تکه تکه‌ای از پنجره‌های کوچک و با وضوح بالا از تلسکوپ‌های قبلی را بر روی کل سحابی گسترش می‌دهد و بیشتر اکوسیستم کیهانی کارخانه ستاره‌سازی را با جزئیات واضح نشان می‌دهد.",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:36:30+00:00",
    "ts": "2026-12-07T23:14:31.290565+00:00"
   }
  },
@@ -174339,6 +174342,9 @@
   "cf8c583ce0933f1f": {
    "fa": "2026-12-30",
    "en": "2026-12-30"
+  },
+  "831a1c1c9b447db4": {
+   "fa": "2026-12-30"
   }
  },
  "news_title_recent": [
