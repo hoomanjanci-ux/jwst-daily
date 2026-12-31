@@ -178433,9 +178433,21 @@
   "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/": {
    "fa": "2026-12-31T07:03:04.356973+00:00",
    "en": "2026-12-31T07:03:04.356973+00:00"
+  },
+  "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/": {
+   "fa": "2026-12-31T18:34:25.875442+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/": {
+   "title": "چه خبر: ژانویه 2027 نکات تماشای آسمان از سوی ناسا",
+   "summary": "یک ابرماه، یک بارش شهابی، و یک دنباله‌دار زهره را در نزدیکی هلال ماه بیابید، بارش شهابی Quadrantid را بگیرید و دو دهانه را در نزدیک‌ترین ماه کامل سال کاوش کنید. سپس، دنبال دنباله دار انکه باشید! زهره قبل از سپیده دم نزدیک هلال ماه می درخشد، اولین شهاب های سال جدید، ابرماه، و",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-31T17:00:05+00:00",
+   "ts": "2026-12-31T18:34:25.875442+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/": {
    "title": "APOD: 31 دسامبر 2026 - سال راه اندازی",
    "summary": "APOD Science APOD APOD: 2026 31 دسامبر - A… مطالب ارسالی بایگانی APOD امروز جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز یک سال",
@@ -179776,15 +179788,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T20:31:11+00:00",
    "ts": "2026-12-08T08:31:15.683526+00:00"
-  },
-  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/": {
-   "title": "رومن ناسا نشان می دهد که کنفتی کیهانی در خوشه کهکشان های دور پاشیده شده است",
-   "summary": "رومن تنها با یک عکس فوری، نمای جدید و فوق العاده غنی از آبل 3128، خوشه ای از کهکشان ها را در فاصله بیش از 800 میلیون سال نوری از ما نشان داد.",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:34:40+00:00",
-   "ts": "2026-12-08T05:16:35.185991+00:00"
   }
  },
  "news_title_fp": {
@@ -181496,6 +181499,9 @@
   "31366306907cdb65": {
    "fa": "2026-12-31",
    "en": "2026-12-31"
+  },
+  "1ef9e1fec51a862d": {
+   "fa": "2026-12-31"
   }
  },
  "news_title_recent": [
