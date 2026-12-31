@@ -168005,33 +168005,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-29T21:26:09.820900+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 4,
-    "next_window": "2026-12-30T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-29T21:28:47.066222+00:00"
-  },
-  {
    "started_utc": "2026-12-29T21:30:28.310750+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -169489,6 +169462,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-31T05:34:50.621450+00:00"
+  },
+  {
+   "started_utc": "2026-12-31T07:02:58.497458+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 5,
+    "next_window": "2026-12-31T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-31T07:03:17.706987+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -171255,7 +171264,8 @@
    "en": "2026-12-30T21:57:05.459409+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/": {
-   "fa": "2026-12-31T07:03:04.356973+00:00"
+   "fa": "2026-12-31T07:03:04.356973+00:00",
+   "en": "2026-12-31T07:03:04.356973+00:00"
   }
  },
  "news_archive": {
@@ -174317,14 +174327,11 @@
    "en": "2026-12-30"
   },
   "31366306907cdb65": {
-   "fa": "2026-12-31"
+   "fa": "2026-12-31",
+   "en": "2026-12-31"
   }
  },
  "news_title_recent": [
-  [
-   "4d93b771d6213a7c",
-   "nasa to welcome expedition 74 astronauts home at space center houston"
-  ],
   [
    "bbc5945bae2f3811",
    "apod 2026 november 11 ngc 4449 small galaxy big impact"
