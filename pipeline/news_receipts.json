@@ -4954,7 +4954,8 @@
  },
  "4afb56f40e2992263dc84b3b834e9690a5e2044716b42539e700feaeacdf45af": {
   "fa": {
-   "status": "sending"
+   "status": "sent",
+   "message_id": 477
   }
  }
 }
