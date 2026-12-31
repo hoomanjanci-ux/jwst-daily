@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T15:55:21.283Z",
+ "generated_utc": "2026-12-31T16:14:42.461Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -22,6 +22,40 @@
   ]
  },
  "analyses": [
+  {
+   "slug": "jw12517014001-03108-00002-nrcb1-i2d",
+   "product": "jw12517014001_03108_00002_nrcb1_i2d.fits",
+   "published_utc": "2026-12-31T16:13:53.685886+00:00",
+   "target": "SDSS J161814.23+000008.6",
+   "instrument": "NIRCAM",
+   "detector": "NRCB1",
+   "filter": "F150W",
+   "obs_date": "2026-08-07",
+   "proposal": "12517",
+   "score": 38.24,
+   "quality_score": 77.61,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
+  {
+   "slug": "jw12517014001-03108-00001-nrcb1-i2d",
+   "product": "jw12517014001_03108_00001_nrcb1_i2d.fits",
+   "published_utc": "2026-12-31T16:13:43.106427+00:00",
+   "target": "SDSS J161814.23+000008.6",
+   "instrument": "NIRCAM",
+   "detector": "NRCB1",
+   "filter": "F150W",
+   "obs_date": "2026-08-07",
+   "proposal": "12517",
+   "score": 34.46,
+   "quality_score": 76.81,
+   "image": null,
+   "text_fa": null,
+   "text_en": null,
+   "is_mock": true
+  },
   {
    "slug": "jw10790207001-05201-00003-nrca2-i2d",
    "product": "jw10790207001_05201_00003_nrca2_i2d.fits",
@@ -4921,6 +4955,18 @@
  ],
  "news": [
   {
+   "slug": "nasa-pr54dp",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "title_fa": null,
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date_utc": "2026-12-31T15:38:20.000Z"
+  },
+  {
    "slug": "science-11gcc8y",
    "title": "APOD: 2026 December 31 – A Year of Launches",
    "title_fa": "APOD: 31 دسامبر 2026 - سال راه اندازی",
@@ -5027,18 +5073,6 @@
    "source": "NASA Blogs",
    "source_fa": "وبلاگ‌های ناسا",
    "date_utc": "2026-12-29T18:00:00.000Z"
-  },
-  {
-   "slug": "nasa-4nwp2",
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "title_fa": "صحنه دراماتیک و رنگارنگ در Orion A",
-   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-   "summary_fa": "شکارچی A، ابری غول پیکر از گاز و غبار بین ستاره ای، در این تصویر منتشر شده در 16 دسامبر 2026 نشان داده شده است. ابرهایی مانند این مکان ایده آل برای تشکیل ستاره هستند. پرتوهای ایکس رصدخانه پرتو ایکس چاندرا و ESA (آژانس فضایی اروپا) XMM-Newton (صورتی و بنفش) ستاره‌های جوانی را نشان می‌دهند که انفجارهای پرتو ایکس و بادهای قوی را به بیرون می‌فرستند.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date_utc": "2026-12-29T15:23:02.000Z"
   },
   {
    "slug": "nasa-fya21o",
