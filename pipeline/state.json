@@ -112292,19 +112292,111 @@
   },
   "jw12517014001_03108_00001_nrcb1_i2d.fits": {
    "channels": {},
-   "status": "combo_cooldown",
+   "status": "analyzed",
    "combo": "SDSS J161814.23+000008.6|NIRCAM|F150W",
-   "sha256": "40668ae22bac0ccf0f2bee63cf57d594753b3459764dcbc4e315da86b3442098"
+   "sha256": "40668ae22bac0ccf0f2bee63cf57d594753b3459764dcbc4e315da86b3442098",
+   "score": 34.46,
+   "analyzed_utc": "2026-12-31T16:13:43.121735+00:00",
+   "analysis": "analyses/2026/12/31/jw12517014001_03108_00001_nrcb1_i2d.fits.json",
+   "cand": {
+    "filename": "jw12517014001_03108_00001_nrcb1_i2d.fits",
+    "size_mb": 4.406,
+    "uri": "mast:JWST/product/jw12517014001_03108_00001_nrcb1_i2d.fits",
+    "proposal": "12517",
+    "obs_id": "jw12517014001_03108_00001_nrcb1",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_03108_00001_nrcb1_i2d.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw12517014001_03108_00001_nrcb1_i2d.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_03108_00001_nrcb1_i2d.jpg"
+   },
+   "meta_TARGNAME": "SDSS J161814.23+000008.6",
+   "meta_FILTER": "F150W",
+   "meta_INSTRUME": "NIRCAM",
+   "bytes": 4619520,
+   "published_utc": null
   },
   "jw12517014001_03108_00002_nrcb1_i2d.fits": {
    "channels": {},
-   "status": "combo_cooldown",
+   "status": "ready",
    "combo": "SDSS J161814.23+000008.6|NIRCAM|F150W",
-   "sha256": "5e82fd57193dc65a66befdd4b7d0fae2f8cfe20299812c3068250a9b6b019743"
+   "sha256": "5e82fd57193dc65a66befdd4b7d0fae2f8cfe20299812c3068250a9b6b019743",
+   "score": 38.24,
+   "analyzed_utc": "2026-12-31T16:13:53.692328+00:00",
+   "analysis": "analyses/2026/12/31/jw12517014001_03108_00002_nrcb1_i2d.fits.json",
+   "cand": {
+    "filename": "jw12517014001_03108_00002_nrcb1_i2d.fits",
+    "size_mb": 4.406,
+    "uri": "mast:JWST/product/jw12517014001_03108_00002_nrcb1_i2d.fits",
+    "proposal": "12517",
+    "obs_id": "jw12517014001_03108_00002_nrcb1",
+    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_03108_00002_nrcb1_i2d.fits",
+    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw12517014001_03108_00002_nrcb1_i2d.fits",
+    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12517014001_03108_00002_nrcb1_i2d.jpg"
+   },
+   "meta_TARGNAME": "SDSS J161814.23+000008.6",
+   "meta_FILTER": "F150W",
+   "meta_INSTRUME": "NIRCAM",
+   "bytes": 4619520,
+   "published_utc": null,
+   "analysis_revision": 3,
+   "quality_log": {
+    "fa": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6111,
+      "brightness": 0.6652,
+      "range": 0.9781,
+      "roi": 0.3824,
+      "score": 77.61
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 290,
+      "brightest_quadrant_percent": 99.31,
+      "width": 400,
+      "height": 402,
+      "sample_stride": 1,
+      "sample_count": 157832,
+      "finite_fraction": 0.981542,
+      "median": 0.952488362789154,
+      "robust_scatter": 2.1149149486988783,
+      "above_5scatter_percent": 0.1837,
+      "p99_above_median_scatter": 2.438,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    },
+    "en": {
+     "heuristic": {
+      "sharp": 1.0,
+      "contrast": 0.6111,
+      "brightness": 0.6652,
+      "range": 0.9781,
+      "roi": 0.3824,
+      "score": 77.61
+     },
+     "evidence": {
+      "bright_tail_pixel_count": 290,
+      "brightest_quadrant_percent": 99.31,
+      "width": 400,
+      "height": 402,
+      "sample_stride": 1,
+      "sample_count": 157832,
+      "finite_fraction": 0.981542,
+      "median": 0.952488362789154,
+      "robust_scatter": 2.1149149486988783,
+      "above_5scatter_percent": 0.1837,
+      "p99_above_median_scatter": 2.438,
+      "bunit": "MJy/sr"
+     },
+     "method": "measured-data-analysis-v3"
+    }
+   },
+   "paired_ready_utc": "2026-12-31T16:14:29.236015+00:00"
   },
   "jw12517-o014_t007_nircam_clear-f322w2-sub400p_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "SDSS J161814.23+000008.6|NIRCAM|F322W2",
+   "sha256": "8657593dbc45833c894e2e02ee71ae2b741a24eb8458e9c2eb7f824ebe4040ed"
   },
   "jw12517-o014_t007_nircam_clear-f356w-sub400p_i2d.fits": {
    "channels": {},
@@ -175519,7 +175611,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2026-12-31",
-  "bytes": 881887680
+  "bytes": 899375040
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -180326,7 +180418,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-31T15:51:10.851824+00:00",
+ "paired_prepare_attempt_utc": "2026-12-31T16:11:03.301697+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
