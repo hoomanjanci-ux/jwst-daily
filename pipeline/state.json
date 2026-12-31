@@ -178435,7 +178435,8 @@
    "en": "2026-12-31T07:03:04.356973+00:00"
   },
   "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/": {
-   "fa": "2026-12-31T18:34:25.875442+00:00"
+   "fa": "2026-12-31T18:34:25.875442+00:00",
+   "en": "2026-12-31T18:34:25.875442+00:00"
   }
  },
  "news_archive": {
@@ -181501,7 +181502,8 @@
    "en": "2026-12-31"
   },
   "1ef9e1fec51a862d": {
-   "fa": "2026-12-31"
+   "fa": "2026-12-31",
+   "en": "2026-12-31"
   }
  },
  "news_title_recent": [
@@ -182708,6 +182710,10 @@
   [
    "1ef9e1fec51a862d",
    "what s up january 2027 skywatching tips from nasa"
+  ],
+  [
+   "6d63adeba2de3232",
+   "artemis iii sls short stack rolls out"
   ]
  ],
  "combo_seen": {
