@@ -178437,6 +178437,9 @@
   "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/": {
    "fa": "2026-12-31T18:34:25.875442+00:00",
    "en": "2026-12-31T18:34:25.875442+00:00"
+  },
+  "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/": {
+   "fa": "2026-12-31T18:34:25.875442+00:00"
   }
  },
  "news_archive": {
@@ -178447,6 +178450,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-31T17:00:05+00:00",
+   "ts": "2026-12-31T18:34:25.875442+00:00"
+  },
+  "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/": {
+   "title": "خروج SLS کوتاه آرتمیس III از ساختمان مونتاژ",
+   "summary": "موشک Artemis III SLS (سیستم پرتاب فضایی) ناسا در این عکس 28 دسامبر 2026 در پیکربندی پشته کوتاه خود هنگام خروج از ساختمان مونتاژ وسایل نقلیه برای پرتاب مجتمع 39B در مرکز فضایی کندی ناسا در فلوریدا دیده می شود. پشته کوتاه، متشکل از مرحله هسته موشک و تقویت کننده های موشک جامد دوقلو،",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2026-12-31T15:38:20+00:00",
    "ts": "2026-12-31T18:34:25.875442+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/": {
@@ -179779,15 +179791,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-07T20:31:28+00:00",
-   "ts": "2026-12-08T08:31:15.683526+00:00"
-  },
-  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/": {
-   "title": "رومن ناسا از ستاره های عجیب و غریب در حال چشمک زدن در ابر ماژلانی بزرگ عکس می گیرد",
-   "summary": "ابر ماژلانی بزرگ، که در اینجا توسط تلسکوپ فضایی رومی نانسی گریس ناسا به تصویر کشیده شده است، یک کهکشان ماهواره ای از راه شیری ما است. تیم رومی آن را برای اهداف کالیبراسیون مورد هدف قرار دادند، و سپس کمی زمان رصد بیشتری را صرف کردند تا \"نوار\" متراکم ستارگان آن را با شکوه تمام نمایان کنند.",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:31:11+00:00",
    "ts": "2026-12-08T08:31:15.683526+00:00"
   }
  },
@@ -181504,6 +181507,9 @@
   "1ef9e1fec51a862d": {
    "fa": "2026-12-31",
    "en": "2026-12-31"
+  },
+  "6d63adeba2de3232": {
+   "fa": "2026-12-31"
   }
  },
  "news_title_recent": [
