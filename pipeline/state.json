@@ -186622,9 +186622,21 @@
   "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/": {
    "fa": "2026-12-31T18:34:25.875442+00:00",
    "en": "2026-12-31T18:34:25.875442+00:00"
+  },
+  "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/": {
+   "fa": "2026-12-31T21:36:09.754000+00:00"
   }
  },
  "news_archive": {
+  "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/": {
+   "title": "قابل توجه ترین رویدادهای نجومی 2027: راهنمای سالانه شما برای آسمان شب",
+   "summary": "شروع سال جدید همه چیز در مورد نگاه کردن به آینده است، اما ما ترجیح می دهیم به بالا نگاه کنیم. در سال 2027، برای هر کسی که مایل به گذراندن زمان کمی زیر ستاره ها است، چیزهای زیادی برای لذت بردن وجود دارد. از بارش شهابی و جفت شدن سیاره‌ها گرفته تا خسوف‌ها و ابرماه‌ها، سال فرصت‌هایی را برای آسمان‌نگاران باتجربه و تازه واردان کنجکاو فراهم می‌کند.",
+   "link": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date": "2026-12-31T15:00:00+00:00",
+   "ts": "2026-12-31T21:36:09.754000+00:00"
+  },
   "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/": {
    "title": "چه خبر: ژانویه 2027 نکات تماشای آسمان از سوی ناسا",
    "summary": "یک ابرماه، یک بارش شهابی، و یک دنباله‌دار زهره را در نزدیکی هلال ماه بیابید، بارش شهابی Quadrantid را بگیرید و دو دهانه را در نزدیک‌ترین ماه کامل سال کاوش کنید. سپس، دنبال دنباله دار انکه باشید! زهره قبل از سپیده دم نزدیک هلال ماه می درخشد، اولین شهاب های سال جدید، ابرماه، و",
@@ -187965,15 +187977,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-07T20:30:27+00:00",
    "ts": "2026-12-08T15:06:22.198280+00:00"
-  },
-  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/": {
-   "title": "رومن ناسا با موفقیت درخشش ستاره نزدیک بتا کارینا را پوشانده است",
-   "summary": "نمایشی از قدرت سرکوب نور ستارگان را از تلسکوپ فضایی رومی نانسی گریس ناسا ببینید. اخترشناسان با استفاده از ابزار تاج‌نگار، تقریباً تمام نور ستاره نزدیک به بتا کارینا را لغو کردند.",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:31:28+00:00",
-   "ts": "2026-12-08T08:31:15.683526+00:00"
   }
  },
  "news_title_fp": {
@@ -189693,6 +189696,9 @@
   "6d63adeba2de3232": {
    "fa": "2026-12-31",
    "en": "2026-12-31"
+  },
+  "d1b2ba5a44e9929b": {
+   "fa": "2026-12-31"
   }
  },
  "news_title_recent": [
