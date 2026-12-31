@@ -175197,2163 +175197,6858 @@
    "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcblong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca1_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcalong_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca2_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca3_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb4_i2d.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcblong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca1_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcalong_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca2_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca3_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb4_cal.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00004_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00003_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00001_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003001_03101_00002_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00002_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00004_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003002_03101_00001_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00001_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00004_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00003_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003003_03101_00002_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00001_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00004_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00002_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003004_03101_00003_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00003_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00001_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00002_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003005_03101_00004_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00003_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00002_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00001_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcblong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca1_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcalong_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca2_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca4_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrca3_rate.fits": {
-   "channels": {}
+   "channels": {},
+   "status": "legacy_v01"
   },
   "jw09622003006_03101_00004_nrcb4_rate.fits": {
+   "channels": {},
+   "status": "legacy_v01"
+  },
+  "jw12522016001_03103_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw12522016001_03103_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcalong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb4_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca2_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcblong_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb1_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca3_i2d.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcalong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb4_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca2_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcblong_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb1_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca3_cal.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_05101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_03101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001002_07101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_03101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_05101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_03101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001003_07101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_05101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_03101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001004_07101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_05101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00002_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001005_07101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_03101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00003_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_05101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrca3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrca4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00001_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcalong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00004_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb4_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca2_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcblong_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb3_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrcb1_rate.fits": {
+   "channels": {}
+  },
+  "jw09622001006_07101_00002_nrca3_rate.fits": {
    "channels": {}
   }
  },
@@ -184986,116 +189681,6 @@
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
-  "2026-11-16/18": {
-   "start": "2026-11-16T14:30:00.000Z",
-   "end": "2026-11-16T15:30:00.000Z",
-   "status": "missed",
-   "product": null,
-   "note": "no approved paired reserve",
-   "sender": "cloudflare"
-  },
-  "2026-11-16/12": {
-   "start": "2026-11-16T08:30:00.000Z",
-   "end": "2026-11-16T09:30:00.000Z",
-   "status": "sent",
-   "product": "jw10678075001_02101_00001_nrcblong_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       390,
-       391,
-       392,
-       393
-      ],
-      "utc": "2026-11-16T08:30:37.469Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       385,
-       386,
-       387,
-       388
-      ],
-      "utc": "2026-11-16T08:30:36.447Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-16T08:30:37.722Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-16/09": {
-   "start": "2026-11-16T05:30:00.000Z",
-   "end": "2026-11-16T06:30:00.000Z",
-   "status": "sent",
-   "product": "jw10678135001_02101_00001_nrca1_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       386,
-       387,
-       388,
-       389
-      ],
-      "utc": "2026-11-16T05:30:35.333Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       381,
-       382,
-       383,
-       384
-      ],
-      "utc": "2026-11-16T05:30:34.433Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-16T05:30:35.439Z",
-   "sender": "cloudflare"
-  },
-  "2026-11-16/06": {
-   "start": "2026-11-16T02:30:00.000Z",
-   "end": "2026-11-16T03:30:00.000Z",
-   "status": "sent",
-   "product": "jw12782001001_02101_00002_nrca1_i2d.fits",
-   "delivery": {
-    "en": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       382,
-       383,
-       384,
-       385
-      ],
-      "utc": "2026-11-16T02:30:37.162Z"
-     }
-    },
-    "fa": {
-     "album_v1": {
-      "status": "sent",
-      "message_ids": [
-       377,
-       378,
-       379,
-       380
-      ],
-      "utc": "2026-11-16T02:30:36.240Z"
-     }
-    }
-   },
-   "completed_utc": "2026-11-16T02:30:37.410Z",
-   "sender": "cloudflare"
-  },
   "2026-11-17/18": {
    "start": "2026-11-17T14:30:00.000Z",
    "end": "2026-11-17T15:30:00.000Z",
@@ -189787,9 +194372,41 @@
    },
    "completed_utc": "2026-12-31T02:30:36.296Z",
    "sender": "cloudflare"
+  },
+  "2027-01-01/18": {
+   "start": "2027-01-01T14:30:00.000Z",
+   "end": "2027-01-01T15:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2027-01-01/12": {
+   "start": "2027-01-01T08:30:00.000Z",
+   "end": "2027-01-01T09:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2027-01-01/09": {
+   "start": "2027-01-01T05:30:00.000Z",
+   "end": "2027-01-01T06:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
+  },
+  "2027-01-01/06": {
+   "start": "2027-01-01T02:30:00.000Z",
+   "end": "2027-01-01T03:30:00.000Z",
+   "status": "waiting",
+   "product": null,
+   "note": null,
+   "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2026-12-31T19:26:03.143129+00:00",
+ "paired_prepare_attempt_utc": "2026-12-31T20:31:16.727238+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
