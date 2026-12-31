@@ -175199,38 +175199,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-30T09:48:33.210888+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 7,
-    "next_window": "2026-12-30T18:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-30T09:48:39.478019+00:00"
-  },
-  {
    "started_utc": "2026-12-30T09:59:00.953242+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -176665,6 +176633,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2026-12-31T18:24:45.892292+00:00"
+  },
+  {
+   "started_utc": "2026-12-31T18:34:18.216530+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 4,
+    "next_window": "2027-01-01T06:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+    ],
+    "en": [
+     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+    ],
+    "mode": "fresh (3 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2026-12-31T18:34:53.680643+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -178439,7 +178445,8 @@
    "en": "2026-12-31T18:34:25.875442+00:00"
   },
   "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/": {
-   "fa": "2026-12-31T18:34:25.875442+00:00"
+   "fa": "2026-12-31T18:34:25.875442+00:00",
+   "en": "2026-12-31T18:34:25.875442+00:00"
   }
  },
  "news_archive": {
@@ -181509,18 +181516,11 @@
    "en": "2026-12-31"
   },
   "6d63adeba2de3232": {
-   "fa": "2026-12-31"
+   "fa": "2026-12-31",
+   "en": "2026-12-31"
   }
  },
  "news_title_recent": [
-  [
-   "bbc5945bae2f3811",
-   "apod 2026 november 11 ngc 4449 small galaxy big impact"
-  ],
-  [
-   "4e8ee54ece10ef42",
-   "honoring nasa s x 59 test pilots on veterans day"
-  ],
   [
    "545aa5d1c7826a07",
    "curiosity blog sols 5063 5069 rocks and chips"
