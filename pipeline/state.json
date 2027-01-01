@@ -213213,38 +213213,6 @@
  },
  "runs": [
   {
-   "started_utc": "2026-12-30T23:57:17.553494+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 6,
-    "next_window": "2026-12-31T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "feeds_checked": 3,
-    "feed_errors": {},
-    "fa": [],
-    "en": [],
-    "mode": null,
-    "errors": {},
-    "quality_held": []
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2026-12-30T23:57:23.641897+00:00"
-  },
-  {
    "started_utc": "2026-12-31T00:11:35.485922+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
    "analysis": {
@@ -214679,6 +214647,44 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2027-01-01T07:39:10.456370+00:00"
+  },
+  {
+   "started_utc": "2027-01-01T07:59:57.473069+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 5,
+    "next_window": "2027-01-01T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+     "https://www.nasa.gov/news-release/nasa/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+     "https://www.nasa.gov/news-release/nasa/"
+    ],
+    "mode": "fresh (2 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2027-01-01T08:00:30.628025+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -216465,7 +216471,8 @@
    "en": "2027-01-01T08:00:02.997013+00:00"
   },
   "https://www.nasa.gov/news-release/nasa/": {
-   "fa": "2027-01-01T08:00:02.997013+00:00"
+   "fa": "2027-01-01T08:00:02.997013+00:00",
+   "en": "2027-01-01T08:00:02.997013+00:00"
   }
  },
  "news_archive": {
@@ -219547,18 +219554,11 @@
    "en": "2027-01-01"
   },
   "064c8c5001fc9ca0": {
-   "fa": "2027-01-01"
+   "fa": "2027-01-01",
+   "en": "2027-01-01"
   }
  },
  "news_title_recent": [
-  [
-   "84cabdcc52362451",
-   "apod 2026 november 12 moon venus and spica meet"
-  ],
-  [
-   "692715becaf60a8d",
-   "nasa s hubble offers cosmic sampler of targets for roman"
-  ],
   [
    "cc6e24d8814e4dae",
    "through nasa s lens capturing space shuttle endeavour s move to la"
