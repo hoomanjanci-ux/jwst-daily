@@ -216459,9 +216459,21 @@
   "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/": {
    "fa": "2026-12-31T21:36:09.754000+00:00",
    "en": "2026-12-31T21:36:09.754000+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/": {
+   "fa": "2027-01-01T08:00:02.997013+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/": {
+   "title": "APOD – 1 ژانویه 2027: اطلس آسمان تابستانی جنوبی",
+   "summary": "APOD Science APOD APOD – 2027 1 ژانویه: An… مطالب ارسالی بایگانی APOD امروزی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز اصلی شرح‌داده شده",
+   "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2027-01-01T05:05:00+00:00",
+   "ts": "2027-01-01T08:00:02.997013+00:00"
+  },
   "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/": {
    "title": "قابل توجه ترین رویدادهای نجومی 2027: راهنمای سالانه شما برای آسمان شب",
    "summary": "شروع سال جدید همه چیز در مورد نگاه کردن به آینده است، اما ما ترجیح می دهیم به بالا نگاه کنیم. در سال 2027، برای هر کسی که مایل به گذراندن زمان کمی زیر ستاره ها است، چیزهای زیادی برای لذت بردن وجود دارد. از بارش شهابی و جفت شدن سیاره‌ها گرفته تا خسوف‌ها و ابرماه‌ها، سال فرصت‌هایی را برای آسمان‌نگاران باتجربه و تازه واردان کنجکاو فراهم می‌کند.",
@@ -217801,15 +217813,6 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2026-12-08T08:16:43+00:00",
-   "ts": "2026-12-08T15:06:22.198280+00:00"
-  },
-  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/": {
-   "title": "رومن ناسا دیگ ذوب ستاره ای را در مجموعه سحابی کارینا می بیند",
-   "summary": "این تصویر میلیارد پیکسلی را که توسط تلسکوپ فضایی روم نانسی گریس ناسا گرفته شده است، کاوش کنید و بخش ستاره‌ای از مجموعه سحابی کارینا را ثبت کنید. رومن این مینی موزاییک با وضوح بالا را تنها در 9 ساعت مونتاژ کرد.",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-07T20:30:27+00:00",
    "ts": "2026-12-08T15:06:22.198280+00:00"
   }
  },
@@ -219534,6 +219537,9 @@
   "d1b2ba5a44e9929b": {
    "fa": "2026-12-31",
    "en": "2026-12-31"
+  },
+  "648c8e0a1018cdb9": {
+   "fa": "2027-01-01"
   }
  },
  "news_title_recent": [
