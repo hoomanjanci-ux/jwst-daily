@@ -216461,7 +216461,8 @@
    "en": "2026-12-31T21:36:09.754000+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/": {
-   "fa": "2027-01-01T08:00:02.997013+00:00"
+   "fa": "2027-01-01T08:00:02.997013+00:00",
+   "en": "2027-01-01T08:00:02.997013+00:00"
   }
  },
  "news_archive": {
@@ -219539,7 +219540,8 @@
    "en": "2026-12-31"
   },
   "648c8e0a1018cdb9": {
-   "fa": "2027-01-01"
+   "fa": "2027-01-01",
+   "en": "2027-01-01"
   }
  },
  "news_title_recent": [
@@ -220746,6 +220748,10 @@
   [
    "648c8e0a1018cdb9",
    "apod 2027 january 1 an atlas of the southern summer sky"
+  ],
+  [
+   "064c8c5001fc9ca0",
+   "nasa applauds president trump signing bipartisan 2026 authorization act"
   ]
  ],
  "combo_seen": {
