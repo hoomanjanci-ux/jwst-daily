@@ -141800,11 +141800,15 @@
   },
   "jw09263008001_03101_00002_nrcb2_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F200W",
+   "sha256": "66d56611cc4608aebb21249247898acfbdca05676724e263c7d6c6409e7a4513"
   },
   "jw09263008001_03101_00002_nrcb4_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F200W",
+   "sha256": "467f17cb0daa52f91c971aba24d6e9c799a6390d8fac5ce305ff88204076d13d"
   },
   "jw09263008001_03101_00001_nrcb1_i2d.fits": {
    "channels": {},
@@ -145535,7 +145539,9 @@
   },
   "jw10790142001_03201_00003_nrcalong_i2d.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F356W",
+   "sha256": "078e450026fbb9f7d0454e268876341b7818ee1f7e80a62fb533e070c8690e8f"
   },
   "jw10790143001_05201_00003_nrcblong_i2d.fits": {
    "channels": {},
@@ -146403,7 +146409,9 @@
   },
   "jw10790142001_03201_00003_nrcalong_rate.fits": {
    "channels": {},
-   "status": "legacy_v01"
+   "status": "combo_cooldown",
+   "combo": "|NIRCAM|F356W",
+   "sha256": "a919822bb99076186278eb54087c0bcd5b34af93a393776665b803466686652f"
   },
   "jw10790143001_05201_00003_nrcblong_rate.fits": {
    "channels": {},
@@ -220834,7 +220842,7 @@
  "analysis_refill_attempt_utc": "2026-10-24T23:03:06.288680+00:00",
  "analysis_byte_budget": {
   "day": "2027-01-01",
-  "bytes": 356518080
+  "bytes": 798500160
  },
  "analysis_publish_attempt_utc": "2026-10-24T22:35:05.220797+00:00",
  "analysis_slots": {
@@ -225611,7 +225619,7 @@
    "sender": "cloudflare"
   }
  },
- "paired_prepare_attempt_utc": "2027-01-01T04:40:59.097488+00:00",
+ "paired_prepare_attempt_utc": "2027-01-01T05:31:17.128694+00:00",
  "evidence_revision": 3,
  "cloud_reserve_revision": 1
 }
