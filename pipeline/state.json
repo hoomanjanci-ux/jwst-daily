@@ -216463,6 +216463,9 @@
   "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/": {
    "fa": "2027-01-01T08:00:02.997013+00:00",
    "en": "2027-01-01T08:00:02.997013+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa/": {
+   "fa": "2027-01-01T08:00:02.997013+00:00"
   }
  },
  "news_archive": {
@@ -216473,6 +216476,15 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date": "2027-01-01T05:05:00+00:00",
+   "ts": "2027-01-01T08:00:02.997013+00:00"
+  },
+  "https://www.nasa.gov/news-release/nasa/": {
+   "title": "ناسا از امضای قانون مجوز دو حزبی 2026 رئیس جمهور ترامپ استقبال می کند",
+   "summary": "در 30 دسامبر، رئیس‌جمهور دونالد جی. ترامپ، قانون مجوز دو حزبی ناسا در سال 2026 را امضا کرد که دستورالعمل‌های قانونی و مجوز سطوح بودجه را برای این آژانس برای سال مالی 2027 ارائه می‌کند. این قانون رهبری آمریکا را در اکتشاف فضا، علم، هوانوردی، و فناوری فضایی ارتقا می‌دهد و مستقیماً از اولویت‌های سیاست فضایی ملی آمریکا، از جمله بازگشت سرمایه‌گذاری، حمایت می‌کند.",
+   "link": "https://www.nasa.gov/news-release/nasa/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2027-01-01T03:02:03+00:00",
    "ts": "2027-01-01T08:00:02.997013+00:00"
   },
   "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/": {
@@ -217806,15 +217818,6 @@
    "source_fa": "وبلاگ‌های ناسا",
    "date": "2026-12-07T19:26:19+00:00",
    "ts": "2026-12-08T16:28:39.046780+00:00"
-  },
-  "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/": {
-   "title": "APOD: 8 دسامبر 2026 - مجموعه سحابی کارینا از تلسکوپ فضایی رومی",
-   "summary": "APOD Science APOD APOD: 2026 8 دسامبر –… آرشیو APOD امروز فهرست ارسالی جستجو تقویم RSS آموزش درباره بحث درباره APOD نجوم تصویر روز مجموعه سحابی کارینا",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-   "source": "NASA",
-   "source_fa": "ناسا",
-   "date": "2026-12-08T08:16:43+00:00",
-   "ts": "2026-12-08T15:06:22.198280+00:00"
   }
  },
  "news_title_fp": {
@@ -219542,6 +219545,9 @@
   "648c8e0a1018cdb9": {
    "fa": "2027-01-01",
    "en": "2027-01-01"
+  },
+  "064c8c5001fc9ca0": {
+   "fa": "2027-01-01"
   }
  },
  "news_title_recent": [
