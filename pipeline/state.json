@@ -129092,82 +129092,27 @@
    "status": "legacy_v01"
   },
   "jw12525111001_0210e_00004_nrcblong_i2d.fits": {
-   "channels": {},
-   "status": "ready",
+   "channels": {
+    "fa_ai": "sent",
+    "en_ai": "sent"
+   },
+   "status": "published",
    "combo": "BD+60 1753|NIRCAM|F444W",
    "sha256": "02126786396b48de0d8db2493c530b38418b81d80c1ef0b1f53547286feeca69",
    "score": 19.12,
    "analyzed_utc": "2026-12-15T19:05:02.033111+00:00",
    "analysis": "analyses/2026/12/15/jw12525111001_0210e_00004_nrcblong_i2d.fits.json",
-   "cand": {
-    "filename": "jw12525111001_0210e_00004_nrcblong_i2d.fits",
-    "size_mb": 0.791,
-    "uri": "mast:JWST/product/jw12525111001_0210e_00004_nrcblong_i2d.fits",
-    "proposal": "12525",
-    "obs_id": "jw12525111001_0210e_00004_nrcblong",
-    "url_mast": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12525111001_0210e_00004_nrcblong_i2d.fits",
-    "url_s3": "https://s3.us-east-1.amazonaws.com/stpubdata/mast/JWST/product/jw12525111001_0210e_00004_nrcblong_i2d.fits",
-    "url_preview": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw12525111001_0210e_00004_nrcblong_i2d.jpg"
-   },
    "meta_TARGNAME": "BD+60 1753",
    "meta_FILTER": "F444W",
    "meta_INSTRUME": "NIRCAM",
    "bytes": 829440,
-   "published_utc": null,
+   "published_utc": "2027-01-01T05:30:36.715Z",
    "analysis_revision": 3,
-   "quality_log": {
-    "fa": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.3265,
-      "brightness": 0.3065,
-      "range": 0.5278,
-      "roi": 0.1912,
-      "score": 56.91
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 262,
-      "brightest_quadrant_percent": 48.092,
-      "width": 160,
-      "height": 161,
-      "sample_stride": 1,
-      "sample_count": 25731,
-      "finite_fraction": 0.998874,
-      "median": -170.72779846191406,
-      "robust_scatter": 64.22239700317382,
-      "above_5scatter_percent": 1.0182,
-      "p99_above_median_scatter": 5.039,
-      "bunit": "MJy/sr"
-     },
-     "method": "measured-data-analysis-v3"
-    },
-    "en": {
-     "heuristic": {
-      "sharp": 1.0,
-      "contrast": 0.3265,
-      "brightness": 0.3065,
-      "range": 0.5278,
-      "roi": 0.1912,
-      "score": 56.91
-     },
-     "evidence": {
-      "bright_tail_pixel_count": 262,
-      "brightest_quadrant_percent": 48.092,
-      "width": 160,
-      "height": 161,
-      "sample_stride": 1,
-      "sample_count": 25731,
-      "finite_fraction": 0.998874,
-      "median": -170.72779846191406,
-      "robust_scatter": 64.22239700317382,
-      "above_5scatter_percent": 1.0182,
-      "p99_above_median_scatter": 5.039,
-      "bunit": "MJy/sr"
-     },
-     "method": "measured-data-analysis-v3"
-    }
-   },
-   "paired_ready_utc": "2026-12-30T08:35:22.009186+00:00"
+   "paired_ready_utc": "2026-12-30T08:35:22.009186+00:00",
+   "analysis_slot": "2027-01-01/09",
+   "research_sha256": "71281d3be89f004fe597f2b2c8f586fcc9c2dcc8cf1c3e50c5917067c484b5f0",
+   "site_archive": "ok",
+   "d1_sync": "ok"
   },
   "jw12525111001_0210e_00004_nrcb2_i2d.fits": {
    "channels": {},
@@ -220821,7 +220766,7 @@
   "2MASS J18022716+6043356|NIRCAM|F460M": "2026-11-17T05:30:34.297Z",
   "|NIRCAM|F182M": "2026-12-31T14:30:38.812Z",
   "|NIRCAM|F360M": "2026-11-20T08:30:38.337Z",
-  "BD+60 1753|NIRCAM|F444W": "2026-12-16T08:30:36.569Z",
+  "BD+60 1753|NIRCAM|F444W": "2027-01-01T05:30:36.715Z",
   "2MASS J18022716+6043356|NIRCAM|F356W": "2026-11-22T05:30:36.556Z",
   "2MASS J18022716+6043356|NIRCAM|F444W": "2026-11-22T14:30:38.412Z",
   "2MASS J18022716+6043356|NIRCAM|F212N": "2026-11-24T05:30:36.496Z",
@@ -225604,9 +225549,31 @@
   "2027-01-01/09": {
    "start": "2027-01-01T05:30:00.000Z",
    "end": "2027-01-01T06:30:00.000Z",
-   "status": "waiting",
-   "product": null,
-   "note": null,
+   "status": "sent",
+   "product": "jw12525111001_0210e_00004_nrcblong_i2d.fits",
+   "delivery": {
+    "en": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       872,
+       873
+      ],
+      "utc": "2027-01-01T05:30:36.452Z"
+     }
+    },
+    "fa": {
+     "album_v1": {
+      "status": "sent",
+      "message_ids": [
+       868,
+       869
+      ],
+      "utc": "2027-01-01T05:30:35.515Z"
+     }
+    }
+   },
+   "completed_utc": "2027-01-01T05:30:36.715Z",
    "sender": "cloudflare"
   },
   "2027-01-01/06": {
