@@ -213117,33 +213117,6 @@
  },
  "runs": [
   {
-   "started_utc": "2027-01-01T15:31:06.883729+00:00",
-   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
-   "analysis": {
-    "timezone": "Asia/Tehran",
-    "windows": [
-     "06–07",
-     "09–10",
-     "12–13",
-     "18–19"
-    ],
-    "active_slot": null,
-    "published": [],
-    "sender": "cloudflare",
-    "prepared": 0,
-    "enqueued": 0,
-    "slot_status": "outside publication windows",
-    "ready_pairs": 3,
-    "next_window": "2027-01-02T06:00:00+03:30"
-   },
-   "published": [],
-   "news": {
-    "note": "not invoked by analysis-only worker"
-   },
-   "cloudflare": "configured",
-   "finished_utc": "2027-01-01T15:35:43.022777+00:00"
-  },
-  {
    "started_utc": "2027-01-01T15:51:06.596266+00:00",
    "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=[]",
    "analysis": {
@@ -214511,6 +214484,42 @@
    },
    "cloudflare": "configured",
    "finished_utc": "2027-01-02T07:15:15.205541+00:00"
+  },
+  {
+   "started_utc": "2027-01-02T07:16:31.899306+00:00",
+   "mode": "mode=LIVE ai=['fa_ai', 'en_ai'] official=['fa_official', 'en_official']",
+   "analysis": {
+    "timezone": "Asia/Tehran",
+    "windows": [
+     "06–07",
+     "09–10",
+     "12–13",
+     "18–19"
+    ],
+    "active_slot": null,
+    "published": [],
+    "sender": "cloudflare",
+    "enqueued": 0,
+    "slot_status": "outside publication windows",
+    "ready_pairs": 3,
+    "next_window": "2027-01-02T12:00:00+03:30"
+   },
+   "published": [],
+   "news": {
+    "feeds_checked": 3,
+    "feed_errors": {},
+    "fa": [
+     "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+    ],
+    "en": [
+     "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+    ],
+    "mode": "fresh (1 unseen)",
+    "errors": {},
+    "quality_held": []
+   },
+   "cloudflare": "configured",
+   "finished_utc": "2027-01-02T07:16:45.861303+00:00"
   }
  ],
  "last_batch_utc": "2026-10-24T23:04:11.309163+00:00",
@@ -216301,7 +216310,8 @@
    "en": "2027-01-01T08:00:02.997013+00:00"
   },
   "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/": {
-   "fa": "2027-01-02T07:16:36.443234+00:00"
+   "fa": "2027-01-02T07:16:36.443234+00:00",
+   "en": "2027-01-02T07:16:36.443234+00:00"
   }
  },
  "news_archive": {
@@ -219387,14 +219397,11 @@
    "en": "2027-01-01"
   },
   "a957273505abbd61": {
-   "fa": "2027-01-02"
+   "fa": "2027-01-02",
+   "en": "2027-01-02"
   }
  },
  "news_title_recent": [
-  [
-   "cc6e24d8814e4dae",
-   "through nasa s lens capturing space shuttle endeavour s move to la"
-  ],
   [
    "4817d7be7c12a55c",
    "i am artemis katie spicer"
