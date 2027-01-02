@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-02T08:24:08.339Z",
+ "generated_utc": "2027-01-02T08:30:19.019Z",
  "site": {
   "url": "https://nabzekeyhan.ir",
   "channels": [
@@ -5100,6 +5100,18 @@
    "date_utc": "2026-12-31T15:38:20.000Z"
   },
   {
+   "slug": "nasa-58y9lw",
+   "title": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky",
+   "title_fa": "قابل توجه ترین رویدادهای نجومی 2027: راهنمای سالانه شما برای آسمان شب",
+   "summary": "The start of a new year is all about looking ahead, but we prefer looking up. In 2027, there’s plenty to enjoy for anyone willing to spend a little time under the stars. From meteor showers and planetary pairings to eclipses and supermoons, the year offers opportunities for both seasoned skywatchers and curious newcomers to […]",
+   "summary_fa": "شروع سال جدید همه چیز در مورد نگاه کردن به آینده است، اما ما ترجیح می دهیم به بالا نگاه کنیم. در سال 2027، برای هر کسی که مایل به گذراندن زمان کمی زیر ستاره ها است، چیزهای زیادی برای لذت بردن وجود دارد. از بارش شهابی و جفت شدن سیاره‌ها گرفته تا خسوف‌ها و ابرماه‌ها، سال فرصت‌هایی را برای آسمان‌نگاران باتجربه و تازه واردان کنجکاو فراهم می‌کند.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2027wts-header.png?w=1920",
+   "link": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-31T15:00:00.000Z"
+  },
+  {
    "slug": "science-11gcc8y",
    "title": "APOD: 2026 December 31 – A Year of Launches",
    "title_fa": "APOD: 31 دسامبر 2026 - سال راه اندازی",
@@ -5122,6 +5134,114 @@
    "source": "NASA",
    "source_fa": "ناسا",
    "date_utc": "2026-12-30T19:21:39.000Z"
+  },
+  {
+   "slug": "nasa-1vvv3aw",
+   "title": "Second NASA Balloon Ready for Antarctica Flight",
+   "title_fa": "دومین بالون ناسا برای پرواز قطب جنوب آماده است",
+   "summary": "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an anticipated multiday flight from the South Pole. It is part of the agency’s 2026-2027 Long-Duration Balloon campaign. The ADAPT mission is designed to test new detectors for studying our high-energy universe with future space-based observatories. The […]",
+   "summary_fa": "محموله بالون علمی ADAPT (نمایشگر قطب جنوب برای تلسکوپ اخترفیزیک ذرات پیشرفته) ناسا قبل از پرواز چند روزه پیش بینی شده از قطب جنوب، بازبینی آمادگی خود را پشت سر گذاشت. این بخشی از کمپین بالون طولانی مدت 2026-2027 آژانس است. ماموریت ADAPT برای آزمایش آشکارسازهای جدید برای مطالعه جهان پرانرژی ما با رصدخانه های فضایی آینده طراحی شده است. را",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/pc012742.jpg?w=1211",
+   "link": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T21:17:46.000Z"
+  },
+  {
+   "slug": "nasa-1wb2osc",
+   "title": "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins",
+   "title_fa": "بوئینگ استارلاینر-1 ناسا: سوخت رسانی فضاپیما آغاز شد",
+   "summary": "Boeing personnel began several days of fueling activities this week to load the Starliner spacecraft with propellant ahead of launch next month. Launch remains targeted for no earlier than 2:35 p.m. EST Tuesday, Jan. 19, from Space Launch Complex 41 at Cape Canaveral Space Force Station in Florida. With the Starliner spacecraft positioned inside Boeing’s […]",
+   "summary_fa": "پرسنل بوئینگ چندین روز فعالیت های سوخت رسانی را در این هفته برای بارگیری پیشران فضاپیمای استارلاینر قبل از پرتاب ماه آینده آغاز کردند. پرتاب زودتر از ساعت 2:35 بعد از ظهر هدف گذاری شده است. EST سه شنبه، 19 ژانویه، از مجتمع پرتاب فضایی 41 در ایستگاه نیروی فضایی کیپ کاناورال در فلوریدا. با فضاپیمای استارلاینر که در داخل بوئینگ قرار گرفته است",
+   "image": "https://www.nasa.gov/wp-content/uploads/2024/06/blog_iss071e171074.jpg?w=900",
+   "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T19:30:40.000Z"
+  },
+  {
+   "slug": "nasa-1bul82u",
+   "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+   "title_fa": "فضانوردان پیاده‌روی فضایی را تکمیل کردند، عملکرد خنک‌کننده ایستگاه را بازیابی کردند",
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:33 p.m. EST, completing work to restore full functionality to one of the space station’s two external cooling loops.",
+   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:33 بعد از ظهر به پایان رساندند. EST، در حال تکمیل کار برای بازگرداندن عملکرد کامل به یکی از دو حلقه خنک کننده خارجی ایستگاه فضایی است.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T18:49:36.000Z"
+  },
+  {
+   "slug": "science-mkd5bl",
+   "title": "NASA Builds SkyFall Mission’s Heat Shield",
+   "title_fa": "ناسا سپر حرارتی ماموریت SkyFall را می سازد",
+   "summary": "When the capsule carrying NASA’s SkyFall helicopters reaches Mars in 2030, getting safely to the planet’s surface will depend on a critical system designed, developed, and built in-house. NASA is constructing its own planetary thermal protection system to shield SkyFall’s exterior and the three helicopters inside from the intense heat of the capsule’s entry through […]",
+   "summary_fa": "زمانی که کپسول حامل هلیکوپترهای SkyFall ناسا در سال 2030 به مریخ برسد، رسیدن ایمن به سطح سیاره به سیستم حیاتی طراحی، توسعه و ساخته شده در داخل بستگی دارد. ناسا در حال ساخت سیستم حفاظت حرارتی سیاره ای خود است تا از نمای بیرونی SkyFall و سه هلیکوپتر داخل آن در برابر گرمای شدید ورود کپسول محافظت کند.",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/SkyFall%20Heat%20Sheild%20C-PICA%20NASA%20Ames.jpg?w=1280&h=853&fit=clip",
+   "link": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T18:00:00.000Z"
+  },
+  {
+   "slug": "nasa-fya21o",
+   "title": "Spacewalk Begins to Complete Pump Module Installation on Station",
+   "title_fa": "Spacewalk شروع به تکمیل نصب ماژول پمپ در ایستگاه می کند",
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:06 a.m. EST outside the International Space Station to continue installing a spare pump module on one of the station’s external cooling loops.",
+   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی را در ساعت 7:06 صبح به وقت شرقی در خارج از ایستگاه فضایی بین‌المللی آغاز کردند تا به نصب ماژول پمپ یدکی روی یکی از حلقه‌های خنک‌کننده خارجی ایستگاه ادامه دهند.",
+   "image": "https://images-assets.nasa.gov/image/iss075e0330117/iss075e0330117~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T12:11:56.000Z"
+  },
+  {
+   "slug": "nasa-7206gf",
+   "title": "Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance",
+   "title_fa": "راهپیمایان فضایی برای خروج از ایستگاه و تعمیرات حرارتی کامل آماده می شوند",
+   "summary": "NASA is streaming live coverage as two astronauts prepare for the third in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate temperatures aboard the orbiting laboratory, and one shut down unexpectedly Dec. 21.",
+   "summary_fa": "ناسا همزمان با آماده شدن دو فضانورد برای سومین راهپیمایی فضایی ایالات متحده برای بازگرداندن عملکرد یکی از دو حلقه خنک کننده خارجی ایستگاه فضایی بین المللی، پوشش زنده را پخش می کند. این حلقه‌ها به تنظیم دمای آزمایشگاه در مدار کمک می‌کنند و یکی از آنها به طور غیرمنتظره‌ای در 21 دسامبر خاموش می‌شود.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-29T11:02:32.000Z"
+  },
+  {
+   "slug": "nasa-1p7g837",
+   "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+   "title_fa": null,
+   "summary": "At approximately 4 p.m. EST on Monday, Dec. 28, NASA’s Artemis III SLS (Space Launch System) short stack rocket arrived at Launch Pad 39B after an 10-hour journey from the Vehicle Assembly Building at the agency’s Kennedy Space Center in Florida. NASA’s crawler-transporter 2 began its 4-mile trek with the integrated SLS core stage and solid […]",
+   "summary_fa": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png?w=2048",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-28T22:54:45.000Z"
+  },
+  {
+   "slug": "nasa-183voe3",
+   "title": "Artemis III SLS Short Stack Rolls to Pad for Tanking Test",
+   "title_fa": "موشک SLS مأموریت آرتمیس III با پیکربندی کوتاه به سکوی پرتاب منتقل می‌شود تا آزمایش سوخت‌گیری انجام شود",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft, began rolling to Launch Pad 39B shortly after 6 a.m. EST on Monday, Dec. 28, at the agency’s Kennedy Space Center in Florida. A live feed […]",
+   "summary_fa": "موشک Artemis III SLS (سیستم پرتاب فضایی) ناسا در پیکربندی پشته کوتاه، که شامل مرحله هسته و تقویت کننده های موشک جامد بدون مرحله بالایی یا فضاپیمای اوریون است، اندکی پس از ساعت 6 صبح روز دوشنبه 28 دسامبر در مرکز فضایی آژانس در کندی در فلوریدا به سمت سکوی پرتاب 39B شروع به حرکت کرد. یک فید زنده",
+   "image": "https://images-assets.nasa.gov/image/KSC-20261228-PH-RCR01_0093/KSC-20261228-PH-RCR01_0093~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "link": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-28T12:38:40.000Z"
+  },
+  {
+   "slug": "nasa-1sdwg7b",
+   "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+   "title_fa": "Spacewalkers با موفقیت ماژول پمپ یدکی را نصب کردند",
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:23 p.m. EST after six hours and nine minutes.",
+   "summary_fa": "آنیل منون، فضانورد ناسا و جاشوا کوتریک، فضانورد CSA (آژانس فضایی کانادا) راهپیمایی فضایی خود را در خارج از ایستگاه فضایی بین المللی در ساعت 1:23 بعد از ظهر به پایان رساندند. EST بعد از شش ساعت و نه دقیقه.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg?w=1200",
+   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+   "source": "NASA Blogs",
+   "source_fa": "وبلاگ‌های ناسا",
+   "date_utc": "2026-12-27T18:56:46.000Z"
   },
   {
    "slug": "esawebb-zfoa6w",
