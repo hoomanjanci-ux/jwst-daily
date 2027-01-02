@@ -216299,9 +216299,21 @@
   "https://www.nasa.gov/news-release/nasa/": {
    "fa": "2027-01-01T08:00:02.997013+00:00",
    "en": "2027-01-01T08:00:02.997013+00:00"
+  },
+  "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/": {
+   "fa": "2027-01-02T07:16:36.443234+00:00"
   }
  },
  "news_archive": {
+  "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/": {
+   "title": "APOD: 2 ژانویه 2027 - کهکشان ها در فضا",
+   "summary": "APOD Science APOD APOD: 2027 2 ژانویه –… مطالب ارسالی بایگانی APOD امروز جستجوی تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز کهکشان‌های حاشیه‌نویسی اصلی در",
+   "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "source": "NASA",
+   "source_fa": "ناسا",
+   "date": "2027-01-02T05:05:00+00:00",
+   "ts": "2027-01-02T07:16:36.443234+00:00"
+  },
   "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/": {
    "title": "APOD – 1 ژانویه 2027: اطلس آسمان تابستانی جنوبی",
    "summary": "APOD Science APOD APOD – 2027 1 ژانویه: An… مطالب ارسالی بایگانی APOD امروزی جستجو تقویم APOD آموزش RSS درباره بحث درباره APOD نجوم تصویر روز اصلی شرح‌داده شده",
@@ -217642,15 +217654,6 @@
    "source_fa": "ناسا",
    "date": "2026-12-08T18:00:51+00:00",
    "ts": "2026-12-08T20:48:01.289283+00:00"
-  },
-  "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/": {
-   "title": "خدمه از میکروگرانش برای بهبود درمان زخم و عضله استفاده می کنند",
-   "summary": "اکسپدیشن ۷۵ هفته را با تحقیق در مورد تکنیک‌ها و درمان‌های ترمیم زخم برای شرایط عضلانی در شرایط بی‌وزنی آغاز کرد تا پدیده‌های زیست‌پزشکی را مشاهده کند که دستیابی به آنها در گرانش زمین دشوار یا غیرممکن است. ساکنان ایستگاه فضایی بین المللی همچنین یک دوربین پرقدرت نصب کردند و یک لباس رباتیک پوشیده خدمه را آزمایش کردند.",
-   "link": "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/",
-   "source": "NASA Blogs",
-   "source_fa": "وبلاگ‌های ناسا",
-   "date": "2026-12-07T19:26:19+00:00",
-   "ts": "2026-12-08T16:28:39.046780+00:00"
   }
  },
  "news_title_fp": {
@@ -219382,6 +219385,9 @@
   "064c8c5001fc9ca0": {
    "fa": "2027-01-01",
    "en": "2027-01-01"
+  },
+  "a957273505abbd61": {
+   "fa": "2027-01-02"
   }
  },
  "news_title_recent": [
